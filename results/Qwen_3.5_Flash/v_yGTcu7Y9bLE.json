@@ -1,0 +1,122 @@
+{
+    "video_filename": "v_yGTcu7Y9bLE.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine idling",
+                    "ambient road noise"
+                ],
+                "summary": "Ambient traffic sounds typical of a congested road environment."
+            },
+            "visual": {
+                "summary": "Dashcam footage capturing traffic congestion from both rear and front perspectives, highlighting a grey BMW and a red Hyundai Ioniq, with text overlays suggesting a traffic incident.",
+                "scene_type": "Highway/Urban road junction under overpass",
+                "objects": [
+                    {
+                        "name": "grey BMW",
+                        "attributes": [
+                            "stationary",
+                            "rear view",
+                            "license plate YG12 YZH"
+                        ]
+                    },
+                    {
+                        "name": "red Hyundai Ioniq",
+                        "attributes": [
+                            "stationary",
+                            "license plate HV72 ZWP",
+                            "hybrid"
+                        ]
+                    },
+                    {
+                        "name": "black pickup truck",
+                        "attributes": [
+                            "Isuzu D-Max",
+                            "license plate M80RE U"
+                        ]
+                    },
+                    {
+                        "name": "blue Ford Kuga",
+                        "attributes": [
+                            "SUV",
+                            "license plate HV15 EVT"
+                        ]
+                    },
+                    {
+                        "name": "silver Mercedes A-Class",
+                        "attributes": [
+                            "hatchback",
+                            "license plate BV19 MPD"
+                        ]
+                    },
+                    {
+                        "name": "black Ford Focus",
+                        "attributes": [
+                            "hatchback",
+                            "license plate BN09 ODU"
+                        ]
+                    },
+                    {
+                        "name": "large truck",
+                        "attributes": [
+                            "Collard",
+                            "blue and white"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "walking",
+                            "white shirt",
+                            "blue shorts"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "15:46",
+                        "description": "Rear view shows traffic moving slowly or stopped; a grey BMW is directly behind the camera car."
+                    },
+                    {
+                        "timestamp": "15:46:34",
+                        "description": "Text overlay 'red car hyundai ioniq' appears, identifying the red vehicle in the left lane."
+                    },
+                    {
+                        "timestamp": "15:46:45",
+                        "description": "Text overlay 'hit and run' appears on screen."
+                    },
+                    {
+                        "timestamp": "15:47:21",
+                        "description": "View switches to front windshield; car is approaching a junction under a bridge."
+                    },
+                    {
+                        "timestamp": "15:47:44",
+                        "description": "Front view shows the red Hyundai Ioniq directly ahead in traffic."
+                    },
+                    {
+                        "timestamp": "15:47:55",
+                        "description": "Traffic lights turn green; a pedestrian walks on the sidewalk to the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video recording of traffic on a sunny day. The footage alternates between rear and front views. The rear view captures a grey BMW (YG12 YZH) directly behind and a red Hyundai Ioniq (HV72 ZWP) in the adjacent lane. Text overlays identify the red car and mention 'hit and run'. The front view shows the vehicle approaching a traffic light junction under a large concrete overpass. Other vehicles include a black pickup truck, a blue Ford Kuga, a silver Mercedes, and a large Collard truck. Traffic is congested and moving slowly. Towards the end, traffic lights turn green and a pedestrian is seen walking on the sidewalk."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 32.09,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

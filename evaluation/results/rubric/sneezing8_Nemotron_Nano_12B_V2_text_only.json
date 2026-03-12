@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sneezing8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and covers the main actions and objects. However, it introduces details not present in the visual summary or objects (e.g., 'purple walls', 'marble-patterned floor'), which slightly reduces its accuracy and usefulness for embedding-based retrieval based solely on the provided visual data."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary and actions are consistent. However, the searchable_text introduces details ('purple walls', 'marble-patterned floor') that are not mentioned in the visual summary, objects, or scene_type, creating an inconsistency. The audio summary states 'No significant audio cues detected' while audio_cues lists 'eating sounds' and 'footsteps', which is a contradiction."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (bedroom, person eating, standing, covering face, walking away) is highly plausible for a charades game. The objects and actions are specific and relevant to the domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and covers the main actions and objects. However, it introduces details not present in the visual summary or objects (e.g., 'purple walls', 'marble-patterned floor'), which slightly reduces its accuracy and usefulness for embedding-based retrieval based solely on the provided visual data.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary and actions are consistent. However, the searchable_text introduces details ('purple walls', 'marble-patterned floor') that are not mentioned in the visual summary, objects, or scene_type, creating an inconsistency. The audio summary states 'No significant audio cues detected' while audio_cues lists 'eating sounds' and 'footsteps', which is a contradiction.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (bedroom, person eating, standing, covering face, walking away) is highly plausible for a charades game. The objects and actions are specific and relevant to the domain.\"\n    }\n  ]\n}\n```"
+}

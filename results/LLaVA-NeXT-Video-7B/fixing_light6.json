@@ -1,0 +1,56 @@
+{
+    "video_filename": "fixing_light6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "A man is fixing a light fixture in a room with a woman standing nearby."
+            },
+            "visual": {
+                "summary": "A man is standing on a ladder fixing a light fixture in a room with a woman standing nearby.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "standing on a ladder",
+                            "fixing a light fixture"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "standing nearby"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "Man starts fixing the light fixture."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Woman walks away from the man."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "Man finishes fixing the light fixture."
+                    }
+                ]
+            },
+            "searchable_text": "A man is fixing a light fixture in an indoor setting with a woman standing nearby."
+        },
+        "index": 0
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 587.33,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.02
+    }
+}

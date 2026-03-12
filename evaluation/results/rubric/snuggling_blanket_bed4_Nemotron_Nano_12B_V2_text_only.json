@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "snuggling_blanket_bed4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and setting. It could be slightly improved by incorporating more specific details from the objects list (e.g., mentioning the 'cardboard box' or 'bottle') if they were relevant to the overall narrative, but it's good for general retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, scene type, objects, and actions are generally consistent. The actions describe interactions with the bedding as mentioned in the summary. The searchable text aligns well with the visual summary. However, the 'cardboard box' and 'bottle' are listed as objects but are not mentioned in the summary, actions, or searchable text, creating a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is plausible given the actions described (interacting with bedding, sitting up, lying down, standing, leaving). The objects and their attributes (bed, pillows, blankets, cardboard box, bottle) are all common items found in a bedroom setting, making the scene highly plausible for this domain."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and setting. It could be slightly improved by incorporating more specific details from the objects list (e.g., mentioning the 'cardboard box' or 'bottle') if they were relevant to the overall narrative, but it's good for general retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, scene type, objects, and actions are generally consistent. The actions describe interactions with the bedding as mentioned in the summary. The searchable text aligns well with the visual summary. However, the 'cardboard box' and 'bottle' are listed as objects but are not mentioned in the summary, actions, or searchable text, creating a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the actions described (interacting with bedding, sitting up, lying down, standing, leaving). The objects and their attributes (bed, pillows, blankets, cardboard box, bottle) are all common items found in a bedroom setting, making the scene highly plausible for this domain.\"\n    }\n  ]\n}\n```"
+}

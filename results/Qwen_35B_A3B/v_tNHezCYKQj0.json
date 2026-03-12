@@ -1,0 +1,89 @@
+{
+    "video_filename": "v_tNHezCYKQj0.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway wind noise",
+                    "engine hum",
+                    "tire noise"
+                ],
+                "summary": "Ambient sounds of driving on a highway, likely including engine noise and wind."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving on a sunny highway, slowing down behind a grey sedan as a large white semi-truck overtakes on the left.",
+                "scene_type": "Highway",
+                "objects": [
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "Honda",
+                            "driving ahead",
+                            "brake lights on"
+                        ]
+                    },
+                    {
+                        "name": "white semi-truck",
+                        "attributes": [
+                            "large",
+                            "overtaking",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "guardrails",
+                        "attributes": [
+                            "metal",
+                            "along the side of the road"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "foliage"
+                        ]
+                    },
+                    {
+                        "name": "bridge",
+                        "attributes": [
+                            "concrete",
+                            "overpass"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle is driving on a multi-lane highway at 65 MPH on a sunny day."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A grey sedan is visible in the lane ahead, and the ego vehicle begins to slow down."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The vehicle speed drops to 58 MPH as it approaches the grey sedan."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "A large white semi-truck overtakes the ego vehicle on the left side."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The truck passes completely, and the ego vehicle continues driving behind the grey sedan."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle driving on a sunny highway. The ego vehicle travels at 65 MPH initially. A grey sedan is driving in the lane ahead. The ego vehicle slows down to 50 MPH. A large white semi-truck overtakes the ego vehicle on the left side. The video ends with the ego vehicle following the grey sedan behind the truck."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 22.1,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

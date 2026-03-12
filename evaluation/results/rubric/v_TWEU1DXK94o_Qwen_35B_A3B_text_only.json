@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_TWEU1DXK94o",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately summarizes the visual content. It includes key objects, actions, and scene details, making it highly effective for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene_type and the described actions and objects. The visual summary accurately reflects the actions and objects listed. The searchable_text is a good representation of the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (ego vehicle, various trucks, sedans, SUVs, traffic lights, palm trees) and actions (waiting at red light, turning, proceeding through green light, driving on multi-lane road) are highly plausible and specific for an 'outdoor_dashcam' domain, especially in a road intersection context."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately summarizes the visual content. It includes key objects, actions, and scene details, making it highly effective for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene_type and the described actions and objects. The visual summary accurately reflects the actions and objects listed. The searchable_text is a good representation of the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (ego vehicle, various trucks, sedans, SUVs, traffic lights, palm trees) and actions (waiting at red light, turning, proceeding through green light, driving on multi-lane road) are highly plausible and specific for an 'outdoor_dashcam' domain, especially in a road intersection context.\"\n    }\n  ]\n}\n```"
+}

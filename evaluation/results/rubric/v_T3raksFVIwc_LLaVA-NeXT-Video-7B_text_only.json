@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 1,
+      "reasoning": "The provided output is not a valid JSON object. It contains introductory text and then a JSON structure that is incomplete and contains placeholder strings instead of actual data. The 'actions' field is also malformed, missing a key for the 'timestamp' and 'description'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is a placeholder string ('A comprehensive, prose-style description optimized for embedding models.') and does not contain any actual descriptive text derived from video content."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 1,
+      "reasoning": "The output is not a valid JSON object and contains placeholder strings for all data fields. Therefore, internal consistency cannot be evaluated. The domain field also lists two mutually exclusive domains ('indoor_charades | outdoor_dashcam'), which is inconsistent."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 1,
+      "reasoning": "The domain field contains placeholder values and is not specific. The other fields are also placeholders and do not describe any plausible objects, actions, or scene details."
+    }
+  ],
+  "average_score": 1.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 1,\n      \"reasoning\": \"The provided output is not a valid JSON object. It contains introductory text and then a JSON structure that is incomplete and contains placeholder strings instead of actual data. The 'actions' field is also malformed, missing a key for the 'timestamp' and 'description'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is a placeholder string ('A comprehensive, prose-style description optimized for embedding models.') and does not contain any actual descriptive text derived from video content.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 1,\n      \"reasoning\": \"The output is not a valid JSON object and contains placeholder strings for all data fields. Therefore, internal consistency cannot be evaluated. The domain field also lists two mutually exclusive domains ('indoor_charades | outdoor_dashcam'), which is inconsistent.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 1,\n      \"reasoning\": \"The domain field contains placeholder values and is not specific. The other fields are also placeholders and do not describe any plausible objects, actions, or scene details.\"\n    }\n  ]\n}\n```"
+}

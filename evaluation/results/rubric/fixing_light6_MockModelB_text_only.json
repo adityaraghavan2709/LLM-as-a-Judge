@@ -1,0 +1,29 @@
+{
+  "model_name": "MockModelB",
+  "video_name": "fixing_light6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very brief and generic ('A person fixes a light.'). It lacks detail and specificity, making it less effective for embedding-based retrieval compared to a more descriptive summary of the visual content."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The 'person' object is consistent with the 'person' in the action. The 'light' object is consistent with the action involving the light. The domain 'indoor_charades' is plausible for a person interacting with a light in a room. The searchable text is a simplified version of the visual summary and action."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. A person interacting with a light in a room is plausible for this domain. The description 'on ceiling' for the light is specific. The action 'Person interacts with light' is a bit generic but fits the charades context where the exact action might be ambiguous. The searchable text 'fixes a light' is a plausible interpretation within charades."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very brief and generic ('A person fixes a light.'). It lacks detail and specificity, making it less effective for embedding-based retrieval compared to a more descriptive summary of the visual content.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The 'person' object is consistent with the 'person' in the action. The 'light' object is consistent with the action involving the light. The domain 'indoor_charades' is plausible for a person interacting with a light in a room. The searchable text is a simplified version of the visual summary and action.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. A person interacting with a light in a room is plausible for this domain. The description 'on ceiling' for the light is specific. The action 'Person interacts with light' is a bit generic but fits the charades context where the exact action might be ambiguous. The searchable text 'fixes a light' is a plausible interpretation within charades.\"\n    }\n  ]\n}\n```"
+}

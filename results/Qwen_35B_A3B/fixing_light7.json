@@ -1,0 +1,103 @@
+{
+    "video_filename": "fixing_light7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person wearing a blue shirt and plaid pants enters a hallway, reaches up towards the top of a door frame while holding a yellow plastic bag and a box, and then inspects the items in their hands.",
+                "scene_type": "hallway",
+                "objects": [
+                    {
+                        "name": "white door",
+                        "attributes": [
+                            "paneled",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "checkered curtain",
+                        "attributes": [
+                            "hanging",
+                            "brown and white"
+                        ]
+                    },
+                    {
+                        "name": "calendar",
+                        "attributes": [
+                            "wall-mounted",
+                            "featuring a cougar"
+                        ]
+                    },
+                    {
+                        "name": "clock",
+                        "attributes": [
+                            "round",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing blue shirt",
+                            "wearing plaid pants"
+                        ]
+                    },
+                    {
+                        "name": "yellow plastic bag",
+                        "attributes": [
+                            "crinkled",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "rectangular",
+                            "media case"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:02",
+                        "description": "A person walks into the frame from the left side."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The person reaches their right arm up high towards the top of the door frame."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The person holds a box and a yellow bag while looking up."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The person continues to reach up, possibly placing the box on the curtain rod."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person lowers their arm and looks at the box and bag."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The person focuses on the yellow plastic bag in their hand."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a blue shirt and plaid pajama pants enters a hallway. They reach up towards the top of a doorway covered by a checkered curtain. They are holding a yellow plastic bag and a rectangular box, possibly a DVD case. After reaching up, they look down at the bag and box, inspecting them. The scene includes a white door on the left, a calendar with a cougar on the right wall, and a clock."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.2,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

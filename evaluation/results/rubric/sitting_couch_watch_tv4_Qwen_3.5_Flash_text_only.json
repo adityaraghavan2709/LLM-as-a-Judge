@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sitting_couch_watch_tv4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is highly comprehensive, descriptive, and accurately reflects the visual and audio elements. It provides a narrative flow and includes specific details about objects, actions, and their spatial relationships, making it excellent for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The audio summary aligns with the audio cues. The visual summary accurately describes the scene, objects, and actions. The objects listed are present in the scene and mentioned in the searchable text. The actions are described with timestamps and are consistent with the overall narrative."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The described scene (living room with a couch, coffee table, fireplace, TV) is a plausible setting for charades. The actions of a person entering with a box and interacting near the coffee table are also plausible within this domain, suggesting a game or activity is taking place."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is highly comprehensive, descriptive, and accurately reflects the visual and audio elements. It provides a narrative flow and includes specific details about objects, actions, and their spatial relationships, making it excellent for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The audio summary aligns with the audio cues. The visual summary accurately describes the scene, objects, and actions. The objects listed are present in the scene and mentioned in the searchable text. The actions are described with timestamps and are consistent with the overall narrative.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The described scene (living room with a couch, coffee table, fireplace, TV) is a plausible setting for charades. The actions of a person entering with a box and interacting near the coffee table are also plausible within this domain, suggesting a game or activity is taking place.\"\n    }\n  ]\n}\n```"
+}

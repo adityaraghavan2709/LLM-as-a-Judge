@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_oyLMBqR9kzo.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"High-level 1-2 sentence overview of a busy highway with multiple lanes of traffic, including cars and trucks, and a few pedestrians. The weather is cloudy.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"pedestrian\",\n          \"attributes\": [\"clothing\", \"direction\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"MM:SS\",\n          \"description\": \"Cars and trucks driving on the highway, with one car changing lanes and another car stopping at a red light.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A busy highway at night with multiple lanes of traffic, including cars and trucks, and a few pedestrians.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 23.65,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

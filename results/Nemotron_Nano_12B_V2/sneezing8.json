@@ -1,0 +1,79 @@
+{
+    "video_filename": "sneezing8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "eating sounds",
+                    "footsteps"
+                ],
+                "summary": "No significant audio cues detected."
+            },
+            "visual": {
+                "summary": "A person sits on a bed in a bedroom, eats from a plate, stands up, covers their face, and walks away.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "wooden frame",
+                            "light-colored mattress"
+                        ]
+                    },
+                    {
+                        "name": "wardrobe",
+                        "attributes": [
+                            "dark wood",
+                            "glass doors"
+                        ]
+                    },
+                    {
+                        "name": "curtains",
+                        "attributes": [
+                            "light-colored",
+                            "partially drawn"
+                        ]
+                    },
+                    {
+                        "name": "plate",
+                        "attributes": [
+                            "white",
+                            "on bed"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits on the edge of the bed."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person holds and eats from a plate."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Person stands up from the bed."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person covers their face with their hand."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person walks away from the bed."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a bedroom with purple walls and a wooden wardrobe, a person sits on a bed, eats from a plate, stands up, covers their face, and walks away. The room has light-colored curtains and a marble-patterned floor."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.2,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

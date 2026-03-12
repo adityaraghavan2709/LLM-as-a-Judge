@@ -1,0 +1,99 @@
+{
+    "video_filename": "snuggling_blanket_bed4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues present."
+            },
+            "visual": {
+                "summary": "A person in a bedroom interacts with bedding items, arranging pillows and blankets before standing up and leaving the room.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white mattress",
+                            "wooden headboard"
+                        ]
+                    },
+                    {
+                        "name": "pillows",
+                        "attributes": [
+                            "white pillowcases",
+                            "blue pillowcases"
+                        ]
+                    },
+                    {
+                        "name": "blankets",
+                        "attributes": [
+                            "blue blanket",
+                            "white sheet"
+                        ]
+                    },
+                    {
+                        "name": "cardboard box",
+                        "attributes": [
+                            "brown",
+                            "stacked on floor"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "red liquid",
+                            "on bedside table"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person sits up on the bed, reaching for a pillow."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "Person holds a pillow and adjusts it on the bed."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person places a pillow on the bed."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person lies back down on the bed."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Person adjusts the blue blanket on the bed."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person sits up again, interacting with the bedding."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person stands up from the bed."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person holds a bag and walks toward the door."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "Person exits the room, closing the door behind them."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a bedroom with yellow walls and a white bed is seen making the bed by arranging pillows and blankets. They sit up, adjust the bedding, lie down, and then stand up to leave the room, holding a bag and exiting through the door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 9.83,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

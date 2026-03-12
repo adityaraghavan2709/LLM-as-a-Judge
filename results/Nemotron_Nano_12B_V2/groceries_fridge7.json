@@ -1,0 +1,95 @@
+{
+    "video_filename": "groceries_fridge7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A person in a kitchen cooking by stirring a pot on the stove and using a bowl from the refrigerator.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "four burners"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "stacked"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "light brown"
+                        ]
+                    },
+                    {
+                        "name": "pot",
+                        "attributes": [
+                            "red",
+                            "with lid"
+                        ]
+                    },
+                    {
+                        "name": "bowl",
+                        "attributes": [
+                            "white",
+                            "small"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person stands near the stove, looking at the pot."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person reaches for the red pot on the stove."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person places the pot on the stove burner."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person stirs the contents of the pot with a utensil."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person turns to the refrigerator and opens the door."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person takes a white bowl from the refrigerator shelf."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Person returns to the stove and places the bowl on the counter."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Person continues stirring the pot on the stove."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a kitchen cooking by stirring a pot on the stove and using a bowl from the refrigerator."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.42,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sitting_couch_watch_tv1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'charades' aspect if it were more evident from the visual description, but as is, it's very good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is somewhat weakly supported by the visual description, which focuses heavily on video game playing. While charades *could* be played indoors, the described actions (playing a video game) don't directly align with typical charades gameplay. The searchable text and visual summary are consistent with each other. The objects listed are present in the scene description and the actions are plausible given the objects."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades', but the visual description and actions primarily detail someone playing a video game. While charades can be played indoors, the specific actions described (playing a video game, holding a controller, TV displaying gameplay) do not strongly suggest a charades game is in progress. The objects and scene are plausible for an indoor living room, but the connection to the 'charades' domain is weak."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'charades' aspect if it were more evident from the visual description, but as is, it's very good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is somewhat weakly supported by the visual description, which focuses heavily on video game playing. While charades *could* be played indoors, the described actions (playing a video game) don't directly align with typical charades gameplay. The searchable text and visual summary are consistent with each other. The objects listed are present in the scene description and the actions are plausible given the objects.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades', but the visual description and actions primarily detail someone playing a video game. While charades can be played indoors, the specific actions described (playing a video game, holding a controller, TV displaying gameplay) do not strongly suggest a charades game is in progress. The objects and scene are plausible for an indoor living room, but the connection to the 'charades' domain is weak.\"\n    }\n  ]\n}\n```"
+}

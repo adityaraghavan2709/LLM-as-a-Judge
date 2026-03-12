@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fixing_light6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and actions. It provides enough detail for effective embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The objects and actions described in the visual modality are well-represented in the searchable_text. The timestamps in the actions align with the progression described in the summary and searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the scene itself (installing a ceiling fixture) is plausible indoors, it's not inherently a 'charades' activity. The description of one person filming another could be part of a charades game, but the core action isn't directly indicative of charades. The details are specific and plausible for an indoor setting."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and actions. It provides enough detail for effective embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The objects and actions described in the visual modality are well-represented in the searchable_text. The timestamps in the actions align with the progression described in the summary and searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene itself (installing a ceiling fixture) is plausible indoors, it's not inherently a 'charades' activity. The description of one person filming another could be part of a charades game, but the core action isn't directly indicative of charades. The details are specific and plausible for an indoor setting.\"\n    }\n  ]\n}\n```"
+}

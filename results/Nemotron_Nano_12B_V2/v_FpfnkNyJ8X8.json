@@ -1,0 +1,60 @@
+{
+    "video_filename": "v_FpfnkNyJ8X8.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A suburban street scene with trees, parked cars, and a pedestrian crossing the road under a partly cloudy sky.",
+                "scene_type": "suburban street during the day",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "parked on the right",
+                            "black tinted windows"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "wearing white shirt and shorts",
+                            "crossing the street"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "lined along the street"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "connecting utility poles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "19:38",
+                        "description": "A pedestrian crosses the street from the sidewalk to the opposite side."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a suburban street lined with green trees and parked cars. A white SUV is visible on the right side of the road, while a pedestrian in a white shirt and shorts crosses the street from the sidewalk. The sky is partly cloudy, and the road appears dry with no visible traffic congestion."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 29.59,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

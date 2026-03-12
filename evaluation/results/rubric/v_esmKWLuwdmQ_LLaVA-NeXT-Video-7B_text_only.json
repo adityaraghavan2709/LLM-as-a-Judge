@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_esmKWLuwdmQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a decent summary but lacks the detail and specificity that would be ideal for embedding-based retrieval. It could benefit from incorporating more elements mentioned in the visual summary and audio cues, such as 'palm trees' and 'car horns'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the 'City street' scene_type and the described objects and actions. The audio cues and visual summary are also consistent. The searchable_text is a bit generic compared to the visual summary but still broadly consistent."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (cars, pedestrians, palm trees, car horns, engine revving, tire noise) are highly plausible for an 'outdoor_dashcam' domain in a city street setting. The actions are also typical for such a scenario."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a decent summary but lacks the detail and specificity that would be ideal for embedding-based retrieval. It could benefit from incorporating more elements mentioned in the visual summary and audio cues, such as 'palm trees' and 'car horns'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the 'City street' scene_type and the described objects and actions. The audio cues and visual summary are also consistent. The searchable_text is a bit generic compared to the visual summary but still broadly consistent.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (cars, pedestrians, palm trees, car horns, engine revving, tire noise) are highly plausible for an 'outdoor_dashcam' domain in a city street setting. The actions are also typical for such a scenario.\"\n    }\n  ]\n}\n```"
+}

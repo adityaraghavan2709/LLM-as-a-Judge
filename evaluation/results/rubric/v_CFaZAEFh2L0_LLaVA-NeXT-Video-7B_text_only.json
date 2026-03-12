@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_CFaZAEFh2L0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'objects' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and not actual data."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality. If it were present but empty, it would also score very low."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "The visual summary mentions 'multiple cars' and a 'busy highway', but the objects list only describes identical white Toyota Camrys with California plates. This suggests a lack of variety and potentially an incomplete or repetitive annotation. The audio cues and summary are placeholders, preventing a full consistency check."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam', and the scene type is 'Highway at daytime', which is plausible. However, the extreme repetition of the exact same car model and attributes for multiple vehicles on a highway stretches plausibility. While possible, it's highly unlikely to see so many identical cars in a row without any variation. The audio cues and summary are placeholders, so their plausibility cannot be assessed."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'objects' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and not actual data.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality. If it were present but empty, it would also score very low.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"The visual summary mentions 'multiple cars' and a 'busy highway', but the objects list only describes identical white Toyota Camrys with California plates. This suggests a lack of variety and potentially an incomplete or repetitive annotation. The audio cues and summary are placeholders, preventing a full consistency check.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the scene type is 'Highway at daytime', which is plausible. However, the extreme repetition of the exact same car model and attributes for multiple vehicles on a highway stretches plausibility. While possible, it's highly unlikely to see so many identical cars in a row without any variation. The audio cues and summary are placeholders, so their plausibility cannot be assessed.\"\n    }\n  ]\n}\n```"
+}

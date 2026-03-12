@@ -1,0 +1,97 @@
+{
+    "video_filename": "fridge_drink_water2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "clinking of cup",
+                    "microwave beep",
+                    "possible speech"
+                ],
+                "summary": "Kitchen environment with ambient sounds and potential verbal interaction"
+            },
+            "visual": {
+                "summary": "A person in a kitchen interacting with objects like a cup and sponge while standing near a refrigerator and stove",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "magnets",
+                            "photos"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "pots"
+                        ]
+                    },
+                    {
+                        "name": "red cup",
+                        "attributes": [
+                            "on counter"
+                        ]
+                    },
+                    {
+                        "name": "yellow object",
+                        "attributes": [
+                            "sponge-like",
+                            "in hand"
+                        ]
+                    },
+                    {
+                        "name": "microwave",
+                        "attributes": [
+                            "on counter"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "white",
+                            "upper and lower"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person holds a cup in right hand"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person drinks from cup"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person places cup on counter"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person picks up yellow sponge"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person uses sponge near stove"
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person bends down toward floor"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a cluttered kitchen performs a sequence of actions involving a cup and sponge. They drink from the cup, place it on the counter, pick up a yellow sponge, use it near the stove, and then bend down toward the floor. The kitchen features white cabinets, a refrigerator covered in magnets and photos, a white stove with pots, and a microwave on the counter. The scene is illuminated with typical indoor lighting."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.87,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

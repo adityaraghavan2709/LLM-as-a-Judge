@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "snuggling_blanket_bed6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and objects. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects' attributes if they were more descriptive."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary aligns with the objects and actions. The searchable_text accurately summarizes the visual content and incorporates details from objects and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene (person on a bed interacting with a phone and cup in a bedroom) is plausible for the 'indoor_charades' domain. The objects and actions are specific enough to be useful. While not explicitly a charades action, the setup is a common indoor scenario that could be part of a charades game."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and objects. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects' attributes if they were more descriptive.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary aligns with the objects and actions. The searchable_text accurately summarizes the visual content and incorporates details from objects and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene (person on a bed interacting with a phone and cup in a bedroom) is plausible for the 'indoor_charades' domain. The objects and actions are specific enough to be useful. While not explicitly a charades action, the setup is a common indoor scenario that could be part of a charades game.\"\n    }\n  ]\n}\n```"
+}

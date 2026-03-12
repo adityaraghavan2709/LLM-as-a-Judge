@@ -1,0 +1,57 @@
+{
+    "video_filename": "snuggling_blanket_bed2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, laughter, conversation"
+                ],
+                "summary": "A person is seen sitting on a bed, possibly in a room, with a person standing nearby, and they are playing a game of charades."
+            },
+            "visual": {
+                "summary": "The video shows a person sitting on a bed, possibly in a room, with a person standing nearby, playing a game of charades. The person on the bed is wearing a black shirt and jeans, and the person standing is wearing a white shirt. The room has a window with curtains and a lamp.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person_on_bed",
+                        "attributes": [
+                            "sitting",
+                            "black_shirt",
+                            "jeans"
+                        ]
+                    },
+                    {
+                        "name": "person_standing",
+                        "attributes": [
+                            "white_shirt"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person on bed starts playing charades."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "Person standing joins in on the game."
+                    },
+                    {
+                        "timestamp": "0:15",
+                        "description": "Person on bed stops playing."
+                    }
+                ]
+            },
+            "searchable_text": "A person in a black shirt is playing charades with a person in a white shirt in an indoor setting, with a window and lamp in the background."
+        },
+        "searchable_text": "A person in a black shirt is playing charades with a person in a white shirt in an indoor setting, with a window and lamp in the background."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 26.78,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

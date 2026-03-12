@@ -1,0 +1,123 @@
+{
+    "video_filename": "v_H97mnxMuD5E.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine idling",
+                    "traffic noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of a vehicle in traffic, including engine hum and distant traffic noise."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a drive on a sunny day where the vehicle navigates through slow-moving traffic, passing a white pickup truck with a driver exiting the vehicle, and continues towards an intersection.",
+                "scene_type": "Multi-lane road during the day",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "white hood",
+                            "dashcam view"
+                        ]
+                    },
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "stopped",
+                            "driver door open"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "floral shirt",
+                            "shorts",
+                            "exiting vehicle"
+                        ]
+                    },
+                    {
+                        "name": "white minivan",
+                        "attributes": [
+                            "Toyota Sienna",
+                            "in traffic"
+                        ]
+                    },
+                    {
+                        "name": "dark sedan",
+                        "attributes": [
+                            "Honda Accord",
+                            "in traffic"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "Tesla Model Y",
+                            "in traffic"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "multi-lane"
+                        ]
+                    },
+                    {
+                        "name": "guardrail",
+                        "attributes": [
+                            "metal",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "overhead",
+                            "green"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "12:19:27",
+                        "description": "The ego vehicle approaches a stopped white pickup truck in the right lane with its driver's door open."
+                    },
+                    {
+                        "timestamp": "12:19:39",
+                        "description": "A man wearing a floral shirt steps out of the white pickup truck and walks towards the center of the road."
+                    },
+                    {
+                        "timestamp": "12:19:47",
+                        "description": "Traffic begins to move slowly as the ego vehicle prepares to pass the stopped truck."
+                    },
+                    {
+                        "timestamp": "12:19:55",
+                        "description": "The ego vehicle drives past the white pickup truck and continues down the road."
+                    },
+                    {
+                        "timestamp": "12:20:15",
+                        "description": "The vehicle approaches an intersection with traffic lights showing green."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a vehicle driving on a multi-lane road on a sunny day. The vehicle is in slow-moving traffic. A white pickup truck is stopped in the right lane with the driver's door open. A man in a floral shirt exits the truck and walks into the lane. The ego vehicle waits and then passes the truck. The drive continues past other vehicles including a white minivan and a dark sedan. The vehicle approaches and passes through an intersection with green traffic lights."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 20.35,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

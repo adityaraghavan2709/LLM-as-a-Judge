@@ -1,0 +1,135 @@
+{
+    "video_filename": "v_Ihilvju3dV8.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine idling",
+                    "tires on asphalt",
+                    "ambient traffic noise"
+                ],
+                "summary": "The audio likely consists of standard vehicle sounds such as the engine running and tires moving on pavement, typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A compilation of dashcam footage showing a vehicle driving through a shopping center parking lot on an overcast day, navigating lanes, approaching an intersection, and waiting for a black SUV to cross.",
+                "scene_type": "Shopping center parking lot and street intersection",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "black dashboard",
+                            "windshield visible"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "GMC",
+                            "crossing intersection",
+                            "driving ahead"
+                        ]
+                    },
+                    {
+                        "name": "silver SUV",
+                        "attributes": [
+                            "parked",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "blue minivan",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "commercial buildings",
+                        "attributes": [
+                            "strip mall",
+                            "orange facade",
+                            "Elements Massage sign"
+                        ]
+                    },
+                    {
+                        "name": "residential buildings",
+                        "attributes": [
+                            "apartments",
+                            "tan siding"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall thin trees",
+                            "deciduous",
+                            "green leaves"
+                        ]
+                    },
+                    {
+                        "name": "stop sign",
+                        "attributes": [
+                            "red octagon"
+                        ]
+                    },
+                    {
+                        "name": "road markings",
+                        "attributes": [
+                            "yellow lines",
+                            "arrows",
+                            "crosswalk"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Text overlay appears: 'Stay off your phone and drive safely!'"
+                    },
+                    {
+                        "timestamp": "05:47:57",
+                        "description": "Vehicle drives slowly through a parking lot lane near 'Elements Massage'."
+                    },
+                    {
+                        "timestamp": "05:47:58",
+                        "description": "Vehicle drives down a long lane past a large orange building."
+                    },
+                    {
+                        "timestamp": "05:48:03",
+                        "description": "Vehicle approaches an intersection with a stop sign."
+                    },
+                    {
+                        "timestamp": "05:48:05",
+                        "description": "A black SUV crosses the intersection from left to right."
+                    },
+                    {
+                        "timestamp": "05:48:08",
+                        "description": "Vehicle is stopped at the intersection waiting for traffic."
+                    },
+                    {
+                        "timestamp": "05:48:12",
+                        "description": "Vehicle follows the black SUV down a parking lot lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Text overlay appears: 'Stay off your phone and drive safely!'"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video compilation showing a drive through a shopping center parking lot on an overcast day. The footage includes navigating parking lanes past commercial buildings like 'Elements Massage' and a large orange grocery store. The vehicle approaches a stop sign at an intersection where a black SUV crosses the path. The video alternates between different sections of the parking lot, showing parked cars, landscaping with tall trees, and residential buildings in the background. The video is bookended by a safety message advising drivers to stay off their phones."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 46.18,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "video_filename": "open_lp_work_lp8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues."
+            },
+            "visual": {
+                "summary": "A person in a small, dimly lit bedroom adjusts a bed and then uses a laptop.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "gray sheets",
+                            "wooden frame"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "poster",
+                        "attributes": [
+                            "black and white",
+                            "wall-mounted"
+                        ]
+                    },
+                    {
+                        "name": "shelf",
+                        "attributes": [
+                            "white",
+                            "left side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person stands near the bed, facing away from the camera."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person bends forward to adjust the bed's blanket."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person sits on the bed, holding a laptop."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person uses the laptop while seated on the bed."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a small, dimly lit bedroom with brick walls and a poster on the wall. They start by standing near the bed, then bend to adjust the blanket, sit down, and use a laptop placed on the bed. The room includes a wooden shelf with items on the left side."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.62,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

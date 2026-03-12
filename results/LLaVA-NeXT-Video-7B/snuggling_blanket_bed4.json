@@ -1,0 +1,78 @@
+{
+    "video_filename": "snuggling_blanket_bed4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, laughter, conversation"
+                ],
+                "summary": "Two people playing a game of charades in a messy room."
+            },
+            "visual": {
+                "summary": "Two people playing a game of charades in a messy room.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "young, male, wearing a brown shirt"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "young, female, wearing a blue shirt"
+                        ]
+                    },
+                    {
+                        "name": "game",
+                        "attributes": [
+                            "charades"
+                        ]
+                    },
+                    {
+                        "name": "game",
+                        "attributes": [
+                            "charades"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person in brown shirt starts the game."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "Person in blue shirt joins in."
+                    },
+                    {
+                        "timestamp": "0:10:0",
+                        "description": "Person in brown shirt holds a cup."
+                    },
+                    {
+                        "timestamp": "0:10:10",
+                        "description": "Person in blue shirt holds a bottle."
+                    },
+                    {
+                        "timestamp": "0:10:20",
+                        "description": "Person in brown shirt opens a box."
+                    },
+                    {
+                        "timestamp": "0:10:30",
+                        "description": "Person in blue shirt opens a box."
+                    }
+                ]
+            },
+            "searchable_text": "Two people playing a game of charades in a messy room, with one person holding a cup and a bottle, and opening a box."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 39.05,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

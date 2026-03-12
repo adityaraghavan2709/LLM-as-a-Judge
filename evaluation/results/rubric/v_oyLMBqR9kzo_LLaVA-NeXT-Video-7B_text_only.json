@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_oyLMBqR9kzo",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The 'audio_cues' field is a placeholder string 'list of environmental sounds' instead of an actual list. The 'audio.summary' field is also a placeholder string 'string'. The 'actions.timestamp' field is a placeholder string 'MM:SS' instead of a valid timestamp format. The 'objects.attributes' for 'car' and 'truck' include 'license plate' which is unlikely to be reliably annotated from a dashcam perspective and might be considered PII. The 'scene_type' 'Highway at night' contradicts the 'visual.summary' which mentions 'cloudy' weather but doesn't specify day or night, and the presence of 'pedestrians' on a highway is unusual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a good start, summarizing the key elements. However, it could be more descriptive by including details about the actions or the weather mentioned in the visual summary. It also doesn't reflect the 'night' aspect of the scene type."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "There are several inconsistencies. The 'scene_type' is 'Highway at night', but the 'visual.summary' mentions 'cloudy' weather without specifying day or night, and the 'actions' describe a car 'stopping at a red light' which is highly improbable on a highway at night. The presence of 'pedestrians' on a highway is also questionable. The 'searchable_text' does not mention the 'night' aspect from the scene type."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 2,
+      "reasoning": "The domain is 'outdoor_dashcam'. While cars and trucks on a highway are plausible, the mention of 'pedestrians' on a highway is highly unusual and unlikely. The action of a car 'stopping at a red light' on a highway is also not plausible. The attributes for objects like 'license plate' are often not reliably extractable or desirable from a privacy perspective in dashcam footage."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The 'audio_cues' field is a placeholder string 'list of environmental sounds' instead of an actual list. The 'audio.summary' field is also a placeholder string 'string'. The 'actions.timestamp' field is a placeholder string 'MM:SS' instead of a valid timestamp format. The 'objects.attributes' for 'car' and 'truck' include 'license plate' which is unlikely to be reliably annotated from a dashcam perspective and might be considered PII. The 'scene_type' 'Highway at night' contradicts the 'visual.summary' which mentions 'cloudy' weather but doesn't specify day or night, and the presence of 'pedestrians' on a highway is unusual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a good start, summarizing the key elements. However, it could be more descriptive by including details about the actions or the weather mentioned in the visual summary. It also doesn't reflect the 'night' aspect of the scene type.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"There are several inconsistencies. The 'scene_type' is 'Highway at night', but the 'visual.summary' mentions 'cloudy' weather without specifying day or night, and the 'actions' describe a car 'stopping at a red light' which is highly improbable on a highway at night. The presence of 'pedestrians' on a highway is also questionable. The 'searchable_text' does not mention the 'night' aspect from the scene type.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 2,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. While cars and trucks on a highway are plausible, the mention of 'pedestrians' on a highway is highly unusual and unlikely. The action of a car 'stopping at a red light' on a highway is also not plausible. The attributes for objects like 'license plate' are often not reliably extractable or desirable from a privacy perspective in dashcam footage.\"\n    }\n  ]\n}"
+}

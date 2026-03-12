@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sitting_couch_watch_tv1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and elements from the visual summary and actions. It's well-written for retrieval, though it could potentially include more specific details if available (e.g., the type of food program)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The audio cues and summary align with a living room setting. The visual summary accurately reflects the objects, scene type, and actions. The searchable text is a good summary of the visual content and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The described scene (living room, TV, remote, food program) and actions (interacting with TV, sitting, standing) are entirely plausible within this domain. The specific mention of a 'food program' adds a good level of detail."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and elements from the visual summary and actions. It's well-written for retrieval, though it could potentially include more specific details if available (e.g., the type of food program).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The audio cues and summary align with a living room setting. The visual summary accurately reflects the objects, scene type, and actions. The searchable text is a good summary of the visual content and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The described scene (living room, TV, remote, food program) and actions (interacting with TV, sitting, standing) are entirely plausible within this domain. The specific mention of a 'food program' adds a good level of detail.\"\n    }\n  ]\n}\n```"
+}

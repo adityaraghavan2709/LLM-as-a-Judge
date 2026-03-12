@@ -1,0 +1,161 @@
+{
+    "video_filename": "v_KuEmsbCgepM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine idling"
+                ],
+                "summary": "Ambient traffic sounds and engine noise typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A dashcam video captures a drive through an intersection, under an overpass, and stopping at a traffic light at Burbank Blvd.",
+                "scene_type": "urban street intersection",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "dashcam view",
+                            "blue dashboard"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "blue sedan",
+                        "attributes": [
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "silver SUV",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "parked",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "yellow",
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "residential",
+                            "apartments"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "leafy"
+                        ]
+                    },
+                    {
+                        "name": "fence",
+                        "attributes": [
+                            "wooden",
+                            "brown"
+                        ]
+                    },
+                    {
+                        "name": "street sign",
+                        "attributes": [
+                            "Burbank Bl"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Car approaches an intersection with a white SUV driving ahead."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Car drives under a concrete overpass."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Car drives down a street with parked cars on the right."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Car approaches an intersection with traffic lights."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Car stops at the intersection. The light for straight traffic is red, while the left turn light is green."
+                    },
+                    {
+                        "timestamp": "00:19",
+                        "description": "Car remains stopped at the red light. A black car is visible in the left lane, waiting to turn left."
+                    },
+                    {
+                        "timestamp": "00:31",
+                        "description": "The left turn traffic light turns yellow."
+                    },
+                    {
+                        "timestamp": "00:34",
+                        "description": "The left turn traffic light turns red."
+                    },
+                    {
+                        "timestamp": "00:37",
+                        "description": "The straight traffic light turns green."
+                    },
+                    {
+                        "timestamp": "00:41",
+                        "description": "Car remains stopped at the green light."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving through an urban area on a sunny day. The video starts with the car approaching an intersection, following a white SUV. The car then drives under a concrete overpass and continues down a street lined with parked cars and buildings. The car approaches another intersection at Burbank Blvd and stops at a red light. While stopped, the traffic light for left turns is green, then turns yellow, and finally red. The light for straight traffic turns green, but the car remains stopped. Other vehicles, including a black SUV and a silver sedan, are visible parked or waiting at the intersection."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 105.47,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_n2DYBVK-c5c.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horns\", \"engine sounds\", \"tire noise\"],\n      \"summary\": \"A busy highway at night with multiple vehicles.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car driving down a busy highway at night with multiple vehicles.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color\", \"make\", \"model\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"00:00:0\",\n          \"description\": \"A car driving down the highway.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A nighttime highway scene with cars and traffic sounds.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 25.5,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway intersection during daylight' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects like 'Cars' (blue SUV, white pickup truck, black sedan), 'Traffic lights', and 'Highway signs' are present. However, the specific attribute 'red signal' for traffic lights is not consistently visible across all frames, and the 'white pickup truck' is not clearly identifiable as such in all frames. The actions described are generally plausible but lack precise visual confirmation for all details."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The summary captures the main elements of the scene. However, it misses some details like the specific highway numbers (60, 75, 64) and destinations (Winchester, Lexington) indicated on the signs, which are prominent visual cues. The audio cues are described as 'Ambient traffic noise and occasional horn sounds,' which is a reasonable assumption for a dashcam recording but not directly verifiable from the provided frames."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The actions are assigned timestamps, but these timestamps are not accurate or verifiable from the provided frames. The frames themselves have timestamps, but the actions described do not align with them. For example, the first action is described at '00:00' which is not the start of the video. The actions are also very generic and do not reflect the specific progression of the vehicles in the video."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the scene, mentioning the highway intersection, vehicles, and signs. It could be improved by including more specific details visible in the frames, such as the highway numbers and destinations mentioned on the signs, which would make it more descriptive and useful for retrieval."
+    }
+  ],
+  "average_score": 3.8333333333333335,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway intersection during daylight' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects like 'Cars' (blue SUV, white pickup truck, black sedan), 'Traffic lights', and 'Highway signs' are present. However, the specific attribute 'red signal' for traffic lights is not consistently visible across all frames, and the 'white pickup truck' is not clearly identifiable as such in all frames. The actions described are generally plausible but lack precise visual confirmation for all details.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The summary captures the main elements of the scene. However, it misses some details like the specific highway numbers (60, 75, 64) and destinations (Winchester, Lexington) indicated on the signs, which are prominent visual cues. The audio cues are described as 'Ambient traffic noise and occasional horn sounds,' which is a reasonable assumption for a dashcam recording but not directly verifiable from the provided frames.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The actions are assigned timestamps, but these timestamps are not accurate or verifiable from the provided frames. The frames themselves have timestamps, but the actions described do not align with them. For example, the first action is described at '00:00' which is not the start of the video. The actions are also very generic and do not reflect the specific progression of the vehicles in the video.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the scene, mentioning the highway intersection, vehicles, and signs. It could be improved by including more specific details visible in the frames, such as the highway numbers and destinations mentioned on the signs, which would make it more descriptive and useful for retrieval.\"\n    }\n  ]\n}\n```"
+}

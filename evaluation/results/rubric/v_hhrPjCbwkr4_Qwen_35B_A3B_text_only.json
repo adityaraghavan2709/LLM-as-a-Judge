@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_hhrPjCbwkr4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval purposes. It could be slightly improved by incorporating more specific details from the objects list, such as the license plate, if relevant for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The audio summary aligns with the visual summary and domain. The objects listed are plausible for a highway scene and are referenced in the actions. The searchable_text accurately reflects the content described in the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain, specifically a highway in Hawaii. The specific car models, highway infrastructure (pedestrian bridge, signs), and driving actions are all consistent with this domain."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval purposes. It could be slightly improved by incorporating more specific details from the objects list, such as the license plate, if relevant for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The audio summary aligns with the visual summary and domain. The objects listed are plausible for a highway scene and are referenced in the actions. The searchable_text accurately reflects the content described in the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain, specifically a highway in Hawaii. The specific car models, highway infrastructure (pedestrian bridge, signs), and driving actions are all consistent with this domain.\"\n    }\n  ]\n}\n```"
+}

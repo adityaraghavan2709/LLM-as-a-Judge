@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_y9ZtUF-Rv6E",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval. It could be slightly improved by mentioning the specific highway signs and the overpass more explicitly, as these are detailed in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the lack of transcript. The visual summary accurately reflects the objects and actions described. The objects listed are present in the actions, and the searchable_text incorporates details from both the visual summary and the objects/actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (various cars, trucks, van, overpass, highway signs), actions (driving, passing, approaching overpass), and scene details (multi-lane highway, cloudy sky) are highly plausible and specific for an 'outdoor_dashcam' domain. The mention of specific highway destinations (P.E. Trudeau, Laval, Montreal) adds to the realism."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval. It could be slightly improved by mentioning the specific highway signs and the overpass more explicitly, as these are detailed in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the lack of transcript. The visual summary accurately reflects the objects and actions described. The objects listed are present in the actions, and the searchable_text incorporates details from both the visual summary and the objects/actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (various cars, trucks, van, overpass, highway signs), actions (driving, passing, approaching overpass), and scene details (multi-lane highway, cloudy sky) are highly plausible and specific for an 'outdoor_dashcam' domain. The mention of specific highway destinations (P.E. Trudeau, Laval, Montreal) adds to the realism.\"\n    }\n  ]\n}\n```"
+}

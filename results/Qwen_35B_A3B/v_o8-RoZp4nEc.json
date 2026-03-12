@@ -1,0 +1,102 @@
+{
+    "video_filename": "v_o8-RoZp4nEc.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "A dashcam view from a stationary vehicle on a sunny day, showing a red pickup truck driving away down a street with a construction site on the right and a white SUV parked nearby.",
+                "scene_type": "urban street near construction site",
+                "objects": [
+                    {
+                        "name": "red pickup truck",
+                        "attributes": [
+                            "driving away",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "parked",
+                            "stationary",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "construction crane",
+                        "attributes": [
+                            "red",
+                            "tall",
+                            "background"
+                        ]
+                    },
+                    {
+                        "name": "stop sign",
+                        "attributes": [
+                            "red",
+                            "octagonal"
+                        ]
+                    },
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "distant",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "dark utility vehicle",
+                        "attributes": [
+                            "left side",
+                            "stationary/slow"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "leafy"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "multi-story",
+                            "concrete"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A silver sedan is visible driving in the distance."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "A red pickup truck enters the frame and drives away from the camera."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The red pickup truck continues driving down the road."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "A dark utility vehicle is visible on the left side of the road."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a street scene on a sunny day. The camera is stationary. A red pickup truck drives away from the camera down the center of the road. To the right, a white SUV is parked near a construction site marked by a large red crane and a stop sign. In the distance, a silver sedan is driving. Towards the end of the video, a dark utility vehicle appears on the left side. The sky is blue with scattered clouds."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 34.62,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

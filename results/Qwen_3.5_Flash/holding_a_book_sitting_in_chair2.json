@@ -1,0 +1,103 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man sits at a desk in a bedroom, drinks from a small bottle, and then retrieves a book from a bag.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "mouse",
+                        "attributes": [
+                            "black",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "small",
+                            "glass/plastic"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "covered with pink cloth"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white pages"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "black"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:02",
+                        "description": "The man is holding a small bottle in his hands."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man is unscrewing the cap of the bottle."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man drinks from the bottle."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The man is screwing the cap back onto the bottle."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man places the bottle on the table and reaches for a black bag."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man takes a book out of the black bag."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man opens the book."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man sitting at a desk with a laptop drinks from a small bottle, puts it down, and then takes a book out of a black bag."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.17,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

@@ -1,0 +1,95 @@
+{
+    "video_filename": "v_iq7iNbinD6Y.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "traffic sounds"
+                ],
+                "summary": "Ambient traffic noise consistent with slow-moving vehicles in a commercial area."
+            },
+            "visual": {
+                "summary": "A dashcam view captures a vehicle driving slowly behind a large black truck labeled 'SCOFFLAW' in a sunny commercial district, eventually coming to a stop.",
+                "scene_type": "Commercial street / parking lot entrance",
+                "objects": [
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "black",
+                            "large",
+                            "SCOFFLAW logo",
+                            "moving slowly"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "parked",
+                            "right side",
+                            "Mazda"
+                        ]
+                    },
+                    {
+                        "name": "dark SUV",
+                        "attributes": [
+                            "parked",
+                            "right side",
+                            "Jeep"
+                        ]
+                    },
+                    {
+                        "name": "brick buildings",
+                        "attributes": [
+                            "commercial",
+                            "left and right"
+                        ]
+                    },
+                    {
+                        "name": "ornamental grass",
+                        "attributes": [
+                            "tall",
+                            "yellow/brown",
+                            "landscaping"
+                        ]
+                    },
+                    {
+                        "name": "sky",
+                        "attributes": [
+                            "blue",
+                            "cloudy",
+                            "sunny"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "13:09:36",
+                        "description": "Ego vehicle driving at 7 MPH behind a large black truck."
+                    },
+                    {
+                        "timestamp": "13:09:40",
+                        "description": "Ego vehicle continues to follow the truck, slowing slightly to 6 MPH."
+                    },
+                    {
+                        "timestamp": "13:09:45",
+                        "description": "Ego vehicle slows down significantly to 3 MPH as it approaches the truck."
+                    },
+                    {
+                        "timestamp": "13:09:46",
+                        "description": "Ego vehicle comes to a complete stop (0 MPH) directly behind the truck."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle driving slowly down a paved road in a commercial district on a sunny day. The vehicle is following a large black box truck with 'SCOFFLAW ATLANTA, GA.' printed on the rear doors. To the right, there are parked cars, including a white SUV and a dark grey SUV, next to brick buildings. To the left, there is a large brick building and landscaping with tall ornamental grasses. The sky is blue with scattered clouds. The ego vehicle slows down and eventually comes to a stop behind the truck."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 25.97,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

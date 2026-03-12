@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "snuggling_blanket_bed6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the person, their actions, and the environment, making it suitable for retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for a bedroom scene. The visual summary accurately reflects the objects and actions described. The searchable text aligns perfectly with the visual summary and the detailed object/action descriptions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (bed, lamp, person wearing a beanie), and actions (lying down, sitting up, stretching, leaning) are highly plausible for an 'indoor_charades' domain. The details are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the person, their actions, and the environment, making it suitable for retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for a bedroom scene. The visual summary accurately reflects the objects and actions described. The searchable text aligns perfectly with the visual summary and the detailed object/action descriptions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (bed, lamp, person wearing a beanie), and actions (lying down, sitting up, stretching, leaning) are highly plausible for an 'indoor_charades' domain. The details are specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,77 @@
+{
+    "video_filename": "v_cQtnMzZDeIg.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A vehicle travels along a suburban road, approaching a traffic light intersection with multiple lanes, tall buildings, and greenery. The vehicle stops at a red light, waits, and proceeds when the light turns green.",
+                "scene_type": "suburban road intersection",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "black SUV",
+                            "silver sedan",
+                            "white SUV"
+                        ]
+                    },
+                    {
+                        "name": "traffic light",
+                        "attributes": [
+                            "red",
+                            "yellow",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "tall residential",
+                            "modern architecture"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "lush green",
+                            "dense foliage"
+                        ]
+                    },
+                    {
+                        "name": "bus stop",
+                        "attributes": [
+                            "glass shelter",
+                            "empty"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "15:31:25",
+                        "description": "Vehicle approaches intersection and stops at red traffic light"
+                    },
+                    {
+                        "timestamp": "15:31:35",
+                        "description": "Vehicle waits for traffic light to change"
+                    },
+                    {
+                        "timestamp": "15:31:38",
+                        "description": "Vehicle proceeds through intersection after light turns green"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A black SUV drives along a suburban road lined with tall buildings and green trees. The vehicle approaches a traffic light intersection with multiple lanes, stops at a red light, waits for the signal to change, and then proceeds through the intersection when the light turns green. A bus stop with a glass shelter is visible on the sidewalk, and other vehicles like a silver sedan and white SUV are seen in adjacent lanes."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 9.12,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_ZFYnIZ6q53w",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and effectively summarizes the visual and contextual information. It includes details about the scene, objects, actions, and even the vehicle's speed, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'city street' scene_type and the described actions. The objects mentioned in the 'objects' list (red sedan, parked vehicles, houses, trees) are reflected in the visual summary and actions. The searchable_text accurately incorporates details from the visual summary, objects, and actions, including the stationary state of the camera car."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (dashcam view, city street, approaching sedan, parked vehicles, row houses, trees, cloudy day) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'red Toyota sedan', 'black Hyundai SUV', 'U-Haul truck with rear door open', and 'white Jeep SUV' add to the specificity and realism."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and effectively summarizes the visual and contextual information. It includes details about the scene, objects, actions, and even the vehicle's speed, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'city street' scene_type and the described actions. The objects mentioned in the 'objects' list (red sedan, parked vehicles, houses, trees) are reflected in the visual summary and actions. The searchable_text accurately incorporates details from the visual summary, objects, and actions, including the stationary state of the camera car.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (dashcam view, city street, approaching sedan, parked vehicles, row houses, trees, cloudy day) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'red Toyota sedan', 'black Hyundai SUV', 'U-Haul truck with rear door open', and 'white Jeep SUV' add to the specificity and realism.\"\n    }\n  ]\n}\n```"
+}

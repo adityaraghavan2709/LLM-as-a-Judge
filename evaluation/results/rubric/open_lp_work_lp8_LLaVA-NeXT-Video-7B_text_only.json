@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "open_lp_work_lp8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the summary and lacks detail. It's too generic to be effective for embedding-based retrieval. It should include more specific details about the scene, objects, and actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The audio summary and visual summary match. The object 'man' is described as 'sitting on bed, wearing pajamas', which aligns with the action 'A man sitting on a bed, working on a laptop.' The domain 'indoor_charades' is plausible given the scene description."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the scene is plausible for charades (a person acting in an indoor setting), the description is quite generic. For a charades domain, more specific actions or objects that could be mimed would increase plausibility and specificity. However, the current description is not implausible."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the summary and lacks detail. It's too generic to be effective for embedding-based retrieval. It should include more specific details about the scene, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The audio summary and visual summary match. The object 'man' is described as 'sitting on bed, wearing pajamas', which aligns with the action 'A man sitting on a bed, working on a laptop.' The domain 'indoor_charades' is plausible given the scene description.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene is plausible for charades (a person acting in an indoor setting), the description is quite generic. For a charades domain, more specific actions or objects that could be mimed would increase plausibility and specificity. However, the current description is not implausible.\"\n    }\n  ]\n}\n```"
+}

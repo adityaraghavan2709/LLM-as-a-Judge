@@ -1,0 +1,79 @@
+{
+    "video_filename": "groceries_fridge8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening",
+                    "refrigerator door closing",
+                    "ambient kitchen sounds"
+                ],
+                "summary": "A person interacts with a refrigerator while another observes."
+            },
+            "visual": {
+                "summary": "A man opens a refrigerator in a kitchen, examines its contents, and closes it while a woman watches from a chair.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "black",
+                            "LG brand",
+                            "flower stickers",
+                            "blue top panel"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "blue patterned dress",
+                            "gold bracelet",
+                            "sitting on chair"
+                        ]
+                    },
+                    {
+                        "name": "vase",
+                        "attributes": [
+                            "white",
+                            "orange artificial flowers"
+                        ]
+                    },
+                    {
+                        "name": "shelves",
+                        "attributes": [
+                            "white",
+                            "decorative items"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "Man opens refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Man looks inside the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Man closes refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Man walks away from the refrigerator."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a bright kitchen, a man in a red shirt and pink shorts opens a black refrigerator adorned with flower stickers, checks its contents, and closes it. A woman in a blue patterned dress sits nearby, observing the action. The scene includes a white vase with orange artificial flowers and shelves with decorative items."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.31,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

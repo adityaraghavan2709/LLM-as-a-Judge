@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_tEN_a4g0MwQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, including details about the date, time, weather, speed, and specific road elements. It effectively summarizes the visual and audio information for retrieval. It could be slightly improved by incorporating more of the specific audio cues."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is consistent with the scene_type 'suburban road' and the described objects and actions. The searchable_text accurately reflects the visual summary and actions. The 'sky' object has conflicting attributes ('cloudy', 'bright sun'), which slightly impacts consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (vehicle, road, trees, utility poles, signs) and actions (driving, speed fluctuations, passing signs) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'Rathway Dr' and '35 mph' sign add to the specificity and plausibility."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, including details about the date, time, weather, speed, and specific road elements. It effectively summarizes the visual and audio information for retrieval. It could be slightly improved by incorporating more of the specific audio cues.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is consistent with the scene_type 'suburban road' and the described objects and actions. The searchable_text accurately reflects the visual summary and actions. The 'sky' object has conflicting attributes ('cloudy', 'bright sun'), which slightly impacts consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (vehicle, road, trees, utility poles, signs) and actions (driving, speed fluctuations, passing signs) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'Rathway Dr' and '35 mph' sign add to the specificity and plausibility.\"\n    }\n  ]\n}\n```"
+}

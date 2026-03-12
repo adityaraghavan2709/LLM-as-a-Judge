@@ -1,0 +1,90 @@
+{
+    "video_filename": "v_E694dkBfGZo.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audible sounds detected in the video."
+            },
+            "visual": {
+                "summary": "A highway scene with multiple lanes of traffic, vehicles, traffic lights, and road signs under a partly cloudy sky.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "blue",
+                            "white",
+                            "dark blue",
+                            "red",
+                            "black"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "yellow",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green highway signs",
+                            "exit signs",
+                            "no left turn signs"
+                        ]
+                    },
+                    {
+                        "name": "guardrails",
+                        "attributes": [
+                            "metal",
+                            "alongside highway"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "dense vegetation"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "connected to poles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Cars moving forward on the highway."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Traffic lights change from red to green."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A white car exits the highway via a ramp."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Vehicles continue driving under the green highway sign."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a busy highway with multiple lanes of traffic, including blue, white, and dark-colored cars. Traffic lights transition from red to green, and a white car exits via a ramp. Green highway signs indicate upcoming exits, while dense trees line the roadside under a partly cloudy sky."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 30.83,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

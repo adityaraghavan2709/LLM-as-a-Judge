@@ -1,0 +1,86 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "box opening",
+                    "rustling paper",
+                    "muted phone notifications"
+                ],
+                "summary": "Subtle ambient sounds of object interaction and phone use."
+            },
+            "visual": {
+                "summary": "Two children in a cluttered indoor room engaging in playful activities.",
+                "scene_type": "indoor playroom",
+                "objects": [
+                    {
+                        "name": "red stool",
+                        "attributes": [
+                            "small",
+                            "round",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "dumbbells",
+                        "attributes": [
+                            "metal",
+                            "scattered on floor"
+                        ]
+                    },
+                    {
+                        "name": "cardboard box",
+                        "attributes": [
+                            "large",
+                            "open",
+                            "on wheeled platform"
+                        ]
+                    },
+                    {
+                        "name": "smartphone",
+                        "attributes": [
+                            "held by standing child",
+                            "black"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Girl in green apron sits on wheeled platform."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Girl opens cardboard box and begins examining contents."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Girl in red hoodie checks phone while standing nearby."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Girl in green pulls out folded paper from box."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Girl in green examines paper closely."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "Girl in red shifts weight while continuing to use phone."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a dimly lit indoor room with yellow walls, two children interact with objects. A girl in a green long-sleeve shirt and orange apron sits on a wheeled platform holding a cardboard box, opening it to reveal papers. Meanwhile, another girl in a red hoodie and patterned skirt stands nearby, focused on her smartphone. The room contains scattered dumbbells, a red stool, and various household items, creating a casual, cluttered environment."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.88,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

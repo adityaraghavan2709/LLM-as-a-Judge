@@ -1,0 +1,103 @@
+{
+    "video_filename": "snuggling_blanket_bed5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information provided."
+            },
+            "visual": {
+                "summary": "A person in a bedroom changes from a white top into a leopard print top, interacts with a bed and wardrobe, lies down, and then walks towards the camera.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "female",
+                            "wearing green skirt",
+                            "wearing black leggings",
+                            "wearing red shoes"
+                        ]
+                    },
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white sheets",
+                            "messy"
+                        ]
+                    },
+                    {
+                        "name": "wardrobe",
+                        "attributes": [
+                            "wooden",
+                            "tall"
+                        ]
+                    },
+                    {
+                        "name": "white top",
+                        "attributes": [
+                            "long sleeve",
+                            "v-neck"
+                        ]
+                    },
+                    {
+                        "name": "leopard print top",
+                        "attributes": [
+                            "jacket",
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "green skirt",
+                        "attributes": [
+                            "short"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person stands in a bedroom wearing a white top and green skirt."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The person sits on the edge of the bed."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The person takes off the white top."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The person puts on a leopard print top."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person stands up and adjusts the new top."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person bends down near the bed."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The person lies down on the bed under the covers."
+                    },
+                    {
+                        "timestamp": "00:19",
+                        "description": "The person gets up and walks towards the camera."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a bedroom changing clothes. The person starts by standing in a white top and green skirt, then sits on the bed to remove the white top. They proceed to put on a leopard print top. After standing up and adjusting the clothing, they bend down near the bed, lie down under the covers, and finally get up to walk towards the camera."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.28,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

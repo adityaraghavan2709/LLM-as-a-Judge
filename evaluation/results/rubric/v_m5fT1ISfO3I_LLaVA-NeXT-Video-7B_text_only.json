@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_m5fT1ISfO3I",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the `audio_cues` field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the `audio.summary` field contains a placeholder string 'string'. The `timestamp` values in `actions` are not valid time formats (e.g., '000:00' and '000:0')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is decent but could be more descriptive. It mentions 'multiple vehicles' but doesn't specify the types as well as the visual summary does. It also lacks details about the 'busy highway at night' aspect that could be inferred from the visual summary and scene type."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are inconsistencies. The `scene_type` is 'Highway at night', but the `searchable_text` only mentions 'highway at night' without the 'busy' aspect. The `objects` list includes a white car, a black car, and a white truck. However, the `actions` describe relationships between a 'black car' and a 'white car', and a 'white car' and a 'white truck', and a 'white truck' and a 'white car'. The timestamps in actions are invalid and inconsistent. The audio transcript is 'None', which is plausible but not very informative. The audio cues and summary are placeholders."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the described scene of a busy highway with cars and trucks at night is plausible. The objects and their colors are also plausible. However, the actions described are somewhat generic and the relationships between vehicles (e.g., 'driving in the back of') could be more specific or detailed for a dashcam context."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the `audio_cues` field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the `audio.summary` field contains a placeholder string 'string'. The `timestamp` values in `actions` are not valid time formats (e.g., '000:00' and '000:0').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is decent but could be more descriptive. It mentions 'multiple vehicles' but doesn't specify the types as well as the visual summary does. It also lacks details about the 'busy highway at night' aspect that could be inferred from the visual summary and scene type.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are inconsistencies. The `scene_type` is 'Highway at night', but the `searchable_text` only mentions 'highway at night' without the 'busy' aspect. The `objects` list includes a white car, a black car, and a white truck. However, the `actions` describe relationships between a 'black car' and a 'white car', and a 'white car' and a 'white truck', and a 'white truck' and a 'white car'. The timestamps in actions are invalid and inconsistent. The audio transcript is 'None', which is plausible but not very informative. The audio cues and summary are placeholders.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the described scene of a busy highway with cars and trucks at night is plausible. The objects and their colors are also plausible. However, the actions described are somewhat generic and the relationships between vehicles (e.g., 'driving in the back of') could be more specific or detailed for a dashcam context.\"\n    }\n  ]\n}"
+}

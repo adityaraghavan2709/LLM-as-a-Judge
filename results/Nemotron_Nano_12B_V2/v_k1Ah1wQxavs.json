@@ -1,0 +1,75 @@
+{
+    "video_filename": "v_k1Ah1wQxavs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "wind noise",
+                    "distant traffic horns"
+                ],
+                "summary": "Ambient highway sounds with occasional vehicle noises"
+            },
+            "visual": {
+                "summary": "Sunny day highway traffic with mixed vehicles including SUVs, trucks, and cars in multiple lanes",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "SUV",
+                        "attributes": [
+                            "blue",
+                            "Jeep",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "white",
+                            "large trailer",
+                            "H&M advertisement"
+                        ]
+                    },
+                    {
+                        "name": "road sign",
+                        "attributes": [
+                            "green highway sign",
+                            "directional arrows"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Jeep SUV enters frame from left lane"
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "White truck with H&M trailer merges into right lane"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Blue container truck passes in left lane"
+                    },
+                    {
+                        "timestamp": "00:22",
+                        "description": "White sedan changes lanes to right"
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Green highway sign becomes visible overhead"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording shows a sunny day on a busy highway with multiple lanes of traffic. Vehicles include a blue Jeep SUV, a white truck with an H&M-branded trailer, and a large blue container truck. The footage captures typical highway activity including lane changes, merging trucks, and passing vehicles. Green directional signs appear overhead, and the road features visible lane markings and roadside vegetation. The scene progresses from morning to midday with consistent traffic flow."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.89,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

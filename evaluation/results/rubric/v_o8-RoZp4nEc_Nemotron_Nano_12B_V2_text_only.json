@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_o8-RoZp4nEc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and action elements. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the 'construction crane' or the 'golf cart's' movement."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'city street during daylight' scene type. The objects described are present in the visual summary and actions. The searchable_text accurately reflects the content of the visual summary, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described elements (city street, vehicles, buildings, construction, stop sign, power lines) are highly plausible for an 'outdoor_dashcam' domain. The inclusion of a 'golf cart' is slightly less common for a typical dashcam scenario but not entirely implausible in certain urban or campus environments. The details provided for objects and actions are specific enough."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and action elements. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the 'construction crane' or the 'golf cart's' movement.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'city street during daylight' scene type. The objects described are present in the visual summary and actions. The searchable_text accurately reflects the content of the visual summary, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described elements (city street, vehicles, buildings, construction, stop sign, power lines) are highly plausible for an 'outdoor_dashcam' domain. The inclusion of a 'golf cart' is slightly less common for a typical dashcam scenario but not entirely implausible in certain urban or campus environments. The details provided for objects and actions are specific enough.\"\n    }\n  ]\n}\n```"
+}

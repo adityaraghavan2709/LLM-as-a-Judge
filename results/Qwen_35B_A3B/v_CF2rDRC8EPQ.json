@@ -1,0 +1,109 @@
+{
+    "video_filename": "v_CF2rDRC8EPQ.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rain",
+                    "wind",
+                    "engine hum",
+                    "tires on wet pavement"
+                ],
+                "summary": "The audio consists of ambient environmental sounds typical of driving in rain, including the rhythmic sound of rain hitting the vehicle and windshield, wind noise, and the hum of the engine and tires on the wet road surface."
+            },
+            "visual": {
+                "summary": "Dashcam footage shows a vehicle driving on a wet highway in rainy conditions, passing other cars before a silver minivan ahead loses control, swerves into the ego vehicle's lane, and crashes into its side.",
+                "scene_type": "Highway on a rainy day",
+                "objects": [
+                    {
+                        "name": "Australian flag",
+                        "attributes": [
+                            "blue",
+                            "attached to vehicle",
+                            "waving"
+                        ]
+                    },
+                    {
+                        "name": "white vehicle hood",
+                        "attributes": [
+                            "ego vehicle",
+                            "wet"
+                        ]
+                    },
+                    {
+                        "name": "silver minivan",
+                        "attributes": [
+                            "damaged",
+                            "swerving",
+                            "crashed"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "passing"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green",
+                            "yellow",
+                            "text visible"
+                        ]
+                    },
+                    {
+                        "name": "raindrops",
+                        "attributes": [
+                            "on windshield",
+                            "blurred"
+                        ]
+                    },
+                    {
+                        "name": "windshield wipers",
+                        "attributes": [
+                            "moving",
+                            "blurring view"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle is driving on a wet multi-lane highway, passing a black SUV on the left."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The vehicle continues driving, approaching a curve and an exit sign for Narellan Road."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "A silver minivan is driving in the right lane ahead of the ego vehicle."
+                    },
+                    {
+                        "timestamp": "00:23",
+                        "description": "The silver minivan suddenly swerves to the left, crossing into the ego vehicle's path."
+                    },
+                    {
+                        "timestamp": "00:26",
+                        "description": "The silver minivan collides with the front left side of the ego vehicle, causing visible damage to the minivan's front end."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The ego vehicle continues driving forward, passing the stationary and damaged silver minivan on the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a vehicle driving on a wet highway during rainy weather. An Australian flag is mounted on the front of the ego vehicle. The vehicle passes a black SUV and approaches an exit. A silver minivan driving ahead in the right lane suddenly swerves left across the ego vehicle's path. The minivan collides with the side of the ego vehicle, sustaining significant front-end damage. The ego vehicle continues driving past the crashed minivan."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.85,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

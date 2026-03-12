@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It includes details about the road, vegetation, traffic mirror, accident aftermath, and the presence of law enforcement. The inclusion of a date in the searchable text that contradicts the action timestamps is a minor inconsistency, but the overall quality for retrieval is high."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are several inconsistencies. The `searchable_text` mentions a date of 'February 4, 2010', while an action timestamp at '00:00' includes a text overlay with a future date 'JUNE, 18TH IN 2025'. The `audio.summary` states 'No audio information available', but the `audio.transcript` and `audio_cues` are listed as 'None', which is slightly less informative than a clear statement of absence. The objects listed (police car, police officer, debris) are not explicitly mentioned in the `actions` descriptions, although they are implied by the accident scene."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (rural road, dashcam footage, accident scene with a damaged sedan, police presence, traffic mirror) are highly plausible for the 'outdoor_dashcam' domain. The details like 'crumpled hood', 'detached bumper', 'double yellow lines', and 'convex mirror' add specificity and realism."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It includes details about the road, vegetation, traffic mirror, accident aftermath, and the presence of law enforcement. The inclusion of a date in the searchable text that contradicts the action timestamps is a minor inconsistency, but the overall quality for retrieval is high.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are several inconsistencies. The `searchable_text` mentions a date of 'February 4, 2010', while an action timestamp at '00:00' includes a text overlay with a future date 'JUNE, 18TH IN 2025'. The `audio.summary` states 'No audio information available', but the `audio.transcript` and `audio_cues` are listed as 'None', which is slightly less informative than a clear statement of absence. The objects listed (police car, police officer, debris) are not explicitly mentioned in the `actions` descriptions, although they are implied by the accident scene.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (rural road, dashcam footage, accident scene with a damaged sedan, police presence, traffic mirror) are highly plausible for the 'outdoor_dashcam' domain. The details like 'crumpled hood', 'detached bumper', 'double yellow lines', and 'convex mirror' add specificity and realism.\"\n    }\n  ]\n}\n```"
+}

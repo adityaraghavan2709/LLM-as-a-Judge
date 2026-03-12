@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_wpLE1KP9H7Y",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The schema is mostly followed, but the `audio_cues` field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the `summary` field under `modalities.audio` is also a placeholder string 'string'. These should be actual data or null if not applicable."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very generic and lacks detail. It does not reflect the specific objects and actions described in the visual summary or the domain. It could be significantly improved by including more descriptive terms."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are minor inconsistencies. The `audio.transcript` is 'None', which is acceptable, but the `audio.audio_cues` and `audio.summary` are placeholders. The `searchable_text` is too generic and doesn't fully align with the detailed visual summary and actions. The attributes listed for objects (e.g., 'color', 'make', 'model', 'license plate') are not reflected in the actions or visual summary, making them seem like generic placeholders rather than specific observations."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the described scene, objects (cars, trucks, pedestrians), and actions (turning, driving, crossing) are highly plausible for this domain. The level of detail in object attributes is appropriate for a dashcam context, although these attributes are not utilized in the actions or summary."
+    }
+  ],
+  "average_score": 3.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The schema is mostly followed, but the `audio_cues` field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the `summary` field under `modalities.audio` is also a placeholder string 'string'. These should be actual data or null if not applicable.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very generic and lacks detail. It does not reflect the specific objects and actions described in the visual summary or the domain. It could be significantly improved by including more descriptive terms.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are minor inconsistencies. The `audio.transcript` is 'None', which is acceptable, but the `audio.audio_cues` and `audio.summary` are placeholders. The `searchable_text` is too generic and doesn't fully align with the detailed visual summary and actions. The attributes listed for objects (e.g., 'color', 'make', 'model', 'license plate') are not reflected in the actions or visual summary, making them seem like generic placeholders rather than specific observations.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the described scene, objects (cars, trucks, pedestrians), and actions (turning, driving, crossing) are highly plausible for this domain. The level of detail in object attributes is appropriate for a dashcam context, although these attributes are not utilized in the actions or summary.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_iq7iNbinD6Y",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'city street during daylight' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (truck, cars, buildings, streetlights, vegetation) and their attributes (colors, materials, labels) are accurately represented. The actions of the truck moving forward and cars being stationary or moving slowly are also correct."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary captures the main elements of the scene. However, it could be more comprehensive by mentioning the crosswalks and the specific businesses visible on the buildings, which are somewhat detailed in the searchable text. No audio cues are expected or provided, so that aspect is complete."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "The actions are described with timestamps, but the timestamps are very close together (00:00, 00:01, 00:02) and do not reflect the full duration of the video. The descriptions are very general and could be more specific to the changes occurring over time, such as the slight speed changes of the truck or the movement of other vehicles."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides a good overview of the scene. It mentions key details like the truck's label, the types of buildings, and the weather. It could be slightly improved by incorporating more specific details about the surrounding environment or any subtle actions that might be relevant for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.333333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'city street during daylight' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (truck, cars, buildings, streetlights, vegetation) and their attributes (colors, materials, labels) are accurately represented. The actions of the truck moving forward and cars being stationary or moving slowly are also correct.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary captures the main elements of the scene. However, it could be more comprehensive by mentioning the crosswalks and the specific businesses visible on the buildings, which are somewhat detailed in the searchable text. No audio cues are expected or provided, so that aspect is complete.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"The actions are described with timestamps, but the timestamps are very close together (00:00, 00:01, 00:02) and do not reflect the full duration of the video. The descriptions are very general and could be more specific to the changes occurring over time, such as the slight speed changes of the truck or the movement of other vehicles.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides a good overview of the scene. It mentions key details like the truck's label, the types of buildings, and the weather. It could be slightly improved by incorporating more specific details about the surrounding environment or any subtle actions that might be relevant for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

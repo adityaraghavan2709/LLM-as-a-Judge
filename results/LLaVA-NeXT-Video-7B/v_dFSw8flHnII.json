@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_dFSw8flHnII.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horns\", \"engine revving\", \"tire noise\"],\n      \"summary\": \"A car drives through a busy intersection with traffic lights and other vehicles.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car drives through a busy intersection with traffic lights and other vehicles.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: white\", \"make: Toyota\", \"model: Camry\"]\n        },\n        {\n          \"name\": \"traffic light\",\n          \"attributes\": [\"color: green\"]\n        },\n        {\n          \"name\": \"other vehicles\",\n          \"attributes\": [\"color: red\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"A car drives through a busy intersection with traffic lights and other vehicles.\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A car drives through a busy intersection with traffic lights and other vehicles at night.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 57.28,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

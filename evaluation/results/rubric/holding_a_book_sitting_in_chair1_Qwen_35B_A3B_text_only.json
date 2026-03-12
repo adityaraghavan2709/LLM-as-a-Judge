@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and setting. It could be slightly more comprehensive by including details like 'computer monitors' or 'headphones' for better retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The visual summary, objects, actions, and searchable text all describe the same scene in a home office. The domain 'indoor_charades' is plausible given the described actions, though the actions themselves are not typical charades. The audio section correctly indicates no information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the scene is plausible for an indoor setting, the actions described (sitting, relaxing, putting on headphones, reading) are not typical charades actions, which usually involve miming. The objects and scene are specific and plausible for a home office."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and setting. It could be slightly more comprehensive by including details like 'computer monitors' or 'headphones' for better retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The visual summary, objects, actions, and searchable text all describe the same scene in a home office. The domain 'indoor_charades' is plausible given the described actions, though the actions themselves are not typical charades. The audio section correctly indicates no information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene is plausible for an indoor setting, the actions described (sitting, relaxing, putting on headphones, reading) are not typical charades actions, which usually involve miming. The objects and scene are specific and plausible for a home office.\"\n    }\n  ]\n}\n```"
+}

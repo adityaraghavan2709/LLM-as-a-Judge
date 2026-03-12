@@ -1,0 +1,111 @@
+{
+    "video_filename": "v_ykmhzbTHUI4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "motorcycle engine",
+                    "wind noise",
+                    "traffic sounds"
+                ],
+                "summary": "The audio consists primarily of the motorcycle engine running and wind noise, typical of a dashcam recording from a moving vehicle."
+            },
+            "visual": {
+                "summary": "A first-person perspective video of a motorcycle ride on a sunny day, featuring the rider overtaking a black sedan and having a friendly interaction with a driver in a grey sedan who gives a thumbs-up.",
+                "scene_type": "Suburban commercial street",
+                "objects": [
+                    {
+                        "name": "motorcycle",
+                        "attributes": [
+                            "black",
+                            "handlebars",
+                            "mirrors",
+                            "dashboard"
+                        ]
+                    },
+                    {
+                        "name": "black sedan",
+                        "attributes": [
+                            "Infiniti",
+                            "license plate 9MGG838"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "Nissan Altima",
+                            "driver visible"
+                        ]
+                    },
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "Ford Focus",
+                            "license plate 7LAR930"
+                        ]
+                    },
+                    {
+                        "name": "Tesla",
+                        "attributes": [
+                            "grey",
+                            "Model 3"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "yellow"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "commercial",
+                            "shops"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The motorcycle is driving down a multi-lane road, following a black Infiniti sedan."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The motorcycle overtakes the black Infiniti on the left side."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The motorcycle approaches an intersection with traffic lights and other cars."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "A grey Nissan sedan pulls up alongside the motorcycle on the right."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The driver of the grey Nissan, a woman, looks at the camera, smiles, and gives a thumbs-up gesture."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The camera angle shifts to show the driver more clearly as she continues to smile and gesture."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The motorcycle continues driving forward, passing the grey sedan."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A first-person view from a motorcycle driving on a sunny suburban street. The rider follows and then overtakes a black Infiniti sedan. Later, the rider approaches an intersection and is joined by a grey Nissan Altima on the right. The driver of the Nissan, a woman, looks over, smiles, and gives a friendly thumbs-up to the motorcyclist. The video captures the interaction and the surrounding traffic, including a silver Ford Focus and a grey Tesla."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 34.37,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_Bob0FFbyw5c",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing specific details about the scene, objects, and actions. It includes information not explicitly in the visual summary or actions, such as the specific highway signs and the make/model of the SUV, which enhances its retrievability. However, it could be slightly more concise while retaining key information."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The searchable text accurately reflects and expands upon the visual and action descriptions. Audio cues are also consistent with a driving scenario."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway, express lanes, overhead signs, merging SUV, yellow warning signs, dry hills) are highly plausible for an 'outdoor_dashcam' domain. The details are specific (e.g., 'grey Hyundai Tucson SUV', 'Route 241 South', 'NO EXIT NEXT 10 MILES') and not generic, contributing to a realistic scenario."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing specific details about the scene, objects, and actions. It includes information not explicitly in the visual summary or actions, such as the specific highway signs and the make/model of the SUV, which enhances its retrievability. However, it could be slightly more concise while retaining key information.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The searchable text accurately reflects and expands upon the visual and action descriptions. Audio cues are also consistent with a driving scenario.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway, express lanes, overhead signs, merging SUV, yellow warning signs, dry hills) are highly plausible for an 'outdoor_dashcam' domain. The details are specific (e.g., 'grey Hyundai Tucson SUV', 'Route 241 South', 'NO EXIT NEXT 10 MILES') and not generic, contributing to a realistic scenario.\"\n    }\n  ]\n}\n```"
+}

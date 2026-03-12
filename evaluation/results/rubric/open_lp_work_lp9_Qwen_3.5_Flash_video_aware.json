@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "open_lp_work_lp9",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type 'indoor room with green walls' accurately describes the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (man, pillow, table, laptop, cloth, wall) and their attributes are accurately identified. The actions described (sitting, adjusting cloth, picking up laptop, opening, placing, using) are also visually consistent with the frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 5,
+      "reasoning": "All major objects and actions are captured. The summary and individual action descriptions provide a comprehensive overview of the video's content. The audio section correctly notes the absence of audio."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "Actions are described with timestamps, providing a good sense of temporal order. However, the timestamps are very close together and could potentially be more precise if the video allowed for finer-grained analysis. The sequence of actions is logical."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is descriptive, concise, and effectively summarizes the key elements of the video, making it highly useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.833333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type 'indoor room with green walls' accurately describes the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (man, pillow, table, laptop, cloth, wall) and their attributes are accurately identified. The actions described (sitting, adjusting cloth, picking up laptop, opening, placing, using) are also visually consistent with the frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 5,\n      \"reasoning\": \"All major objects and actions are captured. The summary and individual action descriptions provide a comprehensive overview of the video's content. The audio section correctly notes the absence of audio.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"Actions are described with timestamps, providing a good sense of temporal order. However, the timestamps are very close together and could potentially be more precise if the video allowed for finer-grained analysis. The sequence of actions is logical.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is descriptive, concise, and effectively summarizes the key elements of the video, making it highly useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

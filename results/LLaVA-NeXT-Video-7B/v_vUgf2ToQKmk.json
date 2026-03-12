@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_vUgf2ToQKmk.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horn\", \"engine revving\", \"tire noise\"],\n      \"summary\": \"A car driving on a highway with traffic and weather conditions.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car driving on a highway with traffic and weather conditions.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: Toyota\", \"model: Camry\", \"year: 2015\"]\n        }\n    ],\n    \"actions\": [\n      \"timestamp\": \"000:05\",\n      \"description\": \"A car driving on a highway at night.\"\n    ]\n  },\n  \"searchable_text\": \"A car driving on a highway at night with traffic and weather conditions.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 17.41,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

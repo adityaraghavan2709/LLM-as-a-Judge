@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_CF2rDRC8EPQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. It is missing the 'modalities.visual' and 'searchable_text' fields, which are required by the schema. The 'audio_cues' field is also not a valid JSON type (it should be an array of strings, not a string literal 'list of environmental sounds'). The 'transcript' field is also incomplete."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is entirely missing, making it impossible to evaluate its quality."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "The provided audio summary mentions a 'rainy day on the highway' and 'tires on the wet road', which aligns with the 'outdoor_dashcam' domain. However, the lack of visual information and the incomplete nature of the audio section prevent a thorough consistency check. The 'audio_cues' field is also inconsistently formatted."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The audio summary describing sounds of a 'rainy day on the highway' and 'tires on the wet road' is plausible for an 'outdoor_dashcam' domain. However, the lack of visual details and the generic nature of 'environmental sounds' prevent a higher score."
+    }
+  ],
+  "average_score": 2.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. It is missing the 'modalities.visual' and 'searchable_text' fields, which are required by the schema. The 'audio_cues' field is also not a valid JSON type (it should be an array of strings, not a string literal 'list of environmental sounds'). The 'transcript' field is also incomplete.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is entirely missing, making it impossible to evaluate its quality.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"The provided audio summary mentions a 'rainy day on the highway' and 'tires on the wet road', which aligns with the 'outdoor_dashcam' domain. However, the lack of visual information and the incomplete nature of the audio section prevent a thorough consistency check. The 'audio_cues' field is also inconsistently formatted.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary describing sounds of a 'rainy day on the highway' and 'tires on the wet road' is plausible for an 'outdoor_dashcam' domain. However, the lack of visual details and the generic nature of 'environmental sounds' prevent a higher score.\"\n    }\n  ]\n}\n```"
+}

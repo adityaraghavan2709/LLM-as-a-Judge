@@ -1,0 +1,95 @@
+{
+    "video_filename": "v_yGTcu7Y9bLE.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "wind",
+                    "traffic horns"
+                ],
+                "summary": "Engine noise, wind, and occasional traffic sounds."
+            },
+            "visual": {
+                "summary": "A busy highway with multiple lanes, cars, trucks, and a pedestrian. A collision occurs between a red Hyundai Ioniq and a blue BMW, followed by a pedestrian crossing the road.",
+                "scene_type": "highway during daytime",
+                "objects": [
+                    {
+                        "name": "BMW",
+                        "attributes": [
+                            "blue",
+                            "license plate YGI2 YZH"
+                        ]
+                    },
+                    {
+                        "name": "Hyundai Ioniq",
+                        "attributes": [
+                            "red",
+                            "license plate HV72 ZMP"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "male",
+                            "white shirt",
+                            "blue shorts"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "yellow"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "multi-lane"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "speed limit",
+                            "construction"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "15:46:34",
+                        "description": "Red Hyundai Ioniq swerves into the lane of the blue BMW, causing a collision."
+                    },
+                    {
+                        "timestamp": "15:46:45",
+                        "description": "BMW driver applies brakes and swerves to avoid further impact."
+                    },
+                    {
+                        "timestamp": "15:46:50",
+                        "description": "Hyundai Ioniq driver exits the vehicle and walks toward the roadside."
+                    },
+                    {
+                        "timestamp": "15:47:09",
+                        "description": "Pedestrian crosses the road near the collision site."
+                    },
+                    {
+                        "timestamp": "15:47:55",
+                        "description": "Video ends with the pedestrian still on the road and traffic resuming."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a busy highway scene where a red Hyundai Ioniq suddenly swerves into the lane of a blue BMW, resulting in a collision. The BMW driver reacts by braking and swerving, while the Hyundai driver exits the vehicle. A pedestrian is seen crossing the road near the collision site. The footage includes traffic lights, an overpass, and various road signs under clear daytime conditions."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 14.0,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

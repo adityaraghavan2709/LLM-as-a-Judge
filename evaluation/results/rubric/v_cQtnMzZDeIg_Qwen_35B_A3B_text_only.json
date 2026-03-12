@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_cQtnMzZDeIg",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing a good narrative of the visual summary and incorporating details about the environment and actions. It effectively summarizes the key elements for retrieval. It could be slightly improved by mentioning the specific type of SUV or the presence of other vehicles explicitly mentioned in the visual summary but not in the searchable text."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible driving scenario. The searchable text reflects the visual summary. Minor inconsistencies include the searchable text mentioning 'silver sedan' and 'white SUV' which are not listed in the objects, and the visual summary mentioning 'urban intersection' while the scene type is 'suburban road transitioning to urban intersection'."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The audio cues are typical of driving, and the visual elements like the road, trees, guardrail, traffic lights, and the progression from a suburban to an urban intersection are all very specific and realistic for this domain."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing a good narrative of the visual summary and incorporating details about the environment and actions. It effectively summarizes the key elements for retrieval. It could be slightly improved by mentioning the specific type of SUV or the presence of other vehicles explicitly mentioned in the visual summary but not in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible driving scenario. The searchable text reflects the visual summary. Minor inconsistencies include the searchable text mentioning 'silver sedan' and 'white SUV' which are not listed in the objects, and the visual summary mentioning 'urban intersection' while the scene type is 'suburban road transitioning to urban intersection'.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The audio cues are typical of driving, and the visual elements like the road, trees, guardrail, traffic lights, and the progression from a suburban to an urban intersection are all very specific and realistic for this domain.\"\n    }\n  ]\n}\n```"
+}

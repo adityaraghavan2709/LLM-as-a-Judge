@@ -1,0 +1,57 @@
+{
+    "video_filename": "open_lp_work_lp9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A man is sitting at a table with a laptop, possibly working or studying, while another person is present in the room."
+            },
+            "visual": {
+                "summary": "The room is indoors, possibly an office or a study area, with a table and chairs. The man is seated at the table with a laptop, and there is another person in the room, possibly a co-worker or a friend.",
+                "scene_type": "Office or Study",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "using laptop"
+                        ]
+                    },
+                    {
+                        "name": "other_person",
+                        "attributes": [
+                            "present in room"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The man starts working or studying at the table."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "The other person enters the room."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "The man continues working or studying."
+                    }
+                ]
+            },
+            "searchable_text": "A man working or studying at a table with a laptop, possibly in an office or study area, with another person present in the room."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 625.25,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.04
+    }
+}

@@ -1,0 +1,76 @@
+{
+    "video_filename": "v_z2zfW_aaZGU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "Ambient highway sounds including engine noise, wind, and occasional traffic."
+            },
+            "visual": {
+                "summary": "A vehicle travels on a multi-lane highway during daylight, passing other cars, trucks, and road signs under a clear sky.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "various models",
+                            "colors"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "large commercial vehicles"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green directional signs",
+                            "yellow exit signs"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall coniferous trees"
+                        ]
+                    },
+                    {
+                        "name": "bridge",
+                        "attributes": [
+                            "overpass structure"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "22:16:36",
+                        "description": "Vehicle merges into the right lane."
+                    },
+                    {
+                        "timestamp": "22:17:06",
+                        "description": "Sunlight creates glare on the windshield."
+                    },
+                    {
+                        "timestamp": "22:17:35",
+                        "description": "A truck passes the vehicle."
+                    },
+                    {
+                        "timestamp": "22:18:04",
+                        "description": "A car exits the highway via an off-ramp."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a vehicle driving on a busy highway during the day. The footage shows multiple lanes of traffic with cars, trucks, and road signs visible. The sky is clear, and the road is lined with tall trees. A bridge overpass is seen in the distance, and the vehicle passes under it. The windshield has a noticeable crack, and the sun creates glare at times. The video includes timestamps indicating the time of day as late afternoon."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 13.66,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

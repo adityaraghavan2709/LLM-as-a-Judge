@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_ykmhzbTHUI4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all top-level fields and nested structures for modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately summarizes the key events and entities described in the visual and audio modalities. It includes specific details like car makes, models, and actions, making it highly effective for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the audio cues and visual summary. The objects mentioned (motorcycle, sedans, traffic lights, buildings) are present in the actions and the searchable text. The actions described are logical and follow a coherent narrative, matching the visual summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (specific car models like Infiniti, Nissan Altima, Ford Focus, Tesla), and actions (overtaking, interaction with another driver, traffic lights) are highly plausible for an 'outdoor_dashcam' domain, especially from a motorcycle's perspective. The details are specific and not generic."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all top-level fields and nested structures for modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately summarizes the key events and entities described in the visual and audio modalities. It includes specific details like car makes, models, and actions, making it highly effective for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the audio cues and visual summary. The objects mentioned (motorcycle, sedans, traffic lights, buildings) are present in the actions and the searchable text. The actions described are logical and follow a coherent narrative, matching the visual summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (specific car models like Infiniti, Nissan Altima, Ford Focus, Tesla), and actions (overtaking, interaction with another driver, traffic lights) are highly plausible for an 'outdoor_dashcam' domain, especially from a motorcycle's perspective. The details are specific and not generic.\"\n    }\n  ]\n}\n```"
+}

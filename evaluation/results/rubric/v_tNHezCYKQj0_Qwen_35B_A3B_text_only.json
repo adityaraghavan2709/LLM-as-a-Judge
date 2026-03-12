@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_tNHezCYKQj0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, capturing key events and objects. It could be slightly improved by including more specific details like the presence of guardrails or trees, and by ensuring the speed mentioned (50 MPH) aligns with the actions (58 MPH)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. The audio summary aligns with the domain. A minor inconsistency exists between the speed mentioned in the searchable text (50 MPH) and the speed in the actions (58 MPH)."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (sedan, semi-truck, guardrails, trees, bridge), and actions (driving, slowing down, overtaking) are highly plausible and specific for an 'outdoor_dashcam' domain. The audio cues also fit perfectly."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, capturing key events and objects. It could be slightly improved by including more specific details like the presence of guardrails or trees, and by ensuring the speed mentioned (50 MPH) aligns with the actions (58 MPH).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. The audio summary aligns with the domain. A minor inconsistency exists between the speed mentioned in the searchable text (50 MPH) and the speed in the actions (58 MPH).\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (sedan, semi-truck, guardrails, trees, bridge), and actions (driving, slowing down, overtaking) are highly plausible and specific for an 'outdoor_dashcam' domain. The audio cues also fit perfectly.\"\n    }\n  ]\n}\n```"
+}

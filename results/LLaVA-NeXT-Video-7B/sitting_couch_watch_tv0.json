@@ -1,0 +1,10 @@
+{
+    "video_filename": "sitting_couch_watch_tv0.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise\", \"conversation\", \"laughter\"],\n      \"summary\": \"Two young men playing a game of charades in a casual setting.\"\n    },\n    \"visual\": {\n      \"summary\": \"Two young men playing a game of charades in a casual setting.\",\n      \"scene_type\": \"Living room\",\n      \"objects\": [\n        {\n          \"name\": \"man\",\n          \"attributes\": [\"sitting\", \"playing game\", \"wearing hoodie\"]\n        },\n        {\n          \"name\": \"table\",\n          \"attributes\": [\"cluttered with game materials\"]\n        },\n        {\n          \"name\": \"book\",\n          \"attributes\": [\"on table\", \"opened\"]\n        },\n        {\n          \"name\": \"cup\",\n          \"attributes\": [\"on table\", \"empty\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"Man sitting down at table.\"\n        },\n        {\n          \"timestamp\": \"0:0:1\",\n          \"description\": \"Man picks up book.\"\n        },\n        {\n          \"timestamp\": \"0:0:2\",\n          \"description\": \"Man opens book.\"\n        },\n        {\n          \"timestamp\": \"0:0:3\",\n          \"description\": \"Man sets book down.\"\n        },\n        {\n          \"timestamp\": \"0:0:4\",\n          \"description\": \"Man picks up cup.\"\n        },\n        {\n          \"timestamp\": \"0:0:5\",\n          \"description\": \"Man sets cup down.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"Two young men playing a game of charades in a casual setting, with a cluttered table and a cup.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 787.19,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.08
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing a good narrative of the visual content. It effectively integrates information about the man, his actions, the objects, and the environment. It could be slightly improved by explicitly mentioning the 'indoor_charades' domain if it were relevant to the text itself, but as a general description, it's strong."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The 'searchable_text' accurately reflects the 'visual.summary', 'visual.objects', and 'visual.actions'. The domain 'indoor_charades' is plausible given the description of a person interacting with objects in a living room setting, which could be part of a charades game. The objects mentioned in the 'objects' list are also referenced or implied in the 'actions' and 'searchable_text'."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible. The actions described (a man interacting with a cloth, holding it, folding it) are consistent with someone acting out a charade. The objects and scene (living room, armchair, sofa, cabinet, toys) are typical for an indoor setting where such a game might be played. The specificity of the objects (e.g., 'red car', 'wooden display cabinet') adds to the plausibility."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing a good narrative of the visual content. It effectively integrates information about the man, his actions, the objects, and the environment. It could be slightly improved by explicitly mentioning the 'indoor_charades' domain if it were relevant to the text itself, but as a general description, it's strong.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The 'searchable_text' accurately reflects the 'visual.summary', 'visual.objects', and 'visual.actions'. The domain 'indoor_charades' is plausible given the description of a person interacting with objects in a living room setting, which could be part of a charades game. The objects mentioned in the 'objects' list are also referenced or implied in the 'actions' and 'searchable_text'.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible. The actions described (a man interacting with a cloth, holding it, folding it) are consistent with someone acting out a charade. The objects and scene (living room, armchair, sofa, cabinet, toys) are typical for an indoor setting where such a game might be played. The specificity of the objects (e.g., 'red car', 'wooden display cabinet') adds to the plausibility.\"\n    }\n  ]\n}\n```"
+}

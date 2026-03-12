@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_Mz-Grd8JQJM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The output is missing the 'objects' and 'actions' fields within 'modalities.visual', which are required by the schema. The 'audio_cues' field is present but contains a placeholder string instead of actual cues."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is descriptive but lacks specific details that would be useful for embedding-based retrieval. It mentions 'multiple cars and trucks' but doesn't specify types, colors, or relative positions beyond general lane assignments. The statement 'no discernible actions' is also a missed opportunity for detail."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are highly consistent, describing the same scene. The searchable text is also consistent with both summaries. However, the audio summary mentions 'no discernible audio cues' while the audio_cues field contains a placeholder, creating a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene of a busy highway with cars and trucks in cloudy weather is plausible for an 'outdoor_dashcam' domain. The mention of specific lane assignments for a white car and truck adds a reasonable level of detail. However, the lack of any described actions or specific object details prevents a perfect score."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The output is missing the 'objects' and 'actions' fields within 'modalities.visual', which are required by the schema. The 'audio_cues' field is present but contains a placeholder string instead of actual cues.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is descriptive but lacks specific details that would be useful for embedding-based retrieval. It mentions 'multiple cars and trucks' but doesn't specify types, colors, or relative positions beyond general lane assignments. The statement 'no discernible actions' is also a missed opportunity for detail.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are highly consistent, describing the same scene. The searchable text is also consistent with both summaries. However, the audio summary mentions 'no discernible audio cues' while the audio_cues field contains a placeholder, creating a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene of a busy highway with cars and trucks in cloudy weather is plausible for an 'outdoor_dashcam' domain. The mention of specific lane assignments for a white car and truck adds a reasonable level of detail. However, the lack of any described actions or specific object details prevents a perfect score.\"\n    }\n  ]\n}\n```"
+}

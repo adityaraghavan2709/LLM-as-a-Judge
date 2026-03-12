@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_dFSw8flHnII",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the colors of the cars or the specific traffic light changes."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'urban intersection at night' scene type. The objects (traffic lights, cars, streetlights, buildings, gas station) are all relevant to the scene. The actions described (approaching intersection, entering tunnel, lights changing, accelerating, approaching gas station) are plausible within the context of a dashcam recording of an urban intersection. The searchable_text accurately reflects the visual summary, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. An urban intersection at night, with traffic lights, various colored cars, streetlights, buildings, and a gas station, is a very common scenario for dashcam footage. The actions are also typical of driving in such an environment."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the colors of the cars or the specific traffic light changes.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'urban intersection at night' scene type. The objects (traffic lights, cars, streetlights, buildings, gas station) are all relevant to the scene. The actions described (approaching intersection, entering tunnel, lights changing, accelerating, approaching gas station) are plausible within the context of a dashcam recording of an urban intersection. The searchable_text accurately reflects the visual summary, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. An urban intersection at night, with traffic lights, various colored cars, streetlights, buildings, and a gas station, is a very common scenario for dashcam footage. The actions are also typical of driving in such an environment.\"\n    }\n  ]\n}\n```"
+}

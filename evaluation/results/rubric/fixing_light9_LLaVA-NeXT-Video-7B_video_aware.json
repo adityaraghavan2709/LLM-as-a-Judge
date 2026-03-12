@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fixing_light9",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 1,
+      "reasoning": "The domain is classified as 'indoor_charades', which is incorrect. The video shows a person in what appears to be a garage or basement, not a setting for charades. The scene type is correctly identified as 'Indoor'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The visual description is generally accurate in identifying a washing machine, dryer, and pile of clothes. However, the scene is very cluttered, and the description could be more detailed about the overall environment and other visible items like the car, mirror, and boxes. The action description is very generic."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 2,
+      "reasoning": "The description is incomplete. It misses several prominent objects like the red car, the full-length mirror, and the numerous boxes and storage containers. The action of the person interacting with the washing machine is not described in detail, only a generic 'working'."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The action is described with a single timestamp '0:00:0' and a generic description that applies to the entire video. There is no breakdown of actions over time or specific events captured with timestamps."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text is too generic and repetitive. It simply repeats the summary and doesn't provide specific details that would be useful for embedding-based retrieval. It lacks descriptive keywords about the clutter, the specific items, or the actions being performed."
+    }
+  ],
+  "average_score": 2.3333333333333335,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 1,\n      \"reasoning\": \"The domain is classified as 'indoor_charades', which is incorrect. The video shows a person in what appears to be a garage or basement, not a setting for charades. The scene type is correctly identified as 'Indoor'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The visual description is generally accurate in identifying a washing machine, dryer, and pile of clothes. However, the scene is very cluttered, and the description could be more detailed about the overall environment and other visible items like the car, mirror, and boxes. The action description is very generic.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 2,\n      \"reasoning\": \"The description is incomplete. It misses several prominent objects like the red car, the full-length mirror, and the numerous boxes and storage containers. The action of the person interacting with the washing machine is not described in detail, only a generic 'working'.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The action is described with a single timestamp '0:00:0' and a generic description that applies to the entire video. There is no breakdown of actions over time or specific events captured with timestamps.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text is too generic and repetitive. It simply repeats the summary and doesn't provide specific details that would be useful for embedding-based retrieval. It lacks descriptive keywords about the clutter, the specific items, or the actions being performed.\"\n    }\n  ]\n}\n```"
+}

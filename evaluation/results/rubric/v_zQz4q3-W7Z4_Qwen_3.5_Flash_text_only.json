@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_zQz4q3-W7Z4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected data types."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and object/action details. It provides good context for embedding-based retrieval. It could be slightly improved by including more specific details about the actions or the environment if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The searchable_text accurately summarizes and integrates information from the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (red Jeep Grand Cherokee, grey SUV, black SUV, white cars, trees, guardrail, road markings), and actions (merging, following) are highly plausible and specific for an 'outdoor_dashcam' domain on a highway. The details like 'New York license plate' add to the specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected data types.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and object/action details. It provides good context for embedding-based retrieval. It could be slightly improved by including more specific details about the actions or the environment if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The searchable_text accurately summarizes and integrates information from the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (red Jeep Grand Cherokee, grey SUV, black SUV, white cars, trees, guardrail, road markings), and actions (merging, following) are highly plausible and specific for an 'outdoor_dashcam' domain on a highway. The details like 'New York license plate' add to the specificity.\"\n    }\n  ]\n}\n```"
+}

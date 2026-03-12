@@ -1,0 +1,91 @@
+{
+    "video_filename": "snuggling_blanket_bed3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "footsteps",
+                    "rustling fabric",
+                    "laptop keyboard clicks"
+                ],
+                "summary": "A person wakes up, interacts with objects, and leaves a room."
+            },
+            "visual": {
+                "summary": "A person wakes up on a couch, interacts with a blanket and shoes, uses a laptop, and walks to a kitchen.",
+                "scene_type": "living room with kitchen in background",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "red",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "silver",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "shoes",
+                        "attributes": [
+                            "white",
+                            "laced"
+                        ]
+                    },
+                    {
+                        "name": "blanket",
+                        "attributes": [
+                            "gray",
+                            "striped"
+                        ]
+                    },
+                    {
+                        "name": "kitchen door",
+                        "attributes": [
+                            "green",
+                            "closed"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person lies asleep on couch under blanket."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person sits up and adjusts blanket."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person removes shoes and socks."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person uses laptop on coffee table."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Person stands up and walks toward kitchen."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person opens green door to kitchen."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wakes up on a red couch covered with a gray striped blanket, removes white shoes and socks, uses a silver laptop on a coffee table, then stands up and walks through a green door into a kitchen with white tiled flooring."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.16,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

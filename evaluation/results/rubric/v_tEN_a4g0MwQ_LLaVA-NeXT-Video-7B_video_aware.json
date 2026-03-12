@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_tEN_a4g0MwQ",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam'. The scene type is also appropriate, although 'highway' might be too specific as it appears to be a regular road."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The summary is generally accurate, but it misses key details like the presence of other cars, traffic signals, and the specific road markings. The object detection for 'car' is too specific with make and model, which cannot be reliably determined from the provided frames. The action description is too generic and lacks specific details."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 2,
+      "reasoning": "The output is missing many important visual details such as other vehicles, traffic lights, road signs (including speed limit signs), and the overall context of the road. The audio section is marked as 'None' which is appropriate given no audio is provided, but the summary and actions are too high-level."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamp is listed as '000:00:00', which is not representative of the actual video frames. There is no temporal ordering or specific event timestamps provided."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The schema is not fully compliant. The 'objects' array has incorrect formatting for attributes, and the 'actions' array is missing the 'description' key and has an incorrect structure. The 'scene_type' is also not a standard enum value."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text is too generic and lacks specific details that would make it useful for embedding-based retrieval. It does not mention the road, other vehicles, or any specific environmental features."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam'. The scene type is also appropriate, although 'highway' might be too specific as it appears to be a regular road.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The summary is generally accurate, but it misses key details like the presence of other cars, traffic signals, and the specific road markings. The object detection for 'car' is too specific with make and model, which cannot be reliably determined from the provided frames. The action description is too generic and lacks specific details.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 2,\n      \"reasoning\": \"The output is missing many important visual details such as other vehicles, traffic lights, road signs (including speed limit signs), and the overall context of the road. The audio section is marked as 'None' which is appropriate given no audio is provided, but the summary and actions are too high-level.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamp is listed as '000:00:00', which is not representative of the actual video frames. There is no temporal ordering or specific event timestamps provided.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The schema is not fully compliant. The 'objects' array has incorrect formatting for attributes, and the 'actions' array is missing the 'description' key and has an incorrect structure. The 'scene_type' is also not a standard enum value.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text is too generic and lacks specific details that would make it useful for embedding-based retrieval. It does not mention the road, other vehicles, or any specific environmental features.\"\n    }\n  ]\n}\n```"
+}

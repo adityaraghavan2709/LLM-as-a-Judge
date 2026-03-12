@@ -1,0 +1,5 @@
+model,Completeness,Domain Accuracy,Domain Plausibility,Internal Consistency,Schema Compliance,Searchable Text Quality,Temporal Granularity,Visual Accuracy,overall_avg
+LLaVA-NeXT-Video-7B,2.5,4.8,3.82,3.41,3.9,2.57,1.25,3.05,3.33
+Nemotron_Nano_12B_V2,3.5,4.8,4.6,4.54,4.89,3.92,2.75,4,4.37
+Qwen_3.5_Flash,4,5,4.61,4.64,4.94,4.21,3.7,4.5,4.55
+Qwen_35B_A3B,3.95,5,4.54,4.61,4.94,4.2,3.7,4.45,4.53

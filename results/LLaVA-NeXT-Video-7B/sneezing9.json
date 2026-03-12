@@ -1,0 +1,40 @@
+{
+    "video_filename": "sneezing9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, indoor sounds"
+                ],
+                "summary": "A man is sitting on a staircase, holding a cup, and talking to someone off-camera."
+            },
+            "visual": {
+                "summary": "A man is sitting on a staircase, holding a cup, and talking to someone off-camera.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting, holding cup"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man is sitting on the staircase."
+                    }
+                ]
+            },
+            "searchable_text": "A man is sitting on a staircase, holding a cup, and talking to someone off-camera."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 39.86,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

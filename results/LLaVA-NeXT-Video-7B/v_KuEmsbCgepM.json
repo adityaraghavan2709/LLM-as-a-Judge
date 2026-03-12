@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_KuEmsbCgepM.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades | outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"string or 'None'\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"High-level 1-2 sentence overview\",\n      \"scene_type\": \"Specific location (e.g., 'kitchen', 'highway at night')\",\n      \"objects\": [\n        {\n          \"name\": \"object_name\",\n          \"attributes\": [\"attribute1\", \"attribute2\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"MM:SS\",\n          \"description\": \"Granular action description\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A comprehensive, prose-style description optimized for embedding models.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 17.52,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

@@ -1,0 +1,99 @@
+{
+    "video_filename": "fixing_light9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a white t-shirt and beanie enters a cluttered garage and interacts with a washing machine.",
+                "scene_type": "cluttered garage",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "white t-shirt",
+                            "beanie",
+                            "dark pants"
+                        ]
+                    },
+                    {
+                        "name": "washing machine",
+                        "attributes": [
+                            "white",
+                            "top-loading"
+                        ]
+                    },
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "red",
+                            "front end visible"
+                        ]
+                    },
+                    {
+                        "name": "boxes",
+                        "attributes": [
+                            "cardboard",
+                            "stacked"
+                        ]
+                    },
+                    {
+                        "name": "bins",
+                        "attributes": [
+                            "blue",
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "blue shade",
+                            "purple base"
+                        ]
+                    },
+                    {
+                        "name": "purple bottle",
+                        "attributes": [
+                            "held by man"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man walks into the frame from the left side of a cluttered garage."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man approaches a white washing machine situated next to a red car."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The man leans over the open washing machine."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man holds a purple bottle over the washing machine."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man continues to interact with the contents of the washing machine."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a man in a white t-shirt and beanie walking into a cluttered garage. He approaches a white top-loading washing machine placed next to the front of a red car. He leans over the machine and appears to be placing a purple bottle or object into the water inside."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.99,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

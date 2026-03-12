@@ -1,0 +1,77 @@
+{
+    "video_filename": "sitting_couch_watch_tv1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, laughter, conversation"
+                ],
+                "summary": "A man is playing a video game in a living room with a friend, enjoying a casual and relaxed atmosphere."
+            },
+            "visual": {
+                "summary": "A man and a woman are playing a video game together in a living room, with a TV displaying the game. They are holding a remote and a cup, and the room is well-lit.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting, wearing a red shirt"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "sitting, wearing a grey shirt"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on, displaying a video game"
+                        ]
+                    },
+                    {
+                        "name": "remote control",
+                        "attributes": [
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "held by man"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man and woman start playing a video game together."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "Man holds a cup."
+                    },
+                    {
+                        "timestamp": "0:0:20",
+                        "description": "Woman holds a cup."
+                    },
+                    {
+                        "timestamp": "0:0:30",
+                        "description": "Man and woman sit down to play the game."
+                    }
+                ]
+            },
+            "searchable_text": "A casual gaming session in a living room with friends, enjoying a relaxed atmosphere."
+        },
+        "searchable_text": "A man and woman playing a video game together in a living room, with a TV displaying the game, holding cups and a remote control."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 673.28,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.23
+    }
+}

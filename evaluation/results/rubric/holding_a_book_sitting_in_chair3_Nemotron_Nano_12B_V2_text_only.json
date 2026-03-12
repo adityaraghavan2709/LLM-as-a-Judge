@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main elements of the video. It could be slightly improved by incorporating more specific details about the 'red object' if its function was clearer, but it's generally good for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, scene type, objects, and actions are generally consistent. The audio summary aligns with the visual actions. The 'red object' is described as being held in hand and used for sweeping, which is consistent with the action. The 'leopard print outfit' mentioned in the visual summary is not explicitly in the searchable text, which is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades'. While reading a book and sweeping are plausible indoor activities, the 'red object' being used for sweeping is unusual and less plausible for charades unless it's a very abstract representation. The description of the object as 'long' and 'held in hand' is vague. The audio cue 'sweeping sound' is consistent with the action, but the 'pages turning' and 'pen clicking' are less directly tied to the visual narrative of reading and reacting dramatically."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main elements of the video. It could be slightly improved by incorporating more specific details about the 'red object' if its function was clearer, but it's generally good for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, scene type, objects, and actions are generally consistent. The audio summary aligns with the visual actions. The 'red object' is described as being held in hand and used for sweeping, which is consistent with the action. The 'leopard print outfit' mentioned in the visual summary is not explicitly in the searchable text, which is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades'. While reading a book and sweeping are plausible indoor activities, the 'red object' being used for sweeping is unusual and less plausible for charades unless it's a very abstract representation. The description of the object as 'long' and 'held in hand' is vague. The audio cue 'sweeping sound' is consistent with the action, but the 'pages turning' and 'pen clicking' are less directly tied to the visual narrative of reading and reacting dramatically.\"\n    }\n  ]\n}\n```"
+}

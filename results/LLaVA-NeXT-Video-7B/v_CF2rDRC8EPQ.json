@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_CF2rDRC8EPQ.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"The video captures the sounds of a rainy day on the highway, with the sound of tires on the wet road and the wind blowing past",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 26.97,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

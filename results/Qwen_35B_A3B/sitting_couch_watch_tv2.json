@@ -1,0 +1,104 @@
+{
+    "video_filename": "sitting_couch_watch_tv2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "ambient room noise",
+                    "television sound"
+                ],
+                "summary": "The video features ambient room noise and the sound of a television playing in the background."
+            },
+            "visual": {
+                "summary": "A young man sits on a couch in a cluttered room, drinks from a glass, and then stands up holding a pillow.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "clear",
+                            "drinking"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "blue",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "cluttered",
+                            "dark"
+                        ]
+                    },
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "on",
+                            "flat screen"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "poster",
+                        "attributes": [
+                            "Jimi Hendrix",
+                            "wall"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A young man sits on a beige couch holding a glass."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man drinks from the glass."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The man places the glass on the cluttered coffee table."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The man reaches for a blue and white pillow on the couch."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "The man stands up, holding the pillow."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "The man stands holding the pillow, looking towards the television."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A young man in a grey t-shirt and dark sweatpants is sitting on a beige couch in a cluttered living room. He is holding a glass and drinking from it. The room is messy with dishes and bottles on the coffee table. There is a laptop on a desk in the background and a poster of Jimi Hendrix on the wall. After drinking, he puts the glass down on the table, reaches for a blue and white pillow, and stands up holding it. He looks towards a television that is on."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 419.17,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

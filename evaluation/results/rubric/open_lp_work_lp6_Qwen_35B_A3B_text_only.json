@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "open_lp_work_lp6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by incorporating more specific details from the objects and actions, such as the brand of the laptop or the specific actions like 'touching face'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The visual summary accurately reflects the objects and actions described. The searchable_text is a good synthesis of the visual information. The domain 'indoor_charades' is plausible given the scene of a person interacting with a laptop on stairs, which could be part of a charades game."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible. The described scene of a person sitting on a carpeted staircase and using a laptop is a reasonable scenario that could occur in a charades game, especially if the action is to mime using a laptop. The details like the 'green carpet' and 'wooden steps' add specificity. The actions are also plausible within this context."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by incorporating more specific details from the objects and actions, such as the brand of the laptop or the specific actions like 'touching face'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The visual summary accurately reflects the objects and actions described. The searchable_text is a good synthesis of the visual information. The domain 'indoor_charades' is plausible given the scene of a person interacting with a laptop on stairs, which could be part of a charades game.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible. The described scene of a person sitting on a carpeted staircase and using a laptop is a reasonable scenario that could occur in a charades game, especially if the action is to mime using a laptop. The details like the 'green carpet' and 'wooden steps' add specificity. The actions are also plausible within this context.\"\n    }\n  ]\n}\n```"
+}

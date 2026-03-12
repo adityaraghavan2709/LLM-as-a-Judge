@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_jF4l9OtrqgY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key elements of the visual and audio modalities. It includes details about the weather, road conditions, traffic, and specific actions. The inclusion of a timestamp (though not explicitly requested in the schema, it adds context) is helpful. It could be slightly improved by incorporating more specific object types mentioned in the visual section (e.g., sedans, SUVs)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during rain' scene type, the described objects (cars, cones, signs, trees), and the actions (driving, braking, passing, approaching signs). The audio summary correctly states no discernible audio. The searchable text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. A rainy highway with heavy traffic, construction zones marked by orange cones, various vehicle types, and roadside trees are all common and specific occurrences in such a context. The actions described are also typical driving maneuvers."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key elements of the visual and audio modalities. It includes details about the weather, road conditions, traffic, and specific actions. The inclusion of a timestamp (though not explicitly requested in the schema, it adds context) is helpful. It could be slightly improved by incorporating more specific object types mentioned in the visual section (e.g., sedans, SUVs).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during rain' scene type, the described objects (cars, cones, signs, trees), and the actions (driving, braking, passing, approaching signs). The audio summary correctly states no discernible audio. The searchable text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. A rainy highway with heavy traffic, construction zones marked by orange cones, various vehicle types, and roadside trees are all common and specific occurrences in such a context. The actions described are also typical driving maneuvers.\"\n    }\n  ]\n}\n```"
+}

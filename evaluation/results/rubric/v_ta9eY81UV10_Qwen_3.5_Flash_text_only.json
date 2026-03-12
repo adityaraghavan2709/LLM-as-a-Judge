@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_ta9eY81UV10",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and highly useful for retrieval. It accurately summarizes the visual and action elements, includes specific details like the car's license plate and the motorcycle's dashboard, and provides context for the overall scene."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The audio summary aligns with the visual description of a motorcycle ride. The objects listed (motorcycle, rider, car, van, signs, trees) are all present in the actions and the visual summary. The searchable_text accurately reflects the visual summary, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible and specific for an 'outdoor_dashcam' domain. The actions of navigating a roundabout, overtaking a car, and the presence of road signs, traffic, and ambient road noise are all typical and well-described for this domain."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and highly useful for retrieval. It accurately summarizes the visual and action elements, includes specific details like the car's license plate and the motorcycle's dashboard, and provides context for the overall scene.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The audio summary aligns with the visual description of a motorcycle ride. The objects listed (motorcycle, rider, car, van, signs, trees) are all present in the actions and the visual summary. The searchable_text accurately reflects the visual summary, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible and specific for an 'outdoor_dashcam' domain. The actions of navigating a roundabout, overtaking a car, and the presence of road signs, traffic, and ambient road noise are all typical and well-described for this domain.\"\n    }\n  ]\n}\n```"
+}

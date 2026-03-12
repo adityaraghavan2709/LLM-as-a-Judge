@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_CTVVdS_bcCU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "tire screech",
+                    "distant honking",
+                    "wind noise"
+                ],
+                "summary": "Traffic sounds including engine noises, braking, and occasional honking."
+            },
+            "visual": {
+                "summary": "A nighttime highway scene with multiple lanes, vehicles, streetlights, and traffic signs. The road appears wet, reflecting lights, and traffic flows steadily with occasional lane changes and braking.",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedan",
+                            "SUV",
+                            "truck",
+                            "various colors"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall",
+                            "bright",
+                            "spaced along road"
+                        ]
+                    },
+                    {
+                        "name": "traffic signs",
+                        "attributes": [
+                            "green highway signs",
+                            "exit indicators",
+                            "yellow warning signs"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete structure",
+                            "spanning across lanes"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A black sedan merges into the right lane from the left."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A white SUV abruptly brakes, causing a red sedan to swerve slightly."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A truck passes the camera vehicle in the left lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A red car exits the highway via a ramp on the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a nighttime highway scene with multiple lanes of traffic. Vehicles, including sedans, SUVs, and trucks, move along the road under bright streetlights. The road surface appears wet, reflecting lights, and traffic flows steadily with occasional lane changes and braking. Green highway signs and yellow warning signs are visible overhead, while an overpass spans the road. The scene includes a mix of steady driving and sudden maneuvers, such as a white SUV braking abruptly and a red car exiting via a ramp."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.52,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

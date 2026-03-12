@@ -1,0 +1,85 @@
+{
+    "video_filename": "v_Ihilvju3dV8.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A parking lot and road with commercial buildings, trees, and vehicles under a cloudy sky.",
+                "scene_type": "parking lot and road with commercial buildings",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black SUV",
+                            "white cars",
+                            "blue van"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "brick building",
+                            "beige building"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green trees",
+                            "tall trees"
+                        ]
+                    },
+                    {
+                        "name": "stop sign",
+                        "attributes": [
+                            "red",
+                            "visible in parking lot"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "47:57",
+                        "description": "A black SUV turns left into the parking lot."
+                    },
+                    {
+                        "timestamp": "48:00",
+                        "description": "A white car drives past the camera."
+                    },
+                    {
+                        "timestamp": "48:03",
+                        "description": "A blue van enters the parking lot."
+                    },
+                    {
+                        "timestamp": "48:05",
+                        "description": "A black SUV accelerates on the road."
+                    },
+                    {
+                        "timestamp": "48:08",
+                        "description": "A car stops at a stop sign."
+                    },
+                    {
+                        "timestamp": "48:11",
+                        "description": "A silver SUV drives past the camera."
+                    },
+                    {
+                        "timestamp": "48:12",
+                        "description": "A black SUV turns right into the parking lot."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "The video shows a parking lot with cars, including a black SUV, white cars, and a blue van, moving around. Buildings with brick and beige exteriors line the area, and tall green trees are visible. The sky is cloudy, and a stop sign is present in the parking lot. Vehicles are seen turning, driving, and stopping at the stop sign."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.66,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

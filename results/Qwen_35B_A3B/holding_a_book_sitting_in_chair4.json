@@ -1,0 +1,111 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a white t-shirt and patterned shorts is seen organizing cleaning supplies into a cabinet before sitting down to read a book next to a washing machine.",
+                "scene_type": "kitchen or laundry room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "white t-shirt",
+                            "blue patterned shorts"
+                        ]
+                    },
+                    {
+                        "name": "washing machine",
+                        "attributes": [
+                            "white",
+                            "large appliance"
+                        ]
+                    },
+                    {
+                        "name": "green bottle",
+                        "attributes": [
+                            "plastic",
+                            "cleaning product"
+                        ]
+                    },
+                    {
+                        "name": "blue bottle",
+                        "attributes": [
+                            "plastic",
+                            "cleaning product"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "wooden",
+                            "wall-mounted"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "red cover",
+                            "hardcover"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on table"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands partially out of frame near a white appliance."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man picks up a green bottle from the top of the appliance."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man places the green bottle into an upper wooden cabinet."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The man picks up a blue bottle from the appliance."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The man places the blue bottle into the cabinet next to the green one."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man leans his hand on the white appliance."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man sits down or leans back against the appliance."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man holds a red book and begins to read it."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man wearing a white t-shirt and blue floral shorts is in a room with a white washing machine and wooden cabinets. He picks up a green bottle and a blue bottle from the top of the machine and puts them away in the cabinet above. After organizing the items, he leans against the machine, sits down, and starts reading a book with a red cover."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.55,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

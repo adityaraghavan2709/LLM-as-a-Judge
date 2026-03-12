@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fridge_drink_water5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and accurately summarizes the visual content. It includes key objects and actions, making it suitable for embedding-based retrieval. It could be slightly improved by mentioning the specific actions at the stove and refrigerator more explicitly, but it's already very good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for a kitchen scene with a person performing actions. The visual summary, objects, actions, and searchable text all describe the same sequence of events in the kitchen. The audio section correctly indicates no information is available."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible for the described scene. While the actions (cooking at the stove, opening the refrigerator) are common kitchen activities, they could also be part of a charades game. The objects and scene details are specific and realistic for a kitchen environment. The initial action of 'adjusting the camera' is a bit unusual for charades but doesn't detract significantly from the plausibility."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and accurately summarizes the visual content. It includes key objects and actions, making it suitable for embedding-based retrieval. It could be slightly improved by mentioning the specific actions at the stove and refrigerator more explicitly, but it's already very good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for a kitchen scene with a person performing actions. The visual summary, objects, actions, and searchable text all describe the same sequence of events in the kitchen. The audio section correctly indicates no information is available.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for the described scene. While the actions (cooking at the stove, opening the refrigerator) are common kitchen activities, they could also be part of a charades game. The objects and scene details are specific and realistic for a kitchen environment. The initial action of 'adjusting the camera' is a bit unusual for charades but doesn't detract significantly from the plausibility.\"\n    }\n  ]\n}\n```"
+}

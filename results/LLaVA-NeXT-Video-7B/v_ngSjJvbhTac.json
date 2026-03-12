@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_ngSjJvbhTac.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car engine noise\", \"wind noise\", \"bird chirping\"],\n      \"summary\": \"A typical day on the highway with cars and birds.\"\n    },\n    \"visual\": {\n      \"summary\": \"A highway scene with cars and birds.\",\n      \"scene_type\": \"Highway at daytime\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: silver\", \"make: Honda\", \"model: Civic\", \"license plate: None\"]\n        },\n        {\n          \"name\": \"bird\",\n          \"attributes\": [\"species: sparrow\", \"color: brown\", \"behavior: flying\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"2020-05-006 06:15:20\",\n          \"description\": \"A car driving on the highway.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A dashcam video of a highway scene with cars and birds.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 43.06,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

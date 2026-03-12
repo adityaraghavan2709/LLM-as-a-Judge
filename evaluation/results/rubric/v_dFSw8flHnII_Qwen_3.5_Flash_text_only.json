@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_dFSw8flHnII",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main events and locations. It could be slightly improved by including more specific details like 'nighttime' or mentioning the types of establishments."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The audio summary matches the visual summary and the domain. The objects and actions described are plausible within the context of a dashcam recording on a city street at night. The searchable text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (traffic lights, overpass, gas station, car dealership, street signs), and actions (driving through intersection, turning, passing establishments) are highly plausible for an 'outdoor_dashcam' domain in a 'city street at night' setting."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main events and locations. It could be slightly improved by including more specific details like 'nighttime' or mentioning the types of establishments.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The audio summary matches the visual summary and the domain. The objects and actions described are plausible within the context of a dashcam recording on a city street at night. The searchable text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (traffic lights, overpass, gas station, car dealership, street signs), and actions (driving through intersection, turning, passing establishments) are highly plausible for an 'outdoor_dashcam' domain in a 'city street at night' setting.\"\n    }\n  ]\n}\n```"
+}

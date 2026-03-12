@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sneezing9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the 'barefoot' detail from the searchable text in the visual summary or objects."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The 'man' object with 'red checkered shirt' and 'black pants' aligns with the action descriptions and searchable text. The 'staircase' and 'window' are also consistently described. The searchable text adds details like 'barefoot' and 'orange ribbons' which are not explicitly in the visual summary or object attributes, creating a minor inconsistency. The 'light purple' walls mentioned in searchable text are not present in the visual summary or object list."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "Given the 'indoor_charades' domain, the described scene (man on a staircase in a living room, interacting with a window, holding a cup) and actions (sitting, holding a cup, adjusting curtains) are highly plausible and specific. The details like 'red checkered shirt', 'white curtains', and 'dark wooden chairs' add to the specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the 'barefoot' detail from the searchable text in the visual summary or objects.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The 'man' object with 'red checkered shirt' and 'black pants' aligns with the action descriptions and searchable text. The 'staircase' and 'window' are also consistently described. The searchable text adds details like 'barefoot' and 'orange ribbons' which are not explicitly in the visual summary or object attributes, creating a minor inconsistency. The 'light purple' walls mentioned in searchable text are not present in the visual summary or object list.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"Given the 'indoor_charades' domain, the described scene (man on a staircase in a living room, interacting with a window, holding a cup) and actions (sitting, holding a cup, adjusting curtains) are highly plausible and specific. The details like 'red checkered shirt', 'white curtains', and 'dark wooden chairs' add to the specificity.\"\n    }\n  ]\n}\n```"
+}

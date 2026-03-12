@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_y9ZtUF-Rv6E",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval purposes. It could be slightly improved by including more specific details about the other vehicles mentioned in the objects list, such as the semi-truck."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The fields are highly consistent. The visual summary accurately reflects the objects and actions described. The objects listed are present in the actions and the searchable text. The domain 'outdoor_dashcam' aligns perfectly with the scene_type and the described events."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (various vehicles, overpass, highway signs, street lights), and actions (driving on highway, overtaking, approaching overpass) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'black SUV', 'white van', 'pickup truck towing a trailer', and 'concrete overpass' are concrete and fitting."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval purposes. It could be slightly improved by including more specific details about the other vehicles mentioned in the objects list, such as the semi-truck.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The fields are highly consistent. The visual summary accurately reflects the objects and actions described. The objects listed are present in the actions and the searchable text. The domain 'outdoor_dashcam' aligns perfectly with the scene_type and the described events.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (various vehicles, overpass, highway signs, street lights), and actions (driving on highway, overtaking, approaching overpass) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'black SUV', 'white van', 'pickup truck towing a trailer', and 'concrete overpass' are concrete and fitting.\"\n    }\n  ]\n}\n```"
+}

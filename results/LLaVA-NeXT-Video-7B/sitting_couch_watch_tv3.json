@@ -1,0 +1,44 @@
+{
+    "video_filename": "sitting_couch_watch_tv3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, indoor sounds"
+                ],
+                "summary": "A man is seen opening a box and holding a cup in a room with a couch and a table."
+            },
+            "visual": {
+                "summary": "A man is sitting on a couch in a room, opening a box and holding a cup.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting on couch, opening box, holding cup"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man is seen sitting on a couch and opening a box."
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Man is holding a cup."
+                    }
+                ]
+            },
+            "searchable_text": "A man is seen sitting on a couch, opening a box and holding a cup in an indoor setting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 18.87,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

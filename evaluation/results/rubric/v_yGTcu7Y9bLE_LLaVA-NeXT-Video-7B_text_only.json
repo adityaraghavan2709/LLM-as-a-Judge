@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_yGTcu7Y9bLE",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The JSON is mostly compliant, but the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'audio' is also a placeholder 'string'. The timestamp format in 'actions' is inconsistent and sometimes incomplete (e.g., '000:0', '000:00:00')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a good start, summarizing the visual scene. However, it could be more comprehensive by including details about the actions of the vehicles or specific road conditions if available. It's a bit too similar to the visual summary and lacks deeper descriptive elements that would aid embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary, objects, and actions are generally consistent. However, the 'audio' section has placeholder values that are not consistent with the rest of the data. The timestamps in the actions are also inconsistent in format and precision, which affects internal consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is well-represented by the scene type 'Highway at daytime' and the described vehicles (cars, trucks). The specific details like car makes, models, and license plates add to the plausibility. The weather being sunny is also a common dashcam scenario. The only minor detraction is the placeholder audio information."
+    }
+  ],
+  "average_score": 3.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'audio' is also a placeholder 'string'. The timestamp format in 'actions' is inconsistent and sometimes incomplete (e.g., '000:0', '000:00:00').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a good start, summarizing the visual scene. However, it could be more comprehensive by including details about the actions of the vehicles or specific road conditions if available. It's a bit too similar to the visual summary and lacks deeper descriptive elements that would aid embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent. However, the 'audio' section has placeholder values that are not consistent with the rest of the data. The timestamps in the actions are also inconsistent in format and precision, which affects internal consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is well-represented by the scene type 'Highway at daytime' and the described vehicles (cars, trucks). The specific details like car makes, models, and license plates add to the plausibility. The weather being sunny is also a common dashcam scenario. The only minor detraction is the placeholder audio information.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,109 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or dialogue present in the video."
+            },
+            "visual": {
+                "summary": "A person interacts with objects in a cluttered home office environment, focusing on a computer screen while handling a red book and a smartphone.",
+                "scene_type": "Home office/study area",
+                "objects": [
+                    {
+                        "name": "Computer monitor",
+                        "attributes": [
+                            "black",
+                            "on",
+                            "displaying colorful interface"
+                        ]
+                    },
+                    {
+                        "name": "Red book",
+                        "attributes": [
+                            "held in hands",
+                            "opened"
+                        ]
+                    },
+                    {
+                        "name": "White coffee cup",
+                        "attributes": [
+                            "on desk",
+                            "with lid"
+                        ]
+                    },
+                    {
+                        "name": "Keyboard",
+                        "attributes": [
+                            "white",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "Mouse",
+                        "attributes": [
+                            "black",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "Papers",
+                        "attributes": [
+                            "stacked",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "Smartphone",
+                        "attributes": [
+                            "black",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "Yellow tape",
+                        "attributes": [
+                            "on desk",
+                            "unrolled"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person holds red book while seated at desk"
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person looks at book and places it on desk"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person picks up smartphone from desk"
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Person holds smartphone up toward camera"
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person places smartphone back on desk"
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "Person touches hair and leans back in chair"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person with red hair sits at a wooden desk in a home office, working on a computer with a colorful interface. They hold a red book, place it on the desk, then pick up a black smartphone and hold it up toward the camera before setting it back down. The desk is cluttered with papers, a white coffee cup, and yellow tape. The person appears focused on their work while occasionally interacting with objects on the desk."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.72,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,100 @@
+{
+    "video_filename": "v_m5fT1ISfO3I.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient traffic sounds and engine noise typical of driving on a highway."
+            },
+            "visual": {
+                "summary": "Dashcam footage of a vehicle driving on a multi-lane road on a sunny day, following traffic with various vehicles overtaking in the left lane.",
+                "scene_type": "Highway or major road during the day",
+                "objects": [
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "moving",
+                            "left lane",
+                            "overtaking"
+                        ]
+                    },
+                    {
+                        "name": "dark sedan",
+                        "attributes": [
+                            "moving",
+                            "center lane",
+                            "ahead",
+                            "following"
+                        ]
+                    },
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "moving",
+                            "left lane",
+                            "overtaking"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "moving",
+                            "left lane",
+                            "distance"
+                        ]
+                    },
+                    {
+                        "name": "green road sign",
+                        "attributes": [
+                            "right side",
+                            "text visible",
+                            "directional"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lining road"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Ego vehicle driving behind a dark sedan. White pickup truck is in the left lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "White pickup truck moves further ahead. Silver sedan appears in the left lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Silver sedan is in the left lane, overtaking the ego vehicle."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Ego vehicle continues following the dark sedan. Traffic flow is steady."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Dark sedan is now in the left lane, overtaking. Ego vehicle maintains speed."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a vehicle driving on a multi-lane highway on a sunny day. The ego vehicle is traveling in the right lane, following a dark sedan. In the left lane, a white pickup truck is initially visible ahead, followed by a silver sedan and later a dark sedan, all moving in the same direction. A green road sign on the right indicates distances to Sherwood, Newberg, and McMinnville. The road is lined with trees and power lines."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 31.29,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

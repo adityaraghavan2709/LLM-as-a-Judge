@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides good context about the scene, including details about the person's attire (t-shirt, cap) which were not explicitly in the visual summary but are plausible. It effectively summarizes the key elements for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The domain 'indoor_charades' is plausible for an office setting. The audio section correctly notes the absence of audio. The visual summary, scene type, objects, and actions all align perfectly. The searchable text accurately reflects the visual information and actions described."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene (office workspace with computer setup, person typing, adjusting headphones) is highly plausible for an 'indoor_charades' domain, as these are common activities that could be acted out. The objects and actions are specific enough to be recognizable."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides good context about the scene, including details about the person's attire (t-shirt, cap) which were not explicitly in the visual summary but are plausible. It effectively summarizes the key elements for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The domain 'indoor_charades' is plausible for an office setting. The audio section correctly notes the absence of audio. The visual summary, scene type, objects, and actions all align perfectly. The searchable text accurately reflects the visual information and actions described.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene (office workspace with computer setup, person typing, adjusting headphones) is highly plausible for an 'indoor_charades' domain, as these are common activities that could be acted out. The objects and actions are specific enough to be recognizable.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,97 @@
+{
+    "video_filename": "snuggling_blanket_bed0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No distinct audio cues are visible or inferable from the visual content alone."
+            },
+            "visual": {
+                "summary": "A man sits on a bed with a zebra-print sheet using a laptop while another man enters the room wearing a shawl and drinks from a cup.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "screen on"
+                        ]
+                    },
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "zebra print sheet"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white",
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "shawl",
+                        "attributes": [
+                            "dark",
+                            "draped over shoulders"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "yellow",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "picture frame",
+                        "attributes": [
+                            "on wall"
+                        ]
+                    },
+                    {
+                        "name": "towel",
+                        "attributes": [
+                            "pink",
+                            "hanging"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man in a dark shawl stands in the doorway while another man sits on a bed using a laptop."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man in the shawl walks further into the room holding a white cup."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man in the shawl raises the cup to his mouth to drink."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man on the bed continues to type on the laptop while the other man stands nearby."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The man in the shawl continues to hold the cup near his mouth."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video recording inside a bedroom featuring two men. One man is seated on a bed covered with a zebra-print sheet, focused on using a laptop computer. The second man enters from a doorway on the left side of the frame, wearing a dark shawl draped over his shoulders and a purple shirt. He is holding a white cup and proceeds to drink from it while standing near the door. A framed picture hangs on the wall above the bed, and a pink towel hangs on the door handle. The scene depicts a casual indoor setting with minimal activity."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.23,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

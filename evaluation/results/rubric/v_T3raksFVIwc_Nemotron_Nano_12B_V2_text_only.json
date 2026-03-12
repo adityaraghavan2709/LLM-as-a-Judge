@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and action elements. It's well-suited for embedding-based retrieval, though it could be slightly more detailed by incorporating the specific vehicle types mentioned in the objects."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'Highway intersection' scene type. The objects and their attributes are reflected in the actions and the visual summary. The searchable_text accurately represents the content described in the modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway intersection, traffic lights, various vehicles, signs, sky conditions) are highly plausible and specific for an 'outdoor_dashcam' domain. The actions are also typical for such a scene."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and action elements. It's well-suited for embedding-based retrieval, though it could be slightly more detailed by incorporating the specific vehicle types mentioned in the objects.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'Highway intersection' scene type. The objects and their attributes are reflected in the actions and the visual summary. The searchable_text accurately represents the content described in the modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway intersection, traffic lights, various vehicles, signs, sky conditions) are highly plausible and specific for an 'outdoor_dashcam' domain. The actions are also typical for such a scene.\"\n    }\n  ]\n}\n```"
+}

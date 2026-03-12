@@ -1,0 +1,91 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "laptop fan noise",
+                    "ambient indoor sounds"
+                ],
+                "summary": "No clear audio cues; focus on visual interactions."
+            },
+            "visual": {
+                "summary": "A person interacts with objects while seated at a table with a laptop.",
+                "scene_type": "home office or study area",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "black",
+                            "screen displaying text"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "clear",
+                            "green cap",
+                            "brown liquid"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white pages",
+                            "held in hands"
+                        ]
+                    },
+                    {
+                        "name": "mouse",
+                        "attributes": [
+                            "black",
+                            "wired"
+                        ]
+                    },
+                    {
+                        "name": "tablecloth",
+                        "attributes": [
+                            "pink with floral patterns"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person opens a bottle cap."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person drinks from the bottle."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person places the bottle on the table."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person picks up a book."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Person reads the book."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person closes the book."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a white striped shirt sits at a table with a laptop, opens a bottle, drinks from it, places it down, picks up a book, reads it, and closes it. The setting includes a pink floral tablecloth, a black mouse, and a laptop displaying text."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.62,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "lying_on_floor2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a direct, albeit brief, summary of the visual and audio information. It could be more descriptive to enhance retrieval, for example, by including the 'background noise' or 'footsteps' from audio cues, or more specific attributes of the person or door."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, audio summary, objects, and actions are largely consistent. The searchable_text accurately reflects the core actions. However, the audio transcript is 'None' while audio cues and summary describe actions, creating a minor inconsistency. Also, the timestamp '0:0:0' is repeated for two distinct actions, which is unlikely to be accurate."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (person opening a door, woman holding a cup) is plausible for this domain. The actions are simple and could be part of a charades game. The audio cues like 'door opening' and 'footsteps' also fit. It's not overly generic, but could be more specific to charades if the actions were more indicative of a game being played."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a direct, albeit brief, summary of the visual and audio information. It could be more descriptive to enhance retrieval, for example, by including the 'background noise' or 'footsteps' from audio cues, or more specific attributes of the person or door.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, audio summary, objects, and actions are largely consistent. The searchable_text accurately reflects the core actions. However, the audio transcript is 'None' while audio cues and summary describe actions, creating a minor inconsistency. Also, the timestamp '0:0:0' is repeated for two distinct actions, which is unlikely to be accurate.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (person opening a door, woman holding a cup) is plausible for this domain. The actions are simple and could be part of a charades game. The audio cues like 'door opening' and 'footsteps' also fit. It's not overly generic, but could be more specific to charades if the actions were more indicative of a game being played.\"\n    }\n  ]\n}\n```"
+}

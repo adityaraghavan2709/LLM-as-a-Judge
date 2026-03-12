@@ -1,0 +1,127 @@
+{
+    "video_filename": "snuggling_blanket_bed5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rustling clothes",
+                    "footsteps",
+                    "door closing"
+                ],
+                "summary": "Ambient sounds of packing and movement"
+            },
+            "visual": {
+                "summary": "A person packs clothes into a bag in a bedroom, interacts with objects, and lies down on the bed.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white sheets",
+                            "unmade"
+                        ]
+                    },
+                    {
+                        "name": "wardrobe",
+                        "attributes": [
+                            "brown",
+                            "top of cabinet"
+                        ]
+                    },
+                    {
+                        "name": "clothes",
+                        "attributes": [
+                            "green skirt",
+                            "black leggings",
+                            "red sneakers",
+                            "white sweater",
+                            "black jacket"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "black",
+                            "held by person"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person bends over to pick up clothes from the floor."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person stands and adjusts their clothing."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person places clothes on the bed."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person sits on the bed and begins folding clothes."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person reads a piece of paper while sitting on the bed."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person stands up and holds a black bag."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Person completes packing and the bed appears empty."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Person sits on the bed holding the black bag."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Person puts clothes into the black bag."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Person adjusts the black bag while standing."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "Person folds clothes again while sitting on the bed."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "Person puts more clothes into the black bag."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Person adjusts the black bag while sitting."
+                    },
+                    {
+                        "timestamp": "01:05",
+                        "description": "Person lies down on the bed."
+                    },
+                    {
+                        "timestamp": "01:10",
+                        "description": "Person finishes packing and lies on the bed."
+                    },
+                    {
+                        "timestamp": "01:15",
+                        "description": "Person stands up holding the black bag."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a bedroom packs clothes into a black bag, interacts with various items like a green skirt, black leggings, and a white sweater, and eventually lies down on the bed. The scene includes a brown wardrobe and scattered objects on the floor."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.09,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

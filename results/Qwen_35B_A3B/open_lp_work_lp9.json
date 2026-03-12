@@ -1,0 +1,81 @@
+{
+    "video_filename": "open_lp_work_lp9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A man sitting on steps indoors arranges a small table and opens a laptop to use it.",
+                "scene_type": "indoor room with green walls",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "bald",
+                            "wearing plaid shirt"
+                        ]
+                    },
+                    {
+                        "name": "pink pillow",
+                        "attributes": [
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "small table",
+                        "attributes": [
+                            "black",
+                            "folding"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "Dell logo"
+                        ]
+                    },
+                    {
+                        "name": "cloth",
+                        "attributes": [
+                            "checkered"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man sits on steps holding a pink pillow and adjusting a cloth on a small table."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The man picks up a closed black laptop."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man opens the laptop lid."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man places the open laptop on the table."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man begins typing or using the laptop."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a plaid shirt sits on concrete steps in a room with bright green walls. He is holding a pink patterned pillow and adjusting a checkered cloth on a small black folding table. He then picks up a closed black laptop, opens it, places it on the table, and begins to use it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.4,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

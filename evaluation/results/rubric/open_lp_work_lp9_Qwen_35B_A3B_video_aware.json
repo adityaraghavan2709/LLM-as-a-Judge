@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "open_lp_work_lp9",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type 'indoor room with green walls' accurately describes the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (man, pillow, table, laptop, cloth) and their attributes (bald, plaid shirt, patterned, black, folding, Dell logo, checkered) are all present and accurately depicted in the frames. The actions described are also consistent with the visual evidence."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary and actions capture the main events. However, the initial arrangement of the cloth and pillow could be more detailed, and the specific actions of the man's hands on the laptop are not fully elaborated. There is no audio, which is correctly noted."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "The actions are described with timestamps, providing a good sense of temporal progression. The ordering of actions is logical. However, the timestamps are very close together, suggesting a more granular breakdown might be possible, and the initial action at 00:00 is quite broad."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is comprehensive, descriptive, and effectively summarizes the visual content. It includes details about the setting, the person, and the actions, making it highly useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.666666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type 'indoor room with green walls' accurately describes the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (man, pillow, table, laptop, cloth) and their attributes (bald, plaid shirt, patterned, black, folding, Dell logo, checkered) are all present and accurately depicted in the frames. The actions described are also consistent with the visual evidence.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary and actions capture the main events. However, the initial arrangement of the cloth and pillow could be more detailed, and the specific actions of the man's hands on the laptop are not fully elaborated. There is no audio, which is correctly noted.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"The actions are described with timestamps, providing a good sense of temporal progression. The ordering of actions is logical. However, the timestamps are very close together, suggesting a more granular breakdown might be possible, and the initial action at 00:00 is quite broad.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is comprehensive, descriptive, and effectively summarizes the visual content. It includes details about the setting, the person, and the actions, making it highly useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

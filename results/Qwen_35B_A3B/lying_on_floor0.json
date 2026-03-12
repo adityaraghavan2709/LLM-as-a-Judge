@@ -1,0 +1,100 @@
+{
+    "video_filename": "lying_on_floor0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person in a bedroom opens a closet door, retrieves an item from a shelf, and then sits on the floor inside the closet.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "male",
+                            "grey shirt",
+                            "jeans"
+                        ]
+                    },
+                    {
+                        "name": "closet",
+                        "attributes": [
+                            "wooden",
+                            "open",
+                            "shelves"
+                        ]
+                    },
+                    {
+                        "name": "dresser",
+                        "attributes": [
+                            "wooden",
+                            "brown",
+                            "drawers"
+                        ]
+                    },
+                    {
+                        "name": "clothes",
+                        "attributes": [
+                            "hanging",
+                            "folded"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "white",
+                            "rectangular"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person stands in front of a closed wooden closet door."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "The person opens the closet door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person walks into the closet."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The person reaches up to a shelf and grabs a box."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person holds the box and looks at it."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person bends down towards the floor of the closet."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person sits on the floor inside the closet."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The person appears to be eating or drinking from the item while sitting."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a bedroom opening a closet door. The person walks inside, reaches up to a wire shelf, and takes down a white box. After examining the box, the person crouches down and sits on the floor of the closet, appearing to eat or drink from the item."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.6,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

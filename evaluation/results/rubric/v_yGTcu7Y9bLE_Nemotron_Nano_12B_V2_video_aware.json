@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_yGTcu7Y9bLE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'highway during daytime' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "Most objects and actions are accurately described. However, the presence of a 'pedestrian' is not clearly visible in the provided frames, and the description of the 'Hyundai Ioniq' driver exiting the vehicle and walking toward the roadside is not supported by the frames. The 'traffic lights' are not clearly visible or their colors are not discernible in the frames. The 'overpass' and 'road signs' are present but not as prominent as other elements."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The summary captures the main event of the collision. However, it misses some details like the presence of other vehicles in traffic and the specific context of the road (e.g., it appears to be a junction or exit ramp rather than just a highway). The audio cues are plausible for a dashcam recording, but the transcript is correctly identified as 'None'."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "Timestamps are provided for actions, which is good. However, the timestamps are not perfectly aligned with the visual progression of events. For example, the 'hit and run' text appears in frame 4, but the action described at '15:46:34' is the collision itself. The description of the pedestrian crossing at '15:47:09' is not clearly supported by the frames. The final timestamp '15:47:55' is also not directly observable in the provided frames."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good summary of the main event and key objects. It is descriptive and would be useful for embedding-based retrieval. However, it could be slightly improved by being more specific about the road conditions or the immediate aftermath of the collision, and by removing unsubstantiated details like the pedestrian's actions."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'highway during daytime' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"Most objects and actions are accurately described. However, the presence of a 'pedestrian' is not clearly visible in the provided frames, and the description of the 'Hyundai Ioniq' driver exiting the vehicle and walking toward the roadside is not supported by the frames. The 'traffic lights' are not clearly visible or their colors are not discernible in the frames. The 'overpass' and 'road signs' are present but not as prominent as other elements.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The summary captures the main event of the collision. However, it misses some details like the presence of other vehicles in traffic and the specific context of the road (e.g., it appears to be a junction or exit ramp rather than just a highway). The audio cues are plausible for a dashcam recording, but the transcript is correctly identified as 'None'.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"Timestamps are provided for actions, which is good. However, the timestamps are not perfectly aligned with the visual progression of events. For example, the 'hit and run' text appears in frame 4, but the action described at '15:46:34' is the collision itself. The description of the pedestrian crossing at '15:47:09' is not clearly supported by the frames. The final timestamp '15:47:55' is also not directly observable in the provided frames.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the top-level keys and the nested structure for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good summary of the main event and key objects. It is descriptive and would be useful for embedding-based retrieval. However, it could be slightly improved by being more specific about the road conditions or the immediate aftermath of the collision, and by removing unsubstantiated details like the pedestrian's actions.\"\n    }\n  ]\n}\n```"
+}

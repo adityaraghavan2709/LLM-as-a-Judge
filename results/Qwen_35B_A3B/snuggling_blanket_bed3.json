@@ -1,0 +1,120 @@
+{
+    "video_filename": "snuggling_blanket_bed3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rustling of blanket",
+                    "shuffling of feet",
+                    "door opening"
+                ],
+                "summary": "Ambient indoor sounds likely accompanying the waking up and getting ready process."
+            },
+            "visual": {
+                "summary": "A man wakes up on a red sofa, checks his phone, removes a blanket, puts on his white sneakers, and walks out of the room.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red shirt",
+                            "wearing dark pants",
+                            "wearing white socks"
+                        ]
+                    },
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "red",
+                            "cushioned"
+                        ]
+                    },
+                    {
+                        "name": "blanket",
+                        "attributes": [
+                            "grey",
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "sneakers",
+                        "attributes": [
+                            "white",
+                            "on floor"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "black",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "closed",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "dark wood"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "green",
+                            "open"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is sleeping under a grey blanket on a red sofa."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man wakes up and sits up on the sofa."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man holds a phone and looks at it while sitting."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The man removes the blanket from his legs."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man puts on his white sneakers."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man stands up from the sofa."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man walks towards the green door."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The man opens the door and exits the room."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a red shirt and dark pants is sleeping on a red sofa covered with a grey patterned blanket. He wakes up, sits up, and checks a black phone in his hands. He then removes the blanket, revealing white socks. He proceeds to put on a pair of white sneakers while sitting on the edge of the sofa. After putting on both shoes, he stands up, adjusts his shirt, and walks across the wooden floor towards a green door. He opens the door and walks out into a hallway or kitchen area with tiled floors."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.04,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

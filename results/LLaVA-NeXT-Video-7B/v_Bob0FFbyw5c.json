@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_Bob0FFbyw5c.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"A highway scene with multiple vehicles, including cars and trucks, during the daytime. The weather is sunny.\",\n      \"scene_type\": \"Highway\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: Honda\", \"model: Civic\", \"license plate: California\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color: white\", \"make: Ford\", \"model: F-150\", \"license plate: California\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"2023-03:30\",\n          \"description\": \"A black Honda Civic is driving on the right lane of the highway, passing a white Ford F-150 truck.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A highway scene with multiple vehicles, including cars and trucks, during the daytime. The weather is sunny.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 20.81,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

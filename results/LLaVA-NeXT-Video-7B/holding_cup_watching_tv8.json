@@ -1,0 +1,65 @@
+{
+    "video_filename": "holding_cup_watching_tv8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A woman and a man are playing a game of charades in a room, with a focus on human-object interaction and sequential events."
+            },
+            "visual": {
+                "summary": "A woman and a man are playing a game of charades in a room, with a focus on human-object interaction and sequential events.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "sitting",
+                            "playing charades",
+                            "holding a cup"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "playing charades",
+                            "holding a bottle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The woman starts the game by holding a cup."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "The man joins in, holding a bottle."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "The woman pretends to drink from the cup."
+                    },
+                    {
+                        "timestamp": "0:0:3",
+                        "description": "The man pretends to drink from the bottle."
+                    }
+                ]
+            },
+            "searchable_text": "A woman and a man play a game of charades in an indoor setting, with a focus on human-object interaction and sequential events."
+        },
+        "searchable_text": "A woman and a man play a game of charades in an indoor setting, with a focus on human-object interaction and sequential events."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 746.75,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.08
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_TWEU1DXK94o",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good, concise summary of the visual content. It captures the main event (car traveling through intersection), key elements (traffic lights, vehicles), and a sense of motion (acceleration). It could be slightly more descriptive by mentioning the types of turns or the presence of other vehicles more explicitly, but it's highly effective for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary and searchable text align well with the actions described. The objects listed (traffic lights, cars, trucks) are present in the actions. The domain 'outdoor_dashcam' is consistent with a highway intersection scene. The timestamps in the actions are plausible for the described events. The only minor inconsistency is that the searchable text mentions 'busy highway intersection' and 'various vehicles including trucks and SUVs', while the visual summary is more general. However, the actions do detail multiple vehicles and turns, supporting the 'busy' aspect."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (traffic lights, cars, trucks, trees, buildings), and actions (turning, accelerating, passing vehicles at an intersection) are highly plausible for an 'outdoor_dashcam' domain. The specific details like vehicle colors, truck types (green, yellow, white), and speed (MPH) add to the specificity and realism of the annotation."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good, concise summary of the visual content. It captures the main event (car traveling through intersection), key elements (traffic lights, vehicles), and a sense of motion (acceleration). It could be slightly more descriptive by mentioning the types of turns or the presence of other vehicles more explicitly, but it's highly effective for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary and searchable text align well with the actions described. The objects listed (traffic lights, cars, trucks) are present in the actions. The domain 'outdoor_dashcam' is consistent with a highway intersection scene. The timestamps in the actions are plausible for the described events. The only minor inconsistency is that the searchable text mentions 'busy highway intersection' and 'various vehicles including trucks and SUVs', while the visual summary is more general. However, the actions do detail multiple vehicles and turns, supporting the 'busy' aspect.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (traffic lights, cars, trucks, trees, buildings), and actions (turning, accelerating, passing vehicles at an intersection) are highly plausible for an 'outdoor_dashcam' domain. The specific details like vehicle colors, truck types (green, yellow, white), and speed (MPH) add to the specificity and realism of the annotation.\"\n    }\n  ]\n}\n```"
+}

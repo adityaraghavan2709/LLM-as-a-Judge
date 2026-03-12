@@ -1,0 +1,67 @@
+{
+    "video_filename": "v_T3raksFVIwc.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "Ambient traffic noise and occasional horn sounds."
+            },
+            "visual": {
+                "summary": "A busy highway intersection with multiple lanes, traffic lights, and vehicles under a partly cloudy sky.",
+                "scene_type": "Highway intersection during daylight",
+                "objects": [
+                    {
+                        "name": "Cars",
+                        "attributes": [
+                            "blue SUV",
+                            "white pickup truck",
+                            "black sedan"
+                        ]
+                    },
+                    {
+                        "name": "Traffic lights",
+                        "attributes": [
+                            "red signal"
+                        ]
+                    },
+                    {
+                        "name": "Highway signs",
+                        "attributes": [
+                            "green exit signs",
+                            "overhead directional signs"
+                        ]
+                    },
+                    {
+                        "name": "Sky",
+                        "attributes": [
+                            "blue with scattered white clouds"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Blue SUV accelerates and merges into traffic."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "White pickup truck stops at red traffic light."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicles proceed through intersection after light turns green."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a busy highway intersection with multiple lanes, traffic lights, and vehicles under a partly cloudy sky. A blue SUV merges into traffic, while a white pickup truck stops at a red light. The scene includes green exit signs, overhead directional signs, and a mix of cars and trucks navigating the intersection."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.39,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "video_filename": "fridge_drink_water4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening",
+                    "man opening a box",
+                    "man holding a cup"
+                ],
+                "summary": "A man opens a refrigerator door, takes out a bottle, and pours a drink."
+            },
+            "visual": {
+                "summary": "A man in a kitchen opens a refrigerator, takes out a bottle, and pours a drink.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "large",
+                            "metal",
+                            "appliance"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "clear",
+                            "plastic",
+                            "brown",
+                            "liquid"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "clear",
+                            "plastic",
+                            "round",
+                            "for drinking"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "Man opens refrigerator door"
+                    },
+                    {
+                        "timestamp": "0:0:0:0",
+                        "description": "Man takes bottle from refrigerator"
+                    },
+                    {
+                        "timestamp": "0:0:0:0",
+                        "description": "Man pours drink into cup"
+                    }
+                ]
+            },
+            "searchable_text": "A man in a kitchen opens a refrigerator, takes a bottle, and pours a drink."
+        },
+        "searchable_text": "A man in a kitchen opens a refrigerator, takes a bottle, and pours a drink."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 1091.7,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.2
+    }
+}

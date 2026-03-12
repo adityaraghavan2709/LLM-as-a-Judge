@@ -1,0 +1,107 @@
+{
+    "video_filename": "v_hPcOJCDQedI.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "wind noise",
+                    "tire noise on pavement"
+                ],
+                "summary": "Ambient driving sounds typical of a highway environment on a sunny morning."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a drive on a multi-lane highway on a clear, sunny morning, featuring interactions with several other vehicles including a white Lexus, a white Honda Accord, and a white Nissan Altima.",
+                "scene_type": "Highway / Rural road",
+                "objects": [
+                    {
+                        "name": "White Lexus",
+                        "attributes": [
+                            "sedan",
+                            "driving towards camera",
+                            "opposing lane"
+                        ]
+                    },
+                    {
+                        "name": "White Honda Accord",
+                        "attributes": [
+                            "sedan",
+                            "driving away",
+                            "in front of camera car",
+                            "California license plate"
+                        ]
+                    },
+                    {
+                        "name": "White Nissan Altima",
+                        "attributes": [
+                            "sedan",
+                            "on shoulder",
+                            "kicking up dust",
+                            "driving towards camera"
+                        ]
+                    },
+                    {
+                        "name": "Dark Sedan",
+                        "attributes": [
+                            "driving towards camera",
+                            "opposing lane"
+                        ]
+                    },
+                    {
+                        "name": "Road",
+                        "attributes": [
+                            "asphalt",
+                            "multi-lane",
+                            "double yellow lines"
+                        ]
+                    },
+                    {
+                        "name": "Trees",
+                        "attributes": [
+                            "green",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "Dry Grass",
+                        "attributes": [
+                            "yellow",
+                            "shoulder"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A white Lexus drives towards the camera in the opposite lane."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "A white Nissan is seen on the right shoulder of the road."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The camera car follows a white Honda Accord. To the left, a white car drives on the dirt shoulder, kicking up a large cloud of dust."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "A dark sedan approaches in the distance in the opposite lane."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "A white Nissan Altima drives towards the camera in the opposite lane."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a vehicle driving on a sunny morning highway. The video begins with a white Lexus approaching in the opposite lane. The camera car continues driving on a clear road. Later, a white Nissan is seen on the right shoulder. The camera car then follows a white Honda Accord with license plate 8MLP105. To the left of the Honda, another white vehicle is driving on the dirt shoulder, kicking up significant dust. Further down the road, a dark sedan approaches in the opposite lane, followed by a white Nissan Altima also approaching in the opposite lane. The environment features dry grassy fields and trees lining the road under a clear blue sky."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 44.58,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

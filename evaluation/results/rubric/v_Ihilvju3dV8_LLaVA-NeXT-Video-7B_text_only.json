@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_Ihilvju3dV8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist once at the top level."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the summary and lacks detail. It does not provide specific information about the car's make/model, pedestrian attributes, or bird species, which would be useful for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are consistent. The objects listed (car, pedestrian, bird) are plausible given the scene type and audio cues. Actions generally align with the summary, though the timestamps are slightly inconsistent (e.g., '000:0:60' and '000:0:70' are unusual formats and exceed 60 seconds for a minute). The duplication of 'searchable_text' is an inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is well-represented. The objects (car, pedestrian, bird) and actions (driving, accelerating, turning, stopping, crossing street, flying away) are highly plausible for a dashcam recording. The specific attributes for the car (black Honda Civic) and pedestrian (male, casual clothing) add good detail. The bird species (sparrow) is also plausible."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist once at the top level.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the summary and lacks detail. It does not provide specific information about the car's make/model, pedestrian attributes, or bird species, which would be useful for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are consistent. The objects listed (car, pedestrian, bird) are plausible given the scene type and audio cues. Actions generally align with the summary, though the timestamps are slightly inconsistent (e.g., '000:0:60' and '000:0:70' are unusual formats and exceed 60 seconds for a minute). The duplication of 'searchable_text' is an inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is well-represented. The objects (car, pedestrian, bird) and actions (driving, accelerating, turning, stopping, crossing street, flying away) are highly plausible for a dashcam recording. The specific attributes for the car (black Honda Civic) and pedestrian (male, casual clothing) add good detail. The bird species (sparrow) is also plausible.\"\n    }\n  ]\n}\n```"
+}

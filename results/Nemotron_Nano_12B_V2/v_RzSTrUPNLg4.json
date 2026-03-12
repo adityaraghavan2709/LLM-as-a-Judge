@@ -1,0 +1,84 @@
+{
+    "video_filename": "v_RzSTrUPNLg4.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "road noise",
+                    "wind",
+                    "distant traffic sounds"
+                ],
+                "summary": "Ambient traffic and environmental sounds typical of a suburban road."
+            },
+            "visual": {
+                "summary": "A dashcam view of a suburban road during daylight, showing traffic, trees, and residential areas.",
+                "scene_type": "suburban road during daylight",
+                "objects": [
+                    {
+                        "name": "blue car",
+                        "attributes": [
+                            "license plate visible",
+                            "red taillights",
+                            "Toyota Corolla model"
+                        ]
+                    },
+                    {
+                        "name": "white car",
+                        "attributes": [
+                            "sedan",
+                            "moving in adjacent lane"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall poles",
+                            "illuminated"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "evergreen",
+                            "line the roadside"
+                        ]
+                    },
+                    {
+                        "name": "traffic signs",
+                        "attributes": [
+                            "red diamond-shaped sign",
+                            "speed limit signs"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "20:25:16",
+                        "description": "Blue car accelerates and moves forward."
+                    },
+                    {
+                        "timestamp": "20:25:23",
+                        "description": "White car changes lanes to the right."
+                    },
+                    {
+                        "timestamp": "20:25:28",
+                        "description": "Blue car slows down slightly due to traffic."
+                    },
+                    {
+                        "timestamp": "20:25:34",
+                        "description": "White car overtakes the blue car."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a suburban road scene during daylight, with a blue Toyota Corolla and a white sedan navigating traffic. The road is lined with evergreen trees, streetlights, and residential houses. A red diamond-shaped traffic sign is visible, and the sky is clear. The video shows the blue car accelerating, slowing down, and being overtaken by the white car."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.7,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

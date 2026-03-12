@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_ta9eY81UV10",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the summary and action description, making it redundant and not particularly comprehensive for embedding-based retrieval. It lacks specific details that would aid in nuanced searching."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary and the action description are identical and very generic, repeating the same phrase. The scene type 'Highway at night' is plausible given the domain, but the action description doesn't reflect any specific visual events or the 'night' aspect. The audio summary is also identical to the visual summary. The objects listed (BMW 3 series, Harley Davidson) are specific, but their presence isn't clearly integrated into the action or scene description beyond a general statement."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is well-represented. The scene type 'Highway at night' is plausible. The objects 'car' and 'motorcycle' are expected. The audio cues like 'car horns', 'engine revving', and 'tire noise' are highly relevant to a dashcam recording on a highway. The specific car and motorcycle models add a good level of detail."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the summary and action description, making it redundant and not particularly comprehensive for embedding-based retrieval. It lacks specific details that would aid in nuanced searching.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary and the action description are identical and very generic, repeating the same phrase. The scene type 'Highway at night' is plausible given the domain, but the action description doesn't reflect any specific visual events or the 'night' aspect. The audio summary is also identical to the visual summary. The objects listed (BMW 3 series, Harley Davidson) are specific, but their presence isn't clearly integrated into the action or scene description beyond a general statement.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is well-represented. The scene type 'Highway at night' is plausible. The objects 'car' and 'motorcycle' are expected. The audio cues like 'car horns', 'engine revving', and 'tire noise' are highly relevant to a dashcam recording on a highway. The specific car and motorcycle models add a good level of detail.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,108 @@
+{
+    "video_filename": "lying_on_floor1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "drinking sound",
+                    "fabric rustling",
+                    "ambient room noise"
+                ],
+                "summary": "The audio likely contains ambient room noise and the sound of the boy drinking from a cup."
+            },
+            "visual": {
+                "summary": "In a cluttered bedroom, a boy in a white t-shirt drinks from a cup while another boy in a uniform stands nearby, after which the first boy sits and lies down on the floor.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "messy",
+                            "covered with clothes"
+                        ]
+                    },
+                    {
+                        "name": "shelf",
+                        "attributes": [
+                            "wooden",
+                            "filled with clothes"
+                        ]
+                    },
+                    {
+                        "name": "fan",
+                        "attributes": [
+                            "white",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "clock",
+                        "attributes": [
+                            "round",
+                            "yellow"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "transparent",
+                            "held by boy"
+                        ]
+                    },
+                    {
+                        "name": "washing machine",
+                        "attributes": [
+                            "white",
+                            "in adjacent room"
+                        ]
+                    },
+                    {
+                        "name": "rug",
+                        "attributes": [
+                            "patterned",
+                            "on floor"
+                        ]
+                    },
+                    {
+                        "name": "bags",
+                        "attributes": [
+                            "yellow",
+                            "on floor"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A boy in a white t-shirt stands holding a cup."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The boy brings the cup to his mouth and drinks."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The boy begins to lower himself to the floor."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The boy sits down on the rug."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The boy lies down on his back on the rug."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing two boys in a cluttered bedroom. One boy, wearing a white long-sleeved shirt and blue pants, stands with his back to the camera. The other boy, wearing a white t-shirt and jeans, stands on the right holding a cup. He drinks from the cup for several seconds. Then, he crouches down, sits on the patterned rug on the floor, and finally lies down on his back. The room contains a bed piled with clothes, a shelf with more clothes, a standing fan, a clock on the wall, and a washing machine visible through a doorway."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.87,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

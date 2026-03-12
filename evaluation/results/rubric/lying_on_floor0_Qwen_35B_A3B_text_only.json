@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "lying_on_floor0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It provides a good summary for embedding-based retrieval. It could be slightly more detailed by mentioning the 'bedroom' context explicitly, but it's already quite good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible given the actions. The visual summary accurately reflects the objects and actions described. The searchable_text aligns perfectly with the visual summary and actions. Objects like 'closet', 'person', and 'box' are present in both objects and actions. The scene type 'bedroom' is consistent with the presence of a closet and dresser."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The actions described (opening a closet, retrieving an item, sitting inside) are plausible for a game like 'indoor_charades'. The objects and attributes (person, closet, dresser, clothes, box) are also appropriate for an indoor setting. The specific action of sitting on the floor inside the closet to interact with an item is a bit unusual but not implausible for a charades scenario."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It provides a good summary for embedding-based retrieval. It could be slightly more detailed by mentioning the 'bedroom' context explicitly, but it's already quite good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible given the actions. The visual summary accurately reflects the objects and actions described. The searchable_text aligns perfectly with the visual summary and actions. Objects like 'closet', 'person', and 'box' are present in both objects and actions. The scene type 'bedroom' is consistent with the presence of a closet and dresser.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The actions described (opening a closet, retrieving an item, sitting inside) are plausible for a game like 'indoor_charades'. The objects and attributes (person, closet, dresser, clothes, box) are also appropriate for an indoor setting. The specific action of sitting on the floor inside the closet to interact with an item is a bit unusual but not implausible for a charades scenario.\"\n    }\n  ]\n}\n```"
+}

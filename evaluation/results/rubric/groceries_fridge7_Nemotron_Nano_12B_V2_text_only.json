@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "groceries_fridge7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the visual summary and lacks the detail and comprehensiveness needed for effective embedding-based retrieval. It does not incorporate information about specific objects or actions beyond a very high-level description."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are generally consistent. The domain 'indoor_charades' is plausible for a kitchen scene. However, the searchable_text is too brief and doesn't fully reflect the detailed actions and objects described in the visual modality."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (stove, refrigerator, pot, bowl, cabinets), and actions (cooking, stirring, using a bowl from the refrigerator) are highly plausible and specific for a kitchen environment, fitting well within the 'indoor_charades' domain."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the visual summary and lacks the detail and comprehensiveness needed for effective embedding-based retrieval. It does not incorporate information about specific objects or actions beyond a very high-level description.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent. The domain 'indoor_charades' is plausible for a kitchen scene. However, the searchable_text is too brief and doesn't fully reflect the detailed actions and objects described in the visual modality.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (stove, refrigerator, pot, bowl, cabinets), and actions (cooking, stirring, using a bowl from the refrigerator) are highly plausible and specific for a kitchen environment, fitting well within the 'indoor_charades' domain.\"\n    }\n  ]\n}\n```"
+}

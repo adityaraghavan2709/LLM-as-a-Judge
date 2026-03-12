@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_iq7iNbinD6Y",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately summarizes the visual and audio elements. It includes specific details like the truck's logo and the ego vehicle's speed, making it highly effective for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene type, objects, and actions. The audio summary matches the visual description of traffic. The searchable text accurately reflects the visual summary, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (dashcam view, commercial street, specific truck with logo, parked vehicles, brick buildings, ornamental grass, sky conditions, vehicle speeds) are highly plausible and specific for an 'outdoor_dashcam' domain. The 'SCOFFLAW' logo adds a realistic, specific detail."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately summarizes the visual and audio elements. It includes specific details like the truck's logo and the ego vehicle's speed, making it highly effective for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene type, objects, and actions. The audio summary matches the visual description of traffic. The searchable text accurately reflects the visual summary, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (dashcam view, commercial street, specific truck with logo, parked vehicles, brick buildings, ornamental grass, sky conditions, vehicle speeds) are highly plausible and specific for an 'outdoor_dashcam' domain. The 'SCOFFLAW' logo adds a realistic, specific detail.\"\n    }\n  ]\n}\n```"
+}

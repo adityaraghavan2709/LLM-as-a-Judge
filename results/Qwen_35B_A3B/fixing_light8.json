@@ -1,0 +1,116 @@
+{
+    "video_filename": "fixing_light8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "The video alternates between a woman sitting on a sofa holding a pillow and drinking water, and a man standing on a chair fixing an electrical box on the wall.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "sitting",
+                            "holding pillow",
+                            "drinking water"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "standing on chair",
+                            "fixing wall"
+                        ]
+                    },
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "black leather",
+                            "patterned cushions"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "zebra print"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "plastic chair",
+                        "attributes": [
+                            "beige"
+                        ]
+                    },
+                    {
+                        "name": "electrical box",
+                        "attributes": [
+                            "on wall"
+                        ]
+                    },
+                    {
+                        "name": "wardrobe",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "curtains",
+                        "attributes": [
+                            "red"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A woman sits on a sofa holding a zebra-print pillow."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The woman drinks from a water bottle while holding the pillow."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "A man stands on a plastic chair reaching for an electrical box on the wall."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man appears to be adjusting wires or fixing the electrical box."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The camera cuts back to the woman sitting on the sofa."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man continues to work on the electrical box."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man is still standing on the chair working on the wall."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a woman sitting on a sofa in a living room holding a zebra-print pillow and drinking water, intercut with shots of a man standing on a plastic chair fixing an electrical box mounted on the wall near a wooden wardrobe and red curtains."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.52,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

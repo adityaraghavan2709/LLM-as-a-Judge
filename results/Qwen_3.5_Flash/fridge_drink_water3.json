@@ -1,0 +1,106 @@
+{
+    "video_filename": "fridge_drink_water3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a kitchen stands by a stove looking at a laptop, then opens the refrigerator to retrieve a bottle, drinks from it, and places it back down.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing grey and blue hoodie",
+                            "khaki pants",
+                            "curly hair"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "covered in magnets and papers"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "with a pot on it"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on counter"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "red cap",
+                            "dark liquid"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "white"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands in a kitchen looking at a laptop screen near the stove."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The man opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man takes a bottle out of the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man closes the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man opens the bottle."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man drinks from the bottle."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man places the bottle on the counter."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a grey and blue hoodie is standing in a kitchen next to a white stove with a pot on it. He is looking at a laptop or tablet on the counter. He then turns to the white refrigerator, opens it, and takes out a bottle with a red cap. He closes the fridge, opens the bottle, takes a drink, and then sets the bottle down on the counter near the stove."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.3,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

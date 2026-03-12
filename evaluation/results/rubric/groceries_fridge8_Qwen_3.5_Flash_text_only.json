@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "groceries_fridge8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and characters. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the brand of the refrigerator or the color of the artificial plant, if relevant for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary accurately reflects the objects and actions. The searchable text summarizes the visual content well. The attributes of objects are consistent with their presence in the scene and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented by the described scene. The actions of a person interacting with a refrigerator and another person observing are plausible within this context. The specific details like the man's clothing, the refrigerator brand, and the woman's attire add to the specificity and plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and characters. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the brand of the refrigerator or the color of the artificial plant, if relevant for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary accurately reflects the objects and actions. The searchable text summarizes the visual content well. The attributes of objects are consistent with their presence in the scene and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented by the described scene. The actions of a person interacting with a refrigerator and another person observing are plausible within this context. The specific details like the man's clothing, the refrigerator brand, and the woman's attire add to the specificity and plausibility.\"\n    }\n  ]\n}\n```"
+}

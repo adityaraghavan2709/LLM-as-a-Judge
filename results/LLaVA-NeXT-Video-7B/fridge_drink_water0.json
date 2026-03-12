@@ -1,0 +1,51 @@
+{
+    "video_filename": "fridge_drink_water0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "kitchen appliances"
+                ],
+                "summary": "A woman is in a kitchen, preparing food, and there are some background noises and appliances."
+            },
+            "visual": {
+                "summary": "A woman is in a kitchen, preparing food, and there are some background noises and appliances.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "standing",
+                            "cooking"
+                        ]
+                    },
+                    {
+                        "name": "kitchen",
+                        "attributes": [
+                            "appliances",
+                            "counters",
+                            "cabinets"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The woman is standing in the kitchen, preparing food."
+                    }
+                ]
+            },
+            "searchable_text": "A woman is in a kitchen, preparing food, and there are some background noises and appliances."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 426.3,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.13
+    }
+}

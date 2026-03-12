@@ -1,0 +1,108 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information provided."
+            },
+            "visual": {
+                "summary": "A man sits in a living room armchair, initially holding a blue book, then interacting with a beige cloth or bag, unfolding and folding it while seated.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "wearing dark shirt",
+                            "wearing jeans"
+                        ]
+                    },
+                    {
+                        "name": "armchair",
+                        "attributes": [
+                            "dark brown",
+                            "patterned",
+                            "leather-like"
+                        ]
+                    },
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "dark brown",
+                            "patterned",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "blue book/papers",
+                        "attributes": [
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "beige cloth/bag",
+                        "attributes": [
+                            "fabric",
+                            "light colored"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "wooden",
+                            "glass doors",
+                            "displaying items"
+                        ]
+                    },
+                    {
+                        "name": "toys",
+                        "attributes": [
+                            "red car",
+                            "yellow toy"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man sits in an armchair holding a blue book or papers."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man picks up a beige cloth or bag and holds it up."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "He continues to hold the cloth up, inspecting it."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "He places the cloth on his lap and reaches towards the sofa."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "He picks up the cloth again and holds it."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "He appears to be folding or arranging the cloth in his hands."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "He holds the cloth in his lap, looking at it."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man is sitting in a dark brown patterned armchair in a living room. He is wearing a dark t-shirt and blue jeans. Initially, he is holding a blue book or stack of papers. He then picks up a beige cloth or bag, holding it up to inspect it or unfold it. He places it on his lap, reaches towards the adjacent sofa, and then picks the cloth up again. He manipulates the cloth, appearing to fold it or check its contents, while papers remain on his lap. In the background, there is a matching sofa with a red toy car on it, and a wooden display cabinet with glass doors containing various items."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 20.09,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

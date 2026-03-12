@@ -1,0 +1,86 @@
+{
+    "video_filename": "v_Elkp-NQwu84.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving on a sunny day, including engine noise and road noise."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle driving down a sunny, multi-lane road past commercial buildings and a church. A red SUV crosses the road from the right, and later a white sedan overtakes the camera vehicle on the left.",
+                "scene_type": "suburban commercial road",
+                "objects": [
+                    {
+                        "name": "silver pickup truck",
+                        "attributes": [
+                            "driving",
+                            "opposite lane"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "crossing",
+                            "pulling out"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "overtaking",
+                            "passing"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green",
+                            "street names"
+                        ]
+                    },
+                    {
+                        "name": "commercial buildings",
+                        "attributes": [
+                            "strip mall",
+                            "parking lot"
+                        ]
+                    },
+                    {
+                        "name": "church",
+                        "attributes": [
+                            "steeple",
+                            "left side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "14:48:44",
+                        "description": "The camera car drives past a silver pickup truck in the opposite lane."
+                    },
+                    {
+                        "timestamp": "14:48:52",
+                        "description": "A red SUV pulls out from a side road on the right and crosses the camera car's path."
+                    },
+                    {
+                        "timestamp": "14:49:01",
+                        "description": "A white sedan overtakes the camera car on the left side."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a drive down a sunny, multi-lane suburban road. The video starts with the camera car driving past a silver pickup truck in the oncoming lane. On the right, there are commercial buildings and a large sign for '23 Mile'. As the car continues, a red SUV pulls out from a driveway on the right, crossing the road in front of the camera car. The camera car continues straight. Towards the end of the clip, a white sedan overtakes the camera car on the left. The weather is clear and sunny with blue skies."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 32.96,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

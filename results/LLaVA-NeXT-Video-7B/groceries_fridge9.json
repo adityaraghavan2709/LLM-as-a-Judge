@@ -1,0 +1,58 @@
+{
+    "video_filename": "groceries_fridge9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, kitchen sounds"
+                ],
+                "summary": "A man in a kitchen, opening a refrigerator, and holding a bottle of wine."
+            },
+            "visual": {
+                "summary": "A man in a kitchen, opening a refrigerator, and holding a bottle of wine.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "holding bottle of wine, opening refrigerator"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "opened"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "wine"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "Man opens refrigerator, takes out bottle of wine."
+                    }
+                ]
+            },
+            "searchable_text": "A man in a kitchen opens a refrigerator and takes out a bottle of wine."
+        },
+        "actions": [
+            {
+                "timestamp": "0:0:0:0",
+                "description": "Man opens refrigerator, takes out bottle of wine."
+            }
+        ]
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 503.21,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.16
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "groceries_fridge9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main elements of the visual summary. It's well-written and would be useful for retrieval. It could be slightly improved by mentioning the wine bottle specifically, as it's a key object."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio cues (refrigerator, bottle opening, drinking) align perfectly with the visual summary and actions. The objects described in 'objects' are present in the 'actions' and 'searchable_text'. The domain 'indoor_charades' is plausible given the actions described."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The actions of opening a refrigerator, retrieving items, opening a bottle, and drinking are all plausible activities that could be mimed or performed in a charades game within an indoor setting. The specific objects and their attributes are also plausible for a kitchen environment."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main elements of the visual summary. It's well-written and would be useful for retrieval. It could be slightly improved by mentioning the wine bottle specifically, as it's a key object.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio cues (refrigerator, bottle opening, drinking) align perfectly with the visual summary and actions. The objects described in 'objects' are present in the 'actions' and 'searchable_text'. The domain 'indoor_charades' is plausible given the actions described.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The actions of opening a refrigerator, retrieving items, opening a bottle, and drinking are all plausible activities that could be mimed or performed in a charades game within an indoor setting. The specific objects and their attributes are also plausible for a kitchen environment.\"\n    }\n  ]\n}\n```"
+}

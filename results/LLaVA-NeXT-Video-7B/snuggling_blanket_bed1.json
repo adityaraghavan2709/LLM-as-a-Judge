@@ -1,0 +1,10 @@
+{
+    "video_filename": "snuggling_blanket_bed1.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise\", \"conversation\", \"laughter\"],\n      \"summary\": \"A man in a pink shirt is sitting on a bed, talking to someone off-camera while holding a laptop.\"\n    },\n    \"visual\": {\n      \"summary\": \"A man in a pink shirt is sitting on a bed, talking to someone off-camera while holding a laptop.\",\n      \"scene_type\": \"Bedroom\",\n      \"objects\": [\n        {\n          \"name\": \"man\",\n          \"attributes\": [\"wearing pink shirt\", \"sitting on bed\", \"holding laptop\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"Man sitting on bed\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A man in a pink shirt is sitting on a bed, talking to someone off-camera while holding a laptop.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 25.14,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

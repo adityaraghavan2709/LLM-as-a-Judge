@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_dFSw8flHnII",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and includes key elements like 'car', 'busy intersection', 'traffic lights', 'other vehicles', and 'night'. It's good for retrieval, but could potentially be more detailed if specific actions or object interactions were highlighted."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There's a minor inconsistency: the `scene_type` is 'Highway at night', but the `audio.summary` and `visual.summary` describe a 'busy intersection with traffic lights and other vehicles'. While a highway can have intersections, the emphasis on traffic lights and other vehicles suggests a more urban or suburban intersection rather than a typical highway scene. The `actions.description` also repeats the summary verbatim. The `objects.attributes` for 'other vehicles' being 'color: red' is a bit generic and might not be consistent with a busy intersection where multiple colors would be expected."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam'. The described elements like 'car', 'traffic light', 'other vehicles', 'car horns', 'engine revving', and 'tire noise' are highly plausible for this domain. The scene type 'Highway at night' is also plausible, though the description of a 'busy intersection' might lean more towards urban driving than a pure highway. The specific car details ('white Toyota Camry') add good specificity."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and includes key elements like 'car', 'busy intersection', 'traffic lights', 'other vehicles', and 'night'. It's good for retrieval, but could potentially be more detailed if specific actions or object interactions were highlighted.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There's a minor inconsistency: the `scene_type` is 'Highway at night', but the `audio.summary` and `visual.summary` describe a 'busy intersection with traffic lights and other vehicles'. While a highway can have intersections, the emphasis on traffic lights and other vehicles suggests a more urban or suburban intersection rather than a typical highway scene. The `actions.description` also repeats the summary verbatim. The `objects.attributes` for 'other vehicles' being 'color: red' is a bit generic and might not be consistent with a busy intersection where multiple colors would be expected.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. The described elements like 'car', 'traffic light', 'other vehicles', 'car horns', 'engine revving', and 'tire noise' are highly plausible for this domain. The scene type 'Highway at night' is also plausible, though the description of a 'busy intersection' might lean more towards urban driving than a pure highway. The specific car details ('white Toyota Camry') add good specificity.\"\n    }\n  ]\n}\n```"
+}

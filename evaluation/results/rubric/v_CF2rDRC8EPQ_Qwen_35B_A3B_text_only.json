@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_CF2rDRC8EPQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key events and objects. It effectively captures the narrative of the dashcam footage, making it suitable for embedding-based retrieval. It could be slightly improved by including more specific details about the weather or the type of road if those were more prominent."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio summary aligns with the visual description of driving in rain. The objects and actions described in the visual modality are reflected in the searchable_text. The domain 'outdoor_dashcam' is consistent with the scene type and actions. The mention of an 'Australian flag' is a specific detail that is present in both objects and searchable_text, adding to consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scenario (dashcam footage, driving in rain, highway, vehicle collision) is highly plausible for the 'outdoor_dashcam' domain. The inclusion of specific details like 'silver minivan', 'black SUV', 'Narellan Road' (though not explicitly in the output, implied by the action timestamp), and the description of the crash are specific and realistic. The 'Australian flag' is a unique but plausible detail for a dashcam recording."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key events and objects. It effectively captures the narrative of the dashcam footage, making it suitable for embedding-based retrieval. It could be slightly improved by including more specific details about the weather or the type of road if those were more prominent.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio summary aligns with the visual description of driving in rain. The objects and actions described in the visual modality are reflected in the searchable_text. The domain 'outdoor_dashcam' is consistent with the scene type and actions. The mention of an 'Australian flag' is a specific detail that is present in both objects and searchable_text, adding to consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scenario (dashcam footage, driving in rain, highway, vehicle collision) is highly plausible for the 'outdoor_dashcam' domain. The inclusion of specific details like 'silver minivan', 'black SUV', 'Narellan Road' (though not explicitly in the output, implied by the action timestamp), and the description of the crash are specific and realistic. The 'Australian flag' is a unique but plausible detail for a dashcam recording.\"\n    }\n  ]\n}\n```"
+}

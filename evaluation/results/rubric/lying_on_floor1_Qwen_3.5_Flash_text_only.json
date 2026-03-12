@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "lying_on_floor1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing a good narrative of the visual and audio elements. It effectively summarizes the scene, objects, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'drinking sound' from the audio cues."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary aligns with the objects and actions described. The audio summary mentions drinking, which is supported by the actions and searchable text. The domain 'indoor_charades' is plausible given the actions. Minor inconsistency: the searchable text mentions 'white long-sleeved shirt and blue pants' for one boy, while the visual summary and actions only mention 'white t-shirt' for the boy performing actions. The audio summary mentions 'boy drinking from a cup', which is consistent with the visual actions and searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible given the actions of drinking and then lying down on the floor, which could be part of a charades game. The described objects and scene (cluttered bedroom) are also plausible for an indoor setting. The actions are specific enough to be potentially part of a game."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing a good narrative of the visual and audio elements. It effectively summarizes the scene, objects, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'drinking sound' from the audio cues.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary aligns with the objects and actions described. The audio summary mentions drinking, which is supported by the actions and searchable text. The domain 'indoor_charades' is plausible given the actions. Minor inconsistency: the searchable text mentions 'white long-sleeved shirt and blue pants' for one boy, while the visual summary and actions only mention 'white t-shirt' for the boy performing actions. The audio summary mentions 'boy drinking from a cup', which is consistent with the visual actions and searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the actions of drinking and then lying down on the floor, which could be part of a charades game. The described objects and scene (cluttered bedroom) are also plausible for an indoor setting. The actions are specific enough to be potentially part of a game.\"\n    }\n  ]\n}\n```"
+}

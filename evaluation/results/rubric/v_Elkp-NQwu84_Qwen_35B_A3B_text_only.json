@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_Elkp-NQwu84",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like '23 Mile' sign and 'strip mall' which are good for retrieval. It could be slightly improved by incorporating more of the audio cues or explicitly mentioning the church."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the visual summary, scene type, objects, and actions. The searchable_text accurately reflects the content described in the visual and audio modalities. The actions described are directly linked to the objects mentioned."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of commercial buildings, a church, various vehicles, road signs, and typical driving actions (overtaking, crossing paths) are all expected in this context. The specific details like 'strip mall' and 'steeple' add to the plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like '23 Mile' sign and 'strip mall' which are good for retrieval. It could be slightly improved by incorporating more of the audio cues or explicitly mentioning the church.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the visual summary, scene type, objects, and actions. The searchable_text accurately reflects the content described in the visual and audio modalities. The actions described are directly linked to the objects mentioned.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of commercial buildings, a church, various vehicles, road signs, and typical driving actions (overtaking, crossing paths) are all expected in this context. The specific details like 'strip mall' and 'steeple' add to the plausibility.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type as 'Office workspace'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (monitors, office chair, desk, bulletin board) and actions (sitting, putting on headphones, typing, looking at screen) accurately reflect the visual content of the video frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The output captures the main actions and objects. However, it could be more comprehensive by mentioning the specific items on the desk, such as the book or the model airplane, and the person's attire in more detail."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "Actions are described with timestamps, and the temporal ordering is plausible. However, the timestamps are not very precise, and there are gaps between them, suggesting that some intermediate actions might have been missed or not precisely timed."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and their expected structure."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is comprehensive, descriptive, and effectively summarizes the visual content, making it highly useful for embedding-based retrieval. It includes details about the person's attire, the environment, and the actions performed."
+    }
+  ],
+  "average_score": 4.666666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type as 'Office workspace'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (monitors, office chair, desk, bulletin board) and actions (sitting, putting on headphones, typing, looking at screen) accurately reflect the visual content of the video frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The output captures the main actions and objects. However, it could be more comprehensive by mentioning the specific items on the desk, such as the book or the model airplane, and the person's attire in more detail.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"Actions are described with timestamps, and the temporal ordering is plausible. However, the timestamps are not very precise, and there are gaps between them, suggesting that some intermediate actions might have been missed or not precisely timed.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and their expected structure.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is comprehensive, descriptive, and effectively summarizes the visual content, making it highly useful for embedding-based retrieval. It includes details about the person's attire, the environment, and the actions performed.\"\n    }\n  ]\n}\n```"
+}

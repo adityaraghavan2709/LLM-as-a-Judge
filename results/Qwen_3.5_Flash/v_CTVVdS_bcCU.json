@@ -1,0 +1,101 @@
+{
+    "video_filename": "v_CTVVdS_bcCU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of a car driving on a highway at night, including engine and tire noise."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving on a multi-lane highway at night, passing under an overpass and approaching exit signs for Cincinnati and the Airport.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "highway",
+                        "attributes": [
+                            "multi-lane",
+                            "paved",
+                            "wet-looking"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "illuminated",
+                            "yellowish"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "traffic signs",
+                        "attributes": [
+                            "green",
+                            "illuminated",
+                            "directional"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedan",
+                            "moving",
+                            "taillights visible"
+                        ]
+                    },
+                    {
+                        "name": "dashboard",
+                        "attributes": [
+                            "reflective",
+                            "visible in foreground"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle is driving on the highway at 66 MPH with a dark car visible in the left lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The vehicle passes under a concrete overpass."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The vehicle approaches overhead signs for I-71 South (Cincinnati) and I-670 (Airport/Dayton) while a white car is in the right lane."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The vehicle slows down to 57 MPH as a red car appears in the left lane and the white car remains in the right lane."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The vehicle accelerates back to 62 MPH, following the red car in the left lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The vehicle continues driving straight at 66 MPH."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Nighttime dashcam footage of a vehicle driving on a multi-lane highway. The car travels at speeds ranging from 57 to 66 MPH. The vehicle passes under an overpass and approaches large green overhead signs indicating directions for I-71 South to Cincinnati, I-670 East to the Airport, and I-670 West to Dayton. Other traffic includes a dark sedan in the left lane, a white sedan in the right lane, and a red sedan that appears later in the left lane. Streetlights illuminate the road, and the dashboard is visible at the bottom of the frame."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 23.7,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

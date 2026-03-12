@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_yGTcu7Y9bLE",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key events and visual elements. It effectively captures the essence of the video for retrieval purposes. It could be slightly improved by mentioning the specific vehicles involved in the collision and the pedestrian's action more explicitly."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio cues and summary align with a highway environment. The visual summary accurately reflects the objects and actions described. The searchable text also aligns well with the visual summary and actions. Minor inconsistencies could be noted, such as the 'traffic lights' being described as 'green, yellow' without a specific timestamp or context for their state during the collision, and the 'pedestrian' being mentioned in the visual summary before their action is detailed."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway, cars, trucks, pedestrian, collision, traffic lights, overpass, road signs) are highly plausible for an 'outdoor_dashcam' domain. The specific details like license plates and vehicle models (Hyundai Ioniq, BMW) add to the realism and specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key events and visual elements. It effectively captures the essence of the video for retrieval purposes. It could be slightly improved by mentioning the specific vehicles involved in the collision and the pedestrian's action more explicitly.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio cues and summary align with a highway environment. The visual summary accurately reflects the objects and actions described. The searchable text also aligns well with the visual summary and actions. Minor inconsistencies could be noted, such as the 'traffic lights' being described as 'green, yellow' without a specific timestamp or context for their state during the collision, and the 'pedestrian' being mentioned in the visual summary before their action is detailed.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway, cars, trucks, pedestrian, collision, traffic lights, overpass, road signs) are highly plausible for an 'outdoor_dashcam' domain. The specific details like license plates and vehicle models (Hyundai Ioniq, BMW) add to the realism and specificity.\"\n    }\n  ]\n}\n```"
+}

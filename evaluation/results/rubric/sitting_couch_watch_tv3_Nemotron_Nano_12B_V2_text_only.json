@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sitting_couch_watch_tv3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing a good overview of the visual content. It includes details about the person's attire, the environment, and specific actions. It could be slightly improved by incorporating more of the specific object details mentioned in the 'objects' list, such as the 'red water bottle' or 'white text' on the bag, if those are considered important for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The audio summary correctly indicates no audio. The visual summary accurately reflects the objects and actions. The objects listed are present in the scene description and actions. The actions are described with timestamps and align with the visual summary and objects."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (couch, coffee table, books, bag), and actions (interacting with items, sitting on couch) are highly plausible for an 'indoor_charades' domain. The details provided are specific enough to be useful without being overly generic."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing a good overview of the visual content. It includes details about the person's attire, the environment, and specific actions. It could be slightly improved by incorporating more of the specific object details mentioned in the 'objects' list, such as the 'red water bottle' or 'white text' on the bag, if those are considered important for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The audio summary correctly indicates no audio. The visual summary accurately reflects the objects and actions. The objects listed are present in the scene description and actions. The actions are described with timestamps and align with the visual summary and objects.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (couch, coffee table, books, bag), and actions (interacting with items, sitting on couch) are highly plausible for an 'indoor_charades' domain. The details provided are specific enough to be useful without being overly generic.\"\n    }\n  ]\n}\n```"
+}

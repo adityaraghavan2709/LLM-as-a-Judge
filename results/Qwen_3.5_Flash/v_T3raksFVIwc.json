@@ -1,0 +1,123 @@
+{
+    "video_filename": "v_T3raksFVIwc.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise on pavement",
+                    "wind noise"
+                ],
+                "summary": "Ambient driving sounds consistent with a vehicle moving on a highway and then slowing down for an intersection."
+            },
+            "visual": {
+                "summary": "A dashcam recording captures a vehicle exiting a highway via Exit 13 towards Winchester and Lexington, approaching a signalized intersection where a traffic accident involving a silver hatchback and a black sedan is visible.",
+                "scene_type": "Highway exit ramp and signalized intersection",
+                "objects": [
+                    {
+                        "name": "Blue SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "stopping"
+                        ]
+                    },
+                    {
+                        "name": "Dark grey SUV",
+                        "attributes": [
+                            "driving in left lane"
+                        ]
+                    },
+                    {
+                        "name": "White SUV",
+                        "attributes": [
+                            "crossing intersection",
+                            "Ford Bronco"
+                        ]
+                    },
+                    {
+                        "name": "Silver hatchback",
+                        "attributes": [
+                            "stopped",
+                            "damaged front end"
+                        ]
+                    },
+                    {
+                        "name": "Black sedan",
+                        "attributes": [
+                            "stopped",
+                            "near accident"
+                        ]
+                    },
+                    {
+                        "name": "Silver pickup truck",
+                        "attributes": [
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "Green highway signs",
+                        "attributes": [
+                            "Exit 13",
+                            "Winchester",
+                            "Lexington",
+                            "I-60",
+                            "I-75",
+                            "I-64"
+                        ]
+                    },
+                    {
+                        "name": "Traffic lights",
+                        "attributes": [
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "Concrete barrier",
+                        "attributes": [
+                            "left side of road"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving on a multi-lane highway approaching an exit."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle moves into the exit lane for Exit 13."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle approaches the intersection with overhead signs for Winchester and Lexington."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Vehicle slows down as it approaches the stop line at the intersection."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle comes to a stop at the red light."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "A white SUV crosses the intersection from right to left."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A silver pickup truck crosses the intersection."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving on a highway on a sunny day with scattered clouds. The car approaches Exit 13, indicated by green overhead signs for Interstate 60, 75, and 64 towards Winchester and Lexington. The vehicle takes the exit ramp, which curves to the right. As the car approaches the end of the ramp, it encounters a signalized intersection. Traffic lights are red. The car slows down and stops behind a blue SUV. At the intersection, there appears to be a traffic accident involving a silver hatchback with front-end damage and a black sedan. Cross traffic, including a white Ford Bronco and a silver pickup truck, moves through the intersection while the ego vehicle waits at the red light."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 27.31,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

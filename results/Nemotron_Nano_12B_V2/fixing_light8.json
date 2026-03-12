@@ -1,0 +1,101 @@
+{
+    "video_filename": "fixing_light8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "fan noise",
+                    "curtain adjustment sounds",
+                    "water bottle opening"
+                ],
+                "summary": "Indoor sounds including fan noise, curtain adjustments, and water bottle opening."
+            },
+            "visual": {
+                "summary": "A woman sits on a couch holding a pillow and drinking water while a man stands on a chair adjusting a curtain rod above a door.",
+                "scene_type": "Living room with wooden door, red curtains, and patterned furniture",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "black and white patterned fabric",
+                            "black leather armrests"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "black and white zebra stripes"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "clear plastic",
+                            "blue cap"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "white plastic",
+                            "standing on floor"
+                        ]
+                    },
+                    {
+                        "name": "curtain",
+                        "attributes": [
+                            "red floral pattern",
+                            "wooden rod"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "dark wood",
+                            "gold handles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Woman sits on couch holding a large pillow"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Woman lifts pillow to her chest"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Woman drinks water from bottle"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Man stands on chair to adjust curtain rod"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Man tightens curtain rod screws"
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Woman turns to look at man"
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Man finishes adjusting curtain and steps down"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a living room with red curtains and patterned furniture, a woman sits on a couch holding a zebra-striped pillow and drinks water from a bottle. Meanwhile, a man stands on a white plastic chair to adjust a curtain rod above a wooden door, tightening screws to secure the curtain in place."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.96,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,84 @@
+{
+    "video_filename": "sitting_couch_watch_tv4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A young boy is playing a game of charades with his family, with a focus on actions like holding a cup and opening a box."
+            },
+            "visual": {
+                "summary": "A cozy indoor setting with a fireplace and a family playing a game of charades.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "boy",
+                        "attributes": [
+                            "sitting on a couch",
+                            "wearing a yellow shirt"
+                        ]
+                    },
+                    {
+                        "name": "family",
+                        "attributes": [
+                            "sitting on a couch",
+                            "playing charades"
+                        ]
+                    },
+                    {
+                        "name": "fireplace",
+                        "attributes": [
+                            "lit",
+                            "decorative"
+                        ]
+                    },
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "comfortable",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "game",
+                        "attributes": [
+                            "charades",
+                            "playing with family"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The boy starts the game of charades."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "The family joins in the game."
+                    },
+                    {
+                        "timestamp": "0:0:20",
+                        "description": "The boy holds a cup."
+                    },
+                    {
+                        "timestamp": "0:0:30",
+                        "description": "The boy opens a box."
+                    }
+                ]
+            },
+            "searchable_text": "A family playing charades in a cozy indoor setting, with a focus on a boy holding a cup and opening a box."
+        },
+        "searchable_text": "A family playing a game of charades in a cozy indoor setting, with a boy holding a cup and opening a box."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 26.67,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.79
+    }
+}

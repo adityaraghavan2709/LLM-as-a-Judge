@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_Ihilvju3dV8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It effectively captures the scene, actions, and notable objects, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object details or action nuances if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible dashcam recording in a shopping center. The searchable_text accurately reflects the visual content. Minor inconsistencies include the timestamp for the text overlay actions (00:00 and 00:15) appearing out of sequence with the main timestamps (05:47:57 onwards), and the 'silver SUV' being described as both 'parked' and 'moving' without further clarification."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. The audio cues (engine idling, tires on asphalt, ambient traffic) are typical. The visual details, including the ego vehicle, other vehicles (SUV, pickup truck, minivan), commercial buildings with specific signage ('Elements Massage'), residential buildings, trees, road markings, and a stop sign, are all consistent with a dashcam recording in a shopping center and intersection environment. The actions described are also very typical for such a scenario."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It effectively captures the scene, actions, and notable objects, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object details or action nuances if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible dashcam recording in a shopping center. The searchable_text accurately reflects the visual content. Minor inconsistencies include the timestamp for the text overlay actions (00:00 and 00:15) appearing out of sequence with the main timestamps (05:47:57 onwards), and the 'silver SUV' being described as both 'parked' and 'moving' without further clarification.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. The audio cues (engine idling, tires on asphalt, ambient traffic) are typical. The visual details, including the ego vehicle, other vehicles (SUV, pickup truck, minivan), commercial buildings with specific signage ('Elements Massage'), residential buildings, trees, road markings, and a stop sign, are all consistent with a dashcam recording in a shopping center and intersection environment. The actions described are also very typical for such a scenario.\"\n    }\n  ]\n}\n```"
+}

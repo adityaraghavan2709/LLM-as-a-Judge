@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_i6eW037Ksxc.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"Traffic sounds and weather conditions\"\n    },\n    \"visual\": {\n      \"summary\": \"High-level 1-2 sentence overview of a busy highway with multiple lanes of traffic\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"traffic light\",\n          \"attributes\": [\"color\", \"timing\"]\n        },\n        {\n          \"name\": \"weather\",\n          \"attributes\": [\"visibility\", \"temperature\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"MM:SS\",\n          \"description\": \"Cars changing lanes and traffic light timings\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A detailed, prose-style description of a bustling highway at night, with various vehicles and traffic lights.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 34.58,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

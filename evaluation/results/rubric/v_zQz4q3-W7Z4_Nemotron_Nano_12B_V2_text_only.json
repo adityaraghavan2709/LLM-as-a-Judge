@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_zQz4q3-W7Z4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is a good summary of the visual scene, capturing key elements like the main vehicle, environment, and other traffic. It is descriptive and would be useful for retrieval. It could be slightly improved by including more specific details from the visual summary or actions, such as the license plate or the highway features."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'Highway during daylight' scene type, the described objects (Jeep, trees, highway, other vehicles), and the actions (driving, overtaking, merging, exiting). The searchable_text accurately reflects the visual summary and the details present in the objects and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario is highly plausible for an 'outdoor_dashcam' domain. The objects (red Jeep, other cars, trees, highway features like guardrails and lane markings) and actions (driving, merging, exiting, overtaking) are all typical and specific to highway driving captured by a dashcam. The license plate detail adds further realism."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is a good summary of the visual scene, capturing key elements like the main vehicle, environment, and other traffic. It is descriptive and would be useful for retrieval. It could be slightly improved by including more specific details from the visual summary or actions, such as the license plate or the highway features.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'Highway during daylight' scene type, the described objects (Jeep, trees, highway, other vehicles), and the actions (driving, overtaking, merging, exiting). The searchable_text accurately reflects the visual summary and the details present in the objects and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario is highly plausible for an 'outdoor_dashcam' domain. The objects (red Jeep, other cars, trees, highway features like guardrails and lane markings) and actions (driving, merging, exiting, overtaking) are all typical and specific to highway driving captured by a dashcam. The license plate detail adds further realism.\"\n    }\n  ]\n}\n```"
+}

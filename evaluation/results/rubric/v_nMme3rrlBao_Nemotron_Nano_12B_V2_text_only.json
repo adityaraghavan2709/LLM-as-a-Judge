@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_nMme3rrlBao",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures key elements from the visual summary and actions. It's good for retrieval, but could potentially include more specific details from the objects or actions if aiming for maximum comprehensiveness."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The domain 'outdoor_dashcam' aligns with the scene type and described actions. The searchable text accurately reflects the visual summary and the actions described. Objects mentioned in the visual summary are also present in the actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (cars, houses, street signs, pedestrian), and actions (crossing street, driving, turning) are highly plausible and specific for an 'outdoor_dashcam' domain in a suburban residential area. The street names add a good level of specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures key elements from the visual summary and actions. It's good for retrieval, but could potentially include more specific details from the objects or actions if aiming for maximum comprehensiveness.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The domain 'outdoor_dashcam' aligns with the scene type and described actions. The searchable text accurately reflects the visual summary and the actions described. Objects mentioned in the visual summary are also present in the actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (cars, houses, street signs, pedestrian), and actions (crossing street, driving, turning) are highly plausible and specific for an 'outdoor_dashcam' domain in a suburban residential area. The street names add a good level of specificity.\"\n    }\n  ]\n}\n```"
+}

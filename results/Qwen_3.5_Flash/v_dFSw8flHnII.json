@@ -1,0 +1,101 @@
+{
+    "video_filename": "v_dFSw8flHnII.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "tires on pavement"
+                ],
+                "summary": "Ambient driving sounds typical of a vehicle moving at night, including engine noise and tire friction on the road surface."
+            },
+            "visual": {
+                "summary": "A night-time dashcam recording captures a vehicle navigating an intersection, driving under an overpass, and proceeding down a street past commercial establishments.",
+                "scene_type": "city street at night",
+                "objects": [
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "red",
+                            "overhead"
+                        ]
+                    },
+                    {
+                        "name": "white car",
+                        "attributes": [
+                            "sedan",
+                            "driving ahead"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "gas station",
+                        "attributes": [
+                            "lit",
+                            "red branding",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "car dealership",
+                        "attributes": [
+                            "Honda sign",
+                            "parked cars",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "street signs",
+                        "attributes": [
+                            "Wornall Rd",
+                            "green"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle is stopped or moving slowly at an intersection with green traffic lights."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "Vehicle turns left and drives under a concrete overpass."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Vehicle continues driving under the overpass towards another intersection."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Vehicle emerges from under the overpass and drives straight."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "Vehicle passes a brightly lit gas station on the left side of the road."
+                    },
+                    {
+                        "timestamp": "00:24",
+                        "description": "Vehicle continues driving down the multi-lane road at night."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Nighttime dashcam footage of a car driving through an intersection with green lights, turning left under an overpass, and continuing down a street past a gas station and a car dealership."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 33.11,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_E694dkBfGZo.webm",
+    "inference_output": "Based on the provided schema, I can analyze the video and create a comprehensive JSON index.\n\n\n\n**Indoor_charades**\n\n\n1. Human-object interaction:\n   - A person holding a cup.\n   - A person opening a box.\n\n\n2. Audio cues:\n   - The sound of a person opening a box.\n   - The sound of a person holding a cup.\n\n\n3. Visual:\n   - A high-level 1-2 sentence overview of the scene.\n   - A specific location (e.g., 'kitchen', 'highway at night').\n   - Objects:\n     - A person holding a cup.\n     - A person opening a box.\n\n\n4. Actions:\n   - Timestamp: MM:SS.\n   - Description: Granular action description.\n\n\n**Outdoor_dashcam**\n1. Human-object interaction:\n   - A car driving on the highway.\n   - A car stopping at a traffic light.\n   - A car driving on the highway.\n\n2. Audio cues:\n   - The sound of a car driving on the highway.\n   - The sound of a car stopping at a traffic light.\n3. Visual:\n   - A high-level 1-2 sentence overview of the scene.\n   - A specific location (e.g., 'highway at night').\n   - Objects:\n     - A car driving on the highway.\n     - A car stopping at a traffic light.\n4. Actions:\n   - Timestamp: MM:SS.\n   - Description: Granular action description.\n\n\nPlease note that the JSON index provided is a simplified version, and the actual JSON output would be more detailed and structured to include all relevant information.",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 55.18,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

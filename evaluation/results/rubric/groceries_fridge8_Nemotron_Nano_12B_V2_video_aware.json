@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "groceries_fridge8",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type as 'kitchen'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The objects and actions described are generally accurate. However, the 'flower stickers' attribute for the refrigerator is not clearly visible in the frames, and the 'blue top panel' is also not distinct. The description of the man's clothing is accurate."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The main actions of the man interacting with the refrigerator and the woman observing are captured. However, the audio cues are somewhat generic, and more specific sounds related to the actions could have been included. The presence of the woman is noted, but her actions are minimal and not detailed."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "The timestamps provided for the actions are very close together and do not accurately reflect the duration or flow of the events. The actions described are sequential, but the timing is not precise enough to be truly granular."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the scene, mentioning the key characters, objects, and actions. It is descriptive and useful for retrieval. However, it could be slightly more detailed about the setting and the interaction."
+    }
+  ],
+  "average_score": 4.166666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type as 'kitchen'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The objects and actions described are generally accurate. However, the 'flower stickers' attribute for the refrigerator is not clearly visible in the frames, and the 'blue top panel' is also not distinct. The description of the man's clothing is accurate.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The main actions of the man interacting with the refrigerator and the woman observing are captured. However, the audio cues are somewhat generic, and more specific sounds related to the actions could have been included. The presence of the woman is noted, but her actions are minimal and not detailed.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"The timestamps provided for the actions are very close together and do not accurately reflect the duration or flow of the events. The actions described are sequential, but the timing is not precise enough to be truly granular.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the scene, mentioning the key characters, objects, and actions. It is descriptive and useful for retrieval. However, it could be slightly more detailed about the setting and the interaction.\"\n    }\n  ]\n}\n```"
+}

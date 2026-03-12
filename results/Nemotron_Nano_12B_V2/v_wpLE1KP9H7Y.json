@@ -1,0 +1,144 @@
+{
+    "video_filename": "v_wpLE1KP9H7Y.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A suburban road with houses, trees, and cars under a partly cloudy sky. Traffic flows steadily with occasional lane changes and turns.",
+                "scene_type": "suburban road during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "silver",
+                            "dark blue",
+                            "gray"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "beige",
+                            "two-story",
+                            "single-story"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "palm",
+                            "leafy"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "yellow",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "gray"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A black truck stops at a red light."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "A white car merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A dark blue car turns left at an intersection."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "A silver truck accelerates on the highway."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "A black car passes a yellow road sign."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "A gray car exits the highway via a ramp."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "A white car overtakes a black car in the left lane."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "A dark blue car stops at a traffic light."
+                    },
+                    {
+                        "timestamp": "00:23",
+                        "description": "A silver truck passes a yellow road sign."
+                    },
+                    {
+                        "timestamp": "00:26",
+                        "description": "A black car turns right at an intersection."
+                    },
+                    {
+                        "timestamp": "00:29",
+                        "description": "A white car merges into the left lane."
+                    },
+                    {
+                        "timestamp": "00:32",
+                        "description": "A gray car accelerates on the highway."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "A black car passes a yellow road sign."
+                    },
+                    {
+                        "timestamp": "00:38",
+                        "description": "A silver truck exits the highway via a ramp."
+                    },
+                    {
+                        "timestamp": "00:41",
+                        "description": "A black car overtakes a white car in the right lane."
+                    },
+                    {
+                        "timestamp": "00:44",
+                        "description": "A dark blue car stops at a traffic light."
+                    },
+                    {
+                        "timestamp": "00:47",
+                        "description": "A white car passes a yellow road sign."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "A black car turns left at an intersection."
+                    },
+                    {
+                        "timestamp": "00:53",
+                        "description": "A silver truck accelerates on the highway."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a suburban road scene with houses, trees, and cars under a partly cloudy sky. The footage shows steady traffic flow, including lane changes, turns, and merges. Vehicles such as white, black, silver, and dark blue cars are seen stopping at red lights, merging into lanes, and overtaking. The road features yellow and white markings, with power lines overhead and palm trees lining the sides. The video progresses through various timestamps, documenting the dynamic movement of traffic in a residential area."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 36.59,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

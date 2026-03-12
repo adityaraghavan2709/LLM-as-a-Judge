@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and setting. It could be slightly more comprehensive by including details like the headphones and the specific action of reading, which are present in the visual summary and actions but not explicitly in the searchable text."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is plausible given the scene. The visual summary, objects, actions, and searchable text are all consistent with each other, describing a person in a home office engaging in activities that could be part of charades (sitting, using a footrest, putting on headphones, reading a book)."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (computer monitors, office chair, footrest, headphones, book, model airplane, corkboard), and actions (sitting, resting feet, putting on headphones, reading) are highly plausible for a 'home office' setting and could easily be interpreted as actions in a game of charades."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and setting. It could be slightly more comprehensive by including details like the headphones and the specific action of reading, which are present in the visual summary and actions but not explicitly in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the scene. The visual summary, objects, actions, and searchable text are all consistent with each other, describing a person in a home office engaging in activities that could be part of charades (sitting, using a footrest, putting on headphones, reading a book).\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (computer monitors, office chair, footrest, headphones, book, model airplane, corkboard), and actions (sitting, resting feet, putting on headphones, reading) are highly plausible for a 'home office' setting and could easily be interpreted as actions in a game of charades.\"\n    }\n  ]\n}\n```"
+}

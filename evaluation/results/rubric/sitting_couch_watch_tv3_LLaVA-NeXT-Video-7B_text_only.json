@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sitting_couch_watch_tv3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output adheres strictly to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is descriptive but could be more comprehensive. It accurately reflects the core actions and setting but lacks detail that might be present in the audio or visual summaries (e.g., specific objects like 'couch' and 'table' are mentioned in the audio summary but not explicitly in the searchable text)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary and objects/actions describe a man interacting with a box and cup on a couch. The audio summary also mentions these elements. The searchable text aligns with these descriptions. However, the audio summary mentions a 'table' which is not reflected in the visual or searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described actions (opening a box, holding a cup) and scene (indoor, couch, table) are highly plausible for this domain. The actions are simple enough to be mimed in charades."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output adheres strictly to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is descriptive but could be more comprehensive. It accurately reflects the core actions and setting but lacks detail that might be present in the audio or visual summaries (e.g., specific objects like 'couch' and 'table' are mentioned in the audio summary but not explicitly in the searchable text).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary and objects/actions describe a man interacting with a box and cup on a couch. The audio summary also mentions these elements. The searchable text aligns with these descriptions. However, the audio summary mentions a 'table' which is not reflected in the visual or searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described actions (opening a box, holding a cup) and scene (indoor, couch, table) are highly plausible for this domain. The actions are simple enough to be mimed in charades.\"\n    }\n  ]\n}\n```"
+}

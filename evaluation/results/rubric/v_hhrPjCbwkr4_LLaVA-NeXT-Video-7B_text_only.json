@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_hhrPjCbwkr4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'actions' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. The 'audio_cues' field contains a placeholder string instead of actual cues."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing, making it impossible to evaluate its quality. If it were present, the current content of other fields (like generic action descriptions) would likely lead to a low score."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "The 'scene_type' is 'Highway at night', but the 'audio' summary mentions 'weather conditions' without specifying if it's night-appropriate weather. The 'objects' list includes 'pedestrian' and 'weather', but the 'actions' only describe generic 'Vehicles driving on the highway'. The timestamps in 'actions' are repetitive and some are invalid (e.g., '000:100'). The 'audio_cues' is a placeholder. The visual summary is generic and doesn't align with specific objects or actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain 'outdoor_dashcam' and scene type 'Highway at night' are plausible. However, the objects listed are somewhat generic (e.g., 'car' with generic attributes like 'color', 'make', 'model'). The inclusion of 'pedestrian' on a highway at night is less common but not impossible. The 'weather' object with 'cloud cover' and 'temperature' is plausible for a dashcam recording. The actions are extremely generic ('Vehicles driving on the highway') and lack specificity expected for a dashcam context."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'actions' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. The 'audio_cues' field contains a placeholder string instead of actual cues.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing, making it impossible to evaluate its quality. If it were present, the current content of other fields (like generic action descriptions) would likely lead to a low score.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"The 'scene_type' is 'Highway at night', but the 'audio' summary mentions 'weather conditions' without specifying if it's night-appropriate weather. The 'objects' list includes 'pedestrian' and 'weather', but the 'actions' only describe generic 'Vehicles driving on the highway'. The timestamps in 'actions' are repetitive and some are invalid (e.g., '000:100'). The 'audio_cues' is a placeholder. The visual summary is generic and doesn't align with specific objects or actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain 'outdoor_dashcam' and scene type 'Highway at night' are plausible. However, the objects listed are somewhat generic (e.g., 'car' with generic attributes like 'color', 'make', 'model'). The inclusion of 'pedestrian' on a highway at night is less common but not impossible. The 'weather' object with 'cloud cover' and 'temperature' is plausible for a dashcam recording. The actions are extremely generic ('Vehicles driving on the highway') and lack specificity expected for a dashcam context.\"\n    }\n  ]\n}\n```"
+}

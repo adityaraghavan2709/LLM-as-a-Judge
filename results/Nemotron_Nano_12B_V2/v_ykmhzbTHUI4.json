@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_ykmhzbTHUI4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car engines",
+                    "traffic lights",
+                    "ambient city noise"
+                ],
+                "summary": "Busy urban traffic environment with typical road sounds."
+            },
+            "visual": {
+                "summary": "Motorcycle rider navigating a busy urban street with multiple vehicles, traffic lights, and pedestrians. A woman in a car gestures at the rider.",
+                "scene_type": "Urban highway during daylight",
+                "objects": [
+                    {
+                        "name": "motorcycle",
+                        "attributes": [
+                            "black",
+                            "sportbike",
+                            "handlebars with smartphone mount"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedans",
+                            "SUVs",
+                            "various colors including black, silver, and red"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "leafy",
+                            "urban landscaping"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "commercial storefronts",
+                            "brick facades"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Motorcycle stops at red traffic light."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Traffic light turns green; rider accelerates."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Woman in gray sedan gives thumbs-up gesture."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A motorcycle rider travels down a busy urban street lined with trees and commercial buildings. The rider stops at a red traffic light, waits for it to turn green, and then accelerates. A woman in a gray sedan gestures enthusiastically at the rider from her vehicle. The scene includes multiple cars, traffic signals, and urban infrastructure under clear daylight conditions."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 27.57,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

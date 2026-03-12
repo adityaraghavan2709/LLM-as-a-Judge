@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_J1BnQ05bhEA",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately reflects the content described in the audio and visual summaries. It's good for retrieval, but could potentially include more specific details if available (e.g., type of highway, specific actions)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio and visual summaries are consistent. The scene_type 'Highway at night' aligns with the description of a wet road and headlights. The object 'car' has attributes that match the actions and summaries. The searchable_text is also consistent. Minor inconsistency: the timestamp '00:00:0' and '0:0:0' are identical and could be standardized. The attributes for the car object are a bit verbose and could be better integrated into the actions or summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario (car driving on a wet highway at night, passing another car, with sounds like horns and tire squeals) is highly plausible for the 'outdoor_dashcam' domain. The details are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately reflects the content described in the audio and visual summaries. It's good for retrieval, but could potentially include more specific details if available (e.g., type of highway, specific actions).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio and visual summaries are consistent. The scene_type 'Highway at night' aligns with the description of a wet road and headlights. The object 'car' has attributes that match the actions and summaries. The searchable_text is also consistent. Minor inconsistency: the timestamp '00:00:0' and '0:0:0' are identical and could be standardized. The attributes for the car object are a bit verbose and could be better integrated into the actions or summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario (car driving on a wet highway at night, passing another car, with sounds like horns and tire squeals) is highly plausible for the 'outdoor_dashcam' domain. The details are specific enough to be useful.\"\n    }\n  ]\n}"
+}

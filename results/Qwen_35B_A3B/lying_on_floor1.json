@@ -1,0 +1,110 @@
+{
+    "video_filename": "lying_on_floor1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "talking",
+                    "drinking sounds",
+                    "fabric rustling"
+                ],
+                "summary": "Ambient indoor sounds likely include conversation between the two individuals and the sound of drinking from a cup."
+            },
+            "visual": {
+                "summary": "A video showing two boys in a cluttered bedroom; one stands observing while the other drinks from a cup and eventually lies down on the floor.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "boy in uniform",
+                        "attributes": [
+                            "white shirt",
+                            "dark pants",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "boy in t-shirt",
+                        "attributes": [
+                            "white t-shirt",
+                            "jeans",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "black",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "transparent",
+                            "held to mouth"
+                        ]
+                    },
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "covered with black cloth",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "fan",
+                        "attributes": [
+                            "white",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "rug",
+                        "attributes": [
+                            "patterned",
+                            "on floor"
+                        ]
+                    },
+                    {
+                        "name": "shelves",
+                        "attributes": [
+                            "wooden",
+                            "filled with clothes"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A boy in a white t-shirt stands on the right holding a phone, while another boy in a uniform stands on the left."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The boy in the t-shirt lifts a cup to his mouth and drinks."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The boy in the t-shirt continues to drink from the cup while standing."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The boy in the t-shirt bends down towards the floor."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The boy in the t-shirt lies down on the rug on the floor."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Two boys are in a cluttered bedroom. One boy, wearing a white shirt and dark pants, stands on the left side of the room near a bed covered with a black cloth. The other boy, wearing a white t-shirt and jeans, is initially seen holding a phone. He then drinks from a cup while standing near a door and a fan. After drinking, he bends down and lies on his back on a patterned rug on the floor. The room contains shelves with clothes, a wall clock, and various household items."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.74,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

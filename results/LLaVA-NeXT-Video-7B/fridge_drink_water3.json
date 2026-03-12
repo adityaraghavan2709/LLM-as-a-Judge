@@ -1,0 +1,41 @@
+{
+    "video_filename": "fridge_drink_water3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video shows a man in a kitchen, possibly preparing food. He is holding a laptop and interacting with it while standing in front of a stove. He appears to be multitasking, possibly working or studying while cooking."
+            },
+            "visual": {
+                "summary": "The video shows a man in a kitchen, possibly preparing food. He is holding a laptop and interacting with it while standing in front of a stove. He appears to be multitasking, possibly working or studying while cooking.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "holding laptop",
+                            "standing in front of stove"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "The man is holding a laptop and interacting with it."
+                    }
+                ]
+            },
+            "searchable_text": "A man in a kitchen, possibly multitasking while cooking or studying, holding a laptop and interacting with it."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 839.37,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.14
+    }
+}

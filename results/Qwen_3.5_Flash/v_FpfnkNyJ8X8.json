@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_FpfnkNyJ8X8.webm",
+    "inference_output": "",
+    "json_valid": false,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 68.06,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

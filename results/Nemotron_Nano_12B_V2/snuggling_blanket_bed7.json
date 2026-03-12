@@ -1,0 +1,77 @@
+{
+    "video_filename": "snuggling_blanket_bed7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No discernible audio cues"
+            },
+            "visual": {
+                "summary": "A person sits on a red couch in a living room, interacts with a laptop, and drinks from a coffee cup while wearing glasses.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "red",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "red sticker"
+                        ]
+                    },
+                    {
+                        "name": "coffee cup",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "pillows",
+                        "attributes": [
+                            "gray",
+                            "white patterns"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits up on the couch"
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person adjusts glasses"
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person picks up coffee cup"
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person drinks from coffee cup"
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Person looks at laptop screen"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a white t-shirt and glasses sits on a red couch in a living room with wooden flooring. They adjust their glasses, pick up a white coffee cup, drink from it, and then focus on a black laptop with a red sticker on the table in front of them. The room has gray patterned pillows and a lamp in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.22,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

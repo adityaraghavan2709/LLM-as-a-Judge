@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "open_lp_work_lp6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the summary and lacks detail. It's too generic for effective embedding-based retrieval. It could benefit from including more specific details about the environment or the actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, and searchable_text are consistent. The objects and actions described are also consistent with the summaries. The domain 'indoor_charades' is a bit of a mismatch with the described scene, which is more of a general indoor activity."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades', but the described scene (person working on a laptop and eating on stairs) doesn't strongly suggest charades. While plausible as an indoor activity, it lacks the specific elements that would make it clearly related to charades. The audio cues like 'door opening' and 'laptop keyboard sounds' are plausible for an indoor setting but not particularly indicative of charades."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the summary and lacks detail. It's too generic for effective embedding-based retrieval. It could benefit from including more specific details about the environment or the actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, and searchable_text are consistent. The objects and actions described are also consistent with the summaries. The domain 'indoor_charades' is a bit of a mismatch with the described scene, which is more of a general indoor activity.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades', but the described scene (person working on a laptop and eating on stairs) doesn't strongly suggest charades. While plausible as an indoor activity, it lacks the specific elements that would make it clearly related to charades. The audio cues like 'door opening' and 'laptop keyboard sounds' are plausible for an indoor setting but not particularly indicative of charades.\"\n    }\n  ]\n}\n```"
+}

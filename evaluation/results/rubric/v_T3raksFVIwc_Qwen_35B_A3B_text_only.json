@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing good context about the scene, actions, and objects. It effectively summarizes the visual and audio information. It could be slightly improved by mentioning the specific car models if they are important for retrieval, but it's already very good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the visual summary and actions. The objects described are present in the actions and reflected in the searchable text. The domain 'outdoor_dashcam' is well-represented by the scene type, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario, objects (highway signs, traffic lights, various vehicles), and actions (exiting highway, stopping at red light, observing cross traffic) are highly plausible and specific for an 'outdoor_dashcam' domain. The mention of specific highway numbers and exit names adds to the realism."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing good context about the scene, actions, and objects. It effectively summarizes the visual and audio information. It could be slightly improved by mentioning the specific car models if they are important for retrieval, but it's already very good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the visual summary and actions. The objects described are present in the actions and reflected in the searchable text. The domain 'outdoor_dashcam' is well-represented by the scene type, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario, objects (highway signs, traffic lights, various vehicles), and actions (exiting highway, stopping at red light, observing cross traffic) are highly plausible and specific for an 'outdoor_dashcam' domain. The mention of specific highway numbers and exit names adds to the realism.\"\n    }\n  ]\n}\n```"
+}

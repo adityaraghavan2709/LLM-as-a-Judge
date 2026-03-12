@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_esmKWLuwdmQ",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type is accurately identified as 'City street'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 2,
+      "reasoning": "The visual summary is too generic. While cars and palm trees are present, the description of 'pedestrians' is inaccurate as there are no visible pedestrians in any of the frames. The described actions are also not present in the video. The audio cues are also not present in the video."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 1,
+      "reasoning": "The summary is incomplete and inaccurate. It fails to mention the prominent buildings, the specific types of vehicles, and the overall context of the scene. The audio cues and actions described are entirely absent from the video."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided for the actions are incorrect and the described actions themselves are not present in the video. Therefore, temporal granularity is not applicable."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the domain, modalities (audio and visual), and searchable_text fields."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The searchable text is extremely generic and does not accurately reflect the content of the video. It mentions 'pedestrians' which are not present and fails to capture any specific details that would be useful for retrieval."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type is accurately identified as 'City street'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 2,\n      \"reasoning\": \"The visual summary is too generic. While cars and palm trees are present, the description of 'pedestrians' is inaccurate as there are no visible pedestrians in any of the frames. The described actions are also not present in the video. The audio cues are also not present in the video.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 1,\n      \"reasoning\": \"The summary is incomplete and inaccurate. It fails to mention the prominent buildings, the specific types of vehicles, and the overall context of the scene. The audio cues and actions described are entirely absent from the video.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided for the actions are incorrect and the described actions themselves are not present in the video. Therefore, temporal granularity is not applicable.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the domain, modalities (audio and visual), and searchable_text fields.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The searchable text is extremely generic and does not accurately reflect the content of the video. It mentions 'pedestrians' which are not present and fails to capture any specific details that would be useful for retrieval.\"\n    }\n  ]\n}\n```"
+}

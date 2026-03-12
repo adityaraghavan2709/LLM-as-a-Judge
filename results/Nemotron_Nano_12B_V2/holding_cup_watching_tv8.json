@@ -1,0 +1,83 @@
+{
+    "video_filename": "holding_cup_watching_tv8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "TV noise",
+                    "clinking glasses",
+                    "footsteps"
+                ],
+                "summary": "Ambient indoor sounds with possible TV dialogue and casual interactions."
+            },
+            "visual": {
+                "summary": "A woman in a colorful dress moves around a living room, interacting with objects like a pink cloth and a TV, while a man in a striped shirt drinks from a glass at a dining table.",
+                "scene_type": "Living room and dining area",
+                "objects": [
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "black and white patterned",
+                            "cushioned"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on",
+                            "displaying colorful content"
+                        ]
+                    },
+                    {
+                        "name": "glass table",
+                        "attributes": [
+                            "transparent",
+                            "metal legs"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "blue cap",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "pink cloth",
+                        "attributes": [
+                            "folded",
+                            "held by woman"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Woman sits on sofa, looks down, then stands up."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Woman picks up pink cloth from bed, walks to TV."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Man at dining table picks up glass, drinks water."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Woman sits on wooden stool, folds pink cloth."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman in a colorful dress moves around a living room, interacting with objects like a pink cloth and a TV, while a man in a striped shirt drinks from a glass at a dining table. The scene includes a sofa, TV, glass table, water bottle, and pink cloth, with actions like sitting, standing, and folding cloth."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.35,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

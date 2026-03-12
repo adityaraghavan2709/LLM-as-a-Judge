@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly identified as 'outdoor_dashcam'. The scene type 'Highway during daylight with overcast skies' is also accurate based on the provided frames."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 1,
+      "reasoning": "The visual description is highly inaccurate. There is no evidence of a road accident, a damaged sedan, a police officer, a red tool, or an emergency vehicle in any of the provided frames. The frames show a dashcam view of a road with vegetation and utility poles, with timestamps indicating a drive. The described objects and actions are entirely fabricated."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 1,
+      "reasoning": "The description is completely incomplete as it describes events and objects that are not present in the video. The actual content of the video (driving on a road) is not captured at all."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided for actions are not present in the video frames, and the described actions themselves are not occurring. Therefore, the temporal granularity is completely inaccurate."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the top-level keys and the nested structure for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The searchable text is entirely inaccurate and describes events that are not present in the video. It is not descriptive of the actual content and would be useless for embedding-based retrieval."
+    }
+  ],
+  "average_score": 2.3333333333333335,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly identified as 'outdoor_dashcam'. The scene type 'Highway during daylight with overcast skies' is also accurate based on the provided frames.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 1,\n      \"reasoning\": \"The visual description is highly inaccurate. There is no evidence of a road accident, a damaged sedan, a police officer, a red tool, or an emergency vehicle in any of the provided frames. The frames show a dashcam view of a road with vegetation and utility poles, with timestamps indicating a drive. The described objects and actions are entirely fabricated.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 1,\n      \"reasoning\": \"The description is completely incomplete as it describes events and objects that are not present in the video. The actual content of the video (driving on a road) is not captured at all.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided for actions are not present in the video frames, and the described actions themselves are not occurring. Therefore, the temporal granularity is completely inaccurate.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the top-level keys and the nested structure for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The searchable text is entirely inaccurate and describes events that are not present in the video. It is not descriptive of the actual content and would be useless for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

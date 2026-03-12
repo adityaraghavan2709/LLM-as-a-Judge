@@ -1,0 +1,85 @@
+{
+    "video_filename": "v_oyLMBqR9kzo.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "wind noise",
+                    "distant traffic honking"
+                ],
+                "summary": "Typical highway traffic sounds with occasional wind noise."
+            },
+            "visual": {
+                "summary": "Driving on a multi-lane highway under overcast skies, passing traffic signs, construction zones, and urban infrastructure.",
+                "scene_type": "Highway during daytime",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black SUV",
+                            "white sedan",
+                            "red hatchback",
+                            "blue Jeep"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "white semi-truck"
+                        ]
+                    },
+                    {
+                        "name": "traffic_signs",
+                        "attributes": [
+                            "green exit signs",
+                            "blue state police exit sign",
+                            "yellow construction signs"
+                        ]
+                    },
+                    {
+                        "name": "construction_barriers",
+                        "attributes": [
+                            "concrete dividers",
+                            "orange traffic cones"
+                        ]
+                    },
+                    {
+                        "name": "overpasses",
+                        "attributes": [
+                            "concrete ramps",
+                            "steel beams"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "10:52:27",
+                        "description": "Vehicle accelerates to merge into traffic lane."
+                    },
+                    {
+                        "timestamp": "10:53:02",
+                        "description": "Semi-truck overtakes multiple cars in adjacent lane."
+                    },
+                    {
+                        "timestamp": "10:54:02",
+                        "description": "Car exits highway via Exit 14 ramp."
+                    },
+                    {
+                        "timestamp": "10:55:14",
+                        "description": "Vehicle slows down approaching tunnel entrance."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a multi-lane highway scene under overcast skies, with vehicles including cars, trucks, and construction equipment moving through lanes marked by concrete barriers and traffic signs. The footage shows lane changes, exits, and interactions with urban infrastructure like overpasses and tunnels."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.68,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

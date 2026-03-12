@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the summary and lacks specific details that would be useful for embedding-based retrieval. It's too generic and doesn't add value beyond the summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, and searchable text are identical, indicating good consistency. The 'woman' object is described as 'cooking' and the action also describes her 'preparing food', which aligns. The 'kitchen' object mentions 'appliances', which is also reflected in the audio cues. However, the domain is 'indoor_charades' but the content describes a mundane kitchen scene without any charades-like activity."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 1,
+      "reasoning": "The domain is 'indoor_charades', but the described scene is a generic kitchen activity ('preparing food') with no indication of charades being played. The objects and actions are plausible for a kitchen but not for the specified domain. The transcript being 'None' also doesn't fit a charades scenario where dialogue or sounds related to guessing might be expected."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the summary and lacks specific details that would be useful for embedding-based retrieval. It's too generic and doesn't add value beyond the summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, and searchable text are identical, indicating good consistency. The 'woman' object is described as 'cooking' and the action also describes her 'preparing food', which aligns. The 'kitchen' object mentions 'appliances', which is also reflected in the audio cues. However, the domain is 'indoor_charades' but the content describes a mundane kitchen scene without any charades-like activity.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 1,\n      \"reasoning\": \"The domain is 'indoor_charades', but the described scene is a generic kitchen activity ('preparing food') with no indication of charades being played. The objects and actions are plausible for a kitchen but not for the specified domain. The transcript being 'None' also doesn't fit a charades scenario where dialogue or sounds related to guessing might be expected.\"\n    }\n  ]\n}\n```"
+}

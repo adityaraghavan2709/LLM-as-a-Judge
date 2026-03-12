@@ -1,0 +1,87 @@
+{
+    "video_filename": "fridge_drink_water5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening",
+                    "footsteps",
+                    "drawer opening"
+                ],
+                "summary": "No significant audio dialogue; ambient kitchen sounds present."
+            },
+            "visual": {
+                "summary": "A person in a green dress and red shoes interacts with kitchen appliances and cabinets in a small, well-lit kitchen.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "tall",
+                            "metal"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "brown",
+                            "upper and lower"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "black",
+                            "built-in"
+                        ]
+                    },
+                    {
+                        "name": "trash can",
+                        "attributes": [
+                            "white",
+                            "plastic",
+                            "floor-standing"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person opens refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person looks inside the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person closes refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person opens upper cabinet drawer."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person retrieves an item from the drawer."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person walks away from the counter."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a green dress and red shoes enters a kitchen, opens a white refrigerator, looks inside, closes it, then opens a wooden cabinet drawer to retrieve an item before walking away. The kitchen features brown cabinets, a black stove, and a white trash can."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.5,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

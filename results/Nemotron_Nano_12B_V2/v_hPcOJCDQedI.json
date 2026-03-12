@@ -1,0 +1,85 @@
+{
+    "video_filename": "v_hPcOJCDQedI.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "wind",
+                    "bird calls"
+                ],
+                "summary": "Ambient highway sounds with occasional vehicle and environmental noises"
+            },
+            "visual": {
+                "summary": "Sunny day highway scene with multiple lanes, vehicles, and natural surroundings. Clear blue sky with minimal cloud cover.",
+                "scene_type": "Highway at dawn",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white sedan",
+                            "dark sedan",
+                            "SUV",
+                            "Nissan",
+                            "Honda"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall",
+                            "green",
+                            "dense"
+                        ]
+                    },
+                    {
+                        "name": "highway",
+                        "attributes": [
+                            "multiple lanes",
+                            "yellow lines",
+                            "cracked pavement"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "distant",
+                            "white"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "07:40:17",
+                        "description": "White sedan driving straight in left lane"
+                    },
+                    {
+                        "timestamp": "07:40:23",
+                        "description": "Dark sedan changing lanes from right to left"
+                    },
+                    {
+                        "timestamp": "07:40:46",
+                        "description": "White sedan swerving to avoid collision"
+                    },
+                    {
+                        "timestamp": "07:41:19",
+                        "description": "White sedan exiting highway via off-ramp"
+                    },
+                    {
+                        "timestamp": "07:41:36",
+                        "description": "White sedan continuing straight in right lane"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A series of dashcam images captured on a clear morning highway shows various vehicles including white sedans and dark-colored cars navigating multiple lanes. The scene features tall green trees lining both sides of the road under a bright blue sky. Key actions include lane changes, near-miss avoidance maneuvers, and vehicles exiting the highway via off-ramps. The road surface shows visible cracks and yellow lane markings, with distant buildings visible on the horizon."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 31.28,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

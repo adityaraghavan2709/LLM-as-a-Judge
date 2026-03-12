@@ -1,0 +1,70 @@
+{
+    "video_filename": "v_Elkp-NQwu84.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues; ambient traffic noise implied."
+            },
+            "visual": {
+                "summary": "A sunny day on a multi-lane highway with moderate traffic, clear skies, and urban roadside infrastructure.",
+                "scene_type": "Highway during daylight",
+                "objects": [
+                    {
+                        "name": "Cars",
+                        "attributes": [
+                            "various models",
+                            "colors including red, white, and black"
+                        ]
+                    },
+                    {
+                        "name": "Traffic signs",
+                        "attributes": [
+                            "green mile markers",
+                            "street name signs"
+                        ]
+                    },
+                    {
+                        "name": "Road infrastructure",
+                        "attributes": [
+                            "yellow lane dividers",
+                            "white lane markings",
+                            "metal guardrails"
+                        ]
+                    },
+                    {
+                        "name": "Environmental features",
+                        "attributes": [
+                            "trees",
+                            "power lines",
+                            "grass patches"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "14:48:49",
+                        "description": "A red SUV merges from the right lane into the left lane."
+                    },
+                    {
+                        "timestamp": "14:48:51",
+                        "description": "A white sedan overtakes a black sedan in the left lane."
+                    },
+                    {
+                        "timestamp": "14:48:53",
+                        "description": "A blue sedan enters the highway from an on-ramp."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a sunny day on a multi-lane highway with moderate traffic. Vehicles include a red SUV merging lanes, a white sedan overtaking a black sedan, and a blue sedan entering from an on-ramp. The scene features clear skies, roadside trees, power lines, and green mile markers. The footage is timestamped 2025/06/22 at 14:48:51."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 16.35,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

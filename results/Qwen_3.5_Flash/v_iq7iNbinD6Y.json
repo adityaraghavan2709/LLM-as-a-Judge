@@ -1,0 +1,100 @@
+{
+    "video_filename": "v_iq7iNbinD6Y.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine idling",
+                    "traffic noise",
+                    "wind"
+                ],
+                "summary": "Ambient traffic sounds consistent with a vehicle idling in slow-moving traffic."
+            },
+            "visual": {
+                "summary": "A dashcam view captures a vehicle slowly following a large black truck labeled 'SCOFFLAW' through a paved area between brick buildings on a sunny day, eventually coming to a stop.",
+                "scene_type": "parking lot or access road near commercial buildings",
+                "objects": [
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "black",
+                            "box truck",
+                            "SCOFFLAW logo",
+                            "moving slowly",
+                            "brake lights on"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "stationary",
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "dark SUV",
+                        "attributes": [
+                            "stationary",
+                            "parked",
+                            "behind white SUV"
+                        ]
+                    },
+                    {
+                        "name": "brick buildings",
+                        "attributes": [
+                            "commercial",
+                            "left and right sides"
+                        ]
+                    },
+                    {
+                        "name": "landscaping",
+                        "attributes": [
+                            "tall grass",
+                            "small trees",
+                            "median"
+                        ]
+                    },
+                    {
+                        "name": "dashboard",
+                        "attributes": [
+                            "black",
+                            "recording vehicle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle is moving forward at approximately 7 MPH behind a large black truck."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The vehicle continues to follow the truck, maintaining a steady slow speed."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The vehicle slows down further, approaching the rear of the truck."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The vehicle comes to a near stop, speed dropping to 3 MPH."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The vehicle is completely stopped (0 MPH) directly behind the truck."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle driving slowly behind a black box truck with 'SCOFFLAW ATLANTA, GA.' on the back. The scene is a sunny day in a paved area, likely a parking lot or service road, flanked by red brick buildings. To the right, a white SUV and a dark SUV are parked in a line. The recording vehicle approaches the truck, slows down from 7-8 MPH, and eventually comes to a complete stop behind it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.98,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

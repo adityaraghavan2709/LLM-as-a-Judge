@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_cQtnMzZDeIg",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam'. The scene type is also accurately identified as a 'City street'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The model correctly identifies a black car. However, it incorrectly identifies a white Toyota Corolla, which is not visible in the frames. The pedestrian is visible, but the attributes like 'clothing: casual', 'gender: male', and 'age: 30s' are speculative and not definitively determinable from the provided frames. The model also misses several other visual elements like trees, road signs, and buildings."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 2,
+      "reasoning": "The model's summary and object descriptions are very limited. It fails to mention the abundant trees, road signs, guardrails, and the tall building in the background. The audio cues are plausible for a dashcam recording, but the summary of the audio is generic and doesn't reflect any specific sounds from the video. The description of the scene as a 'busy street with other vehicles and pedestrians' is an overstatement, as there is only one other car clearly visible and only one pedestrian."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided for the actions are incorrect and repetitive ('000:00:00', '000:0:10', '000:0:20'). The video frames themselves have timestamps in the format 'YYYY/MM/DD HH:MM:SS', and the actions should ideally be linked to these or at least have a more accurate relative timing. The descriptions of the actions are also identical and lack any meaningful detail."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text 'A busy city street with cars and pedestrians' is too generic and inaccurate. It does not capture the specific details of the scene, such as the road layout, the presence of trees, or the specific vehicles. A more descriptive text would include details about the road, the surrounding environment, and the primary subject (the car being followed)."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam'. The scene type is also accurately identified as a 'City street'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The model correctly identifies a black car. However, it incorrectly identifies a white Toyota Corolla, which is not visible in the frames. The pedestrian is visible, but the attributes like 'clothing: casual', 'gender: male', and 'age: 30s' are speculative and not definitively determinable from the provided frames. The model also misses several other visual elements like trees, road signs, and buildings.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 2,\n      \"reasoning\": \"The model's summary and object descriptions are very limited. It fails to mention the abundant trees, road signs, guardrails, and the tall building in the background. The audio cues are plausible for a dashcam recording, but the summary of the audio is generic and doesn't reflect any specific sounds from the video. The description of the scene as a 'busy street with other vehicles and pedestrians' is an overstatement, as there is only one other car clearly visible and only one pedestrian.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided for the actions are incorrect and repetitive ('000:00:00', '000:0:10', '000:0:20'). The video frames themselves have timestamps in the format 'YYYY/MM/DD HH:MM:SS', and the actions should ideally be linked to these or at least have a more accurate relative timing. The descriptions of the actions are also identical and lack any meaningful detail.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text 'A busy city street with cars and pedestrians' is too generic and inaccurate. It does not capture the specific details of the scene, such as the road layout, the presence of trees, or the specific vehicles. A more descriptive text would include details about the road, the surrounding environment, and the primary subject (the car being followed).\"\n    }\n  ]\n}\n```"
+}

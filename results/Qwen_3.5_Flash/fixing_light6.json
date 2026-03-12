@@ -1,0 +1,93 @@
+{
+    "video_filename": "fixing_light6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man stands on a step ladder in a hallway, reaching up to install or adjust a fixture on the ceiling, while another person stands nearby watching and eventually raises a phone to take a picture or video.",
+                "scene_type": "hallway",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "standing on ladder",
+                            "wearing black t-shirt",
+                            "wearing grey shorts"
+                        ]
+                    },
+                    {
+                        "name": "ladder",
+                        "attributes": [
+                            "white",
+                            "step ladder"
+                        ]
+                    },
+                    {
+                        "name": "ceiling fixture",
+                        "attributes": [
+                            "rectangular",
+                            "being installed"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "standing on floor",
+                            "wearing black top",
+                            "wearing blue shorts"
+                        ]
+                    },
+                    {
+                        "name": "phone/camera",
+                        "attributes": [
+                            "held up to face"
+                        ]
+                    },
+                    {
+                        "name": "framed pictures",
+                        "attributes": [
+                            "on the wall"
+                        ]
+                    },
+                    {
+                        "name": "doors",
+                        "attributes": [
+                            "wooden",
+                            "on the left"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands on a white step ladder in a hallway, holding a rectangular object against the ceiling with both hands."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man continues to hold the object against the ceiling, appearing to install or adjust it."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A second person standing on the floor to the right begins to raise their hands."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The second person holds a device, likely a phone or camera, up to their face, appearing to record or photograph the man on the ladder."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a black t-shirt and grey shorts stands on a white step ladder in a residential hallway. He is reaching up with both hands to install or adjust a rectangular fixture on the ceiling. To his right, another person wearing a black top and blue shorts stands on the floor watching him. As the video progresses, the person on the floor raises a phone or camera to their face, appearing to take a picture or video of the man working on the ceiling. The hallway has wooden doors on the left and framed artwork on the right wall."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.75,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

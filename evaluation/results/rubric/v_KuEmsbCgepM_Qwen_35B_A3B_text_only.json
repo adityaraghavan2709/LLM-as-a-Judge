@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_KuEmsbCgepM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It includes location (Burbank Blvd), actions (driving, stopping), and objects (vehicles, traffic light, overpass). The addition of 'weather is sunny and clear' is a good contextual detail. It could be slightly improved by mentioning the specific actions of other vehicles if they were prominent."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The searchable_text accurately reflects the visual summary and the identified objects/actions. The audio summary is consistent with typical dashcam recordings. The only minor inconsistency is that the actions list shows the car stopping at the traffic light for a very long duration (from 00:12 to 01:00), which is unusual and not explicitly reflected in the searchable text's narrative flow, though the text does mention stopping at a traffic light."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. The objects (white SUV, blue sedan, silver/black SUVs, traffic lights, overpass, street sign), actions (driving, turning, crossing, stopping), scene types (city street intersection, underpass), and audio cues (traffic noise, wind noise) are all typical and specific to this domain. The mention of Burbank Blvd adds a layer of real-world specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It includes location (Burbank Blvd), actions (driving, stopping), and objects (vehicles, traffic light, overpass). The addition of 'weather is sunny and clear' is a good contextual detail. It could be slightly improved by mentioning the specific actions of other vehicles if they were prominent.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The searchable_text accurately reflects the visual summary and the identified objects/actions. The audio summary is consistent with typical dashcam recordings. The only minor inconsistency is that the actions list shows the car stopping at the traffic light for a very long duration (from 00:12 to 01:00), which is unusual and not explicitly reflected in the searchable text's narrative flow, though the text does mention stopping at a traffic light.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. The objects (white SUV, blue sedan, silver/black SUVs, traffic lights, overpass, street sign), actions (driving, turning, crossing, stopping), scene types (city street intersection, underpass), and audio cues (traffic noise, wind noise) are all typical and specific to this domain. The mention of Burbank Blvd adds a layer of real-world specificity.\"\n    }\n  ]\n}\n```"
+}

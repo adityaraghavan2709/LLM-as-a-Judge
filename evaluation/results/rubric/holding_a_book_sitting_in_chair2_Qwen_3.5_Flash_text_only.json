@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is concise and captures the main actions and objects. It could be slightly more descriptive by including the 'bedroom' context or the 'book' being opened, but it's generally effective for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is plausible given the actions. However, the 'laptop' and 'mouse' are mentioned as objects but not explicitly in the actions or summary, which is a minor inconsistency. The audio section is marked as 'None' which is consistent with the lack of audio information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The actions described (drinking from a bottle, retrieving a book) are plausible within an 'indoor_charades' domain, especially in a 'bedroom' setting. The objects are also appropriate for such a scene. The actions are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is concise and captures the main actions and objects. It could be slightly more descriptive by including the 'bedroom' context or the 'book' being opened, but it's generally effective for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is plausible given the actions. However, the 'laptop' and 'mouse' are mentioned as objects but not explicitly in the actions or summary, which is a minor inconsistency. The audio section is marked as 'None' which is consistent with the lack of audio information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The actions described (drinking from a bottle, retrieving a book) are plausible within an 'indoor_charades' domain, especially in a 'bedroom' setting. The objects are also appropriate for such a scene. The actions are specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

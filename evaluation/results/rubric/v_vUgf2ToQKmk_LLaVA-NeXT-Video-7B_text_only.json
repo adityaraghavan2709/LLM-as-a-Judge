@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_vUgf2ToQKmk",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The 'actions' field is not correctly formatted as a list of objects. It is missing the opening and closing brackets for a list, and the 'timestamp' and 'description' are not enclosed within an object. The 'objects' field is also missing the closing bracket for the list."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and relevant to the domain. It captures the essence of the visual and audio information. However, it could be slightly more detailed by incorporating specific audio cues or object attributes if they were more prominent."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, scene type, and searchable text are consistent. The audio summary also aligns well. The action description is consistent with the scene. However, the specific car attributes (make, model, year) are not reflected in the action or summary, which could be a minor point of inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'outdoor_dashcam'. The described scene ('Highway at night'), audio cues ('car horn', 'engine revving', 'tire noise'), and actions ('car driving') are highly plausible and specific for this domain. The object details (black Toyota Camry 2015) are also specific and realistic."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The 'actions' field is not correctly formatted as a list of objects. It is missing the opening and closing brackets for a list, and the 'timestamp' and 'description' are not enclosed within an object. The 'objects' field is also missing the closing bracket for the list.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and relevant to the domain. It captures the essence of the visual and audio information. However, it could be slightly more detailed by incorporating specific audio cues or object attributes if they were more prominent.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, scene type, and searchable text are consistent. The audio summary also aligns well. The action description is consistent with the scene. However, the specific car attributes (make, model, year) are not reflected in the action or summary, which could be a minor point of inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. The described scene ('Highway at night'), audio cues ('car horn', 'engine revving', 'tire noise'), and actions ('car driving') are highly plausible and specific for this domain. The object details (black Toyota Camry 2015) are also specific and realistic.\"\n    }\n  ]\n}\n```"
+}

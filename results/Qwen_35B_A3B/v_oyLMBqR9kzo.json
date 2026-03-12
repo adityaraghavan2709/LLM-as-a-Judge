@@ -1,0 +1,103 @@
+{
+    "video_filename": "v_oyLMBqR9kzo.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "engine hum",
+                    "tire noise"
+                ],
+                "summary": "Ambient sounds of driving on a highway, likely including engine noise and wind."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving along a multi-lane highway under overcast skies, navigating through a construction zone and passing under several overpasses.",
+                "scene_type": "highway with construction",
+                "objects": [
+                    {
+                        "name": "concrete barriers",
+                        "attributes": [
+                            "gray",
+                            "separating lanes"
+                        ]
+                    },
+                    {
+                        "name": "overpasses",
+                        "attributes": [
+                            "concrete",
+                            "spanning the highway"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green",
+                            "blue",
+                            "indicating exits"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedans",
+                            "SUVs",
+                            "various colors"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "semi-truck",
+                            "pickup truck"
+                        ]
+                    },
+                    {
+                        "name": "construction vehicles",
+                        "attributes": [
+                            "excavator",
+                            "flatbed truck"
+                        ]
+                    },
+                    {
+                        "name": "radio tower",
+                        "attributes": [
+                            "tall",
+                            "metal lattice"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle drives under a green overhead sign for Exit 17, Bermuda St."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "A blue Jeep Wrangler is driving in the lane to the right."
+                    },
+                    {
+                        "timestamp": "00:26",
+                        "description": "A white minivan passes in the right lane."
+                    },
+                    {
+                        "timestamp": "00:38",
+                        "description": "The vehicle passes under an overpass with signs for Manistee St and State Police Exit 14."
+                    },
+                    {
+                        "timestamp": "00:46",
+                        "description": "Construction vehicles and equipment are visible behind the concrete barriers on the left."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a highway under overcast skies. The vehicle travels in the left lane next to a construction zone marked by concrete barriers. Overhead signs indicate Exit 17 for Bermuda St, and later signs for Manistee St and State Police Exit 14 (I-96/I-275). Various vehicles including a blue Jeep, a white minivan, and a black SUV are seen in adjacent lanes. A tall radio tower is visible in the distance. The road surface is dry but the sky is gray."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.19,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

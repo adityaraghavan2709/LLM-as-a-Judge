@@ -1,0 +1,101 @@
+{
+    "video_filename": "groceries_fridge8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a red shirt walks into a room, opens a refrigerator, and interacts with it while a woman sits in the foreground watching.",
+                "scene_type": "indoor hallway/kitchen area",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "black",
+                            "LG brand",
+                            "closed",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red shirt",
+                            "wearing pink shorts",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "wearing blue patterned top",
+                            "sitting",
+                            "watching"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "metal frame",
+                            "black seat"
+                        ]
+                    },
+                    {
+                        "name": "shelves",
+                        "attributes": [
+                            "white",
+                            "built-in",
+                            "in background"
+                        ]
+                    },
+                    {
+                        "name": "artificial plant",
+                        "attributes": [
+                            "orange leaves",
+                            "in a pot"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:02",
+                        "description": "A man in a red shirt and pink shorts walks into the frame towards the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The man looks inside the refrigerator and appears to be retrieving or placing an item."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The man closes the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A woman in a blue patterned outfit is seen sitting on a chair in the foreground, watching the man."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The man stands near the kitchen shelves in the background while the woman continues to sit."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a man in a red shirt and pink shorts walking towards a refrigerator in a home. He opens the fridge, looks inside, and closes it. A woman in a blue patterned top sits on a chair in the foreground, observing him. The setting appears to be a hallway leading to a kitchen with white shelves."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.43,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

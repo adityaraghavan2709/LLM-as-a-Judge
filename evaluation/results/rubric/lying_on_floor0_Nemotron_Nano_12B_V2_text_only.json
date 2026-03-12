@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "lying_on_floor0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected data types."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides good context about the scene, including details about the person, the environment, and the actions. It's useful for retrieval, though it could be slightly more comprehensive by incorporating more specific object details mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The searchable_text generally aligns with the visual summary and objects. However, the searchable_text mentions 'A man in a gray shirt and blue jeans' and 'beige walls and carpeted flooring', which are not explicitly detailed in the 'objects' or 'scene_type' fields. The domain 'indoor_charades' is plausible given the scene, but the actions themselves are not particularly charade-like, which slightly impacts consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The scene described (organizing a cluttered closet) is plausible for an 'indoor_charades' domain, as it could be a scenario acted out. The objects and actions are specific enough to be realistic within this context. The only minor detraction is that the actions themselves are quite mundane and not inherently 'charade-like' without further context or interpretation."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected data types.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides good context about the scene, including details about the person, the environment, and the actions. It's useful for retrieval, though it could be slightly more comprehensive by incorporating more specific object details mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text generally aligns with the visual summary and objects. However, the searchable_text mentions 'A man in a gray shirt and blue jeans' and 'beige walls and carpeted flooring', which are not explicitly detailed in the 'objects' or 'scene_type' fields. The domain 'indoor_charades' is plausible given the scene, but the actions themselves are not particularly charade-like, which slightly impacts consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The scene described (organizing a cluttered closet) is plausible for an 'indoor_charades' domain, as it could be a scenario acted out. The objects and actions are specific enough to be realistic within this context. The only minor detraction is that the actions themselves are quite mundane and not inherently 'charade-like' without further context or interpretation.\"\n    }\n  ]\n}\n```"
+}

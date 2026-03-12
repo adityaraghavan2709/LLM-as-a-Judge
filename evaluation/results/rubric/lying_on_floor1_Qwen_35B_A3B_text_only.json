@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "lying_on_floor1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides a good overview of the scene, including key objects and actions. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the 'boy in uniform' and the 'drinking sounds' from the audio cues."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is somewhat loosely supported by the visual content, as the actions are not explicitly charades-like. However, the visual summary, objects, and actions are consistent with each other and describe a plausible indoor scene. The searchable text aligns well with the visual summary and objects, though it could better integrate audio cues."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "While the scene is plausible for an indoor setting, the domain 'indoor_charades' is not strongly represented. The actions described (drinking, lying down) are not typical charades actions. The objects and scene details are specific enough for a bedroom, but the connection to the 'charades' domain is weak, making it less plausible in that specific context."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides a good overview of the scene, including key objects and actions. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the 'boy in uniform' and the 'drinking sounds' from the audio cues.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is somewhat loosely supported by the visual content, as the actions are not explicitly charades-like. However, the visual summary, objects, and actions are consistent with each other and describe a plausible indoor scene. The searchable text aligns well with the visual summary and objects, though it could better integrate audio cues.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"While the scene is plausible for an indoor setting, the domain 'indoor_charades' is not strongly represented. The actions described (drinking, lying down) are not typical charades actions. The objects and scene details are specific enough for a bedroom, but the connection to the 'charades' domain is weak, making it less plausible in that specific context.\"\n    }\n  ]\n}\n```"
+}

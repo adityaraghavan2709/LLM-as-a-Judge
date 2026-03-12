@@ -1,0 +1,71 @@
+{
+    "video_filename": "snuggling_blanket_bed3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "footsteps"
+                ],
+                "summary": "A man is sitting on a couch, playing a video game, and drinking a beverage."
+            },
+            "visual": {
+                "summary": "A man is sitting on a couch, playing a video game, and drinking a beverage.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "comfortable",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "playing game",
+                            "drinking beverage"
+                        ]
+                    },
+                    {
+                        "name": "beverage",
+                        "attributes": [
+                            "cup",
+                            "brown liquid"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man sits on couch"
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Man picks up beverage"
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "Man drinks beverage"
+                    },
+                    {
+                        "timestamp": "0:0:3",
+                        "description": "Man plays video game"
+                    }
+                ]
+            },
+            "searchable_text": "A man in a red shirt is sitting on a couch, playing a video game, and drinking a beverage."
+        },
+        "searchable_text": "A man in a red shirt is sitting on a couch, playing a video game, and drinking a beverage."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 38.56,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

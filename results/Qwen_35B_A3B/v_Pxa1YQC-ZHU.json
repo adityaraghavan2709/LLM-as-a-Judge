@@ -1,0 +1,87 @@
+{
+    "video_filename": "v_Pxa1YQC-ZHU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of a vehicle driving on a highway at night, likely including engine noise and wind, transitioning to silence or idle noise as the vehicle stops."
+            },
+            "visual": {
+                "summary": "A tow truck is seen driving down a multi-lane highway at night while towing a dark sedan. The vehicle gradually slows down from highway speeds, pulls over to the right shoulder, and comes to a complete stop.",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "tow truck",
+                        "attributes": [
+                            "camera vehicle",
+                            "towing equipment visible"
+                        ]
+                    },
+                    {
+                        "name": "sedan",
+                        "attributes": [
+                            "dark colored",
+                            "being towed",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "bright",
+                            "glare"
+                        ]
+                    },
+                    {
+                        "name": "concrete barrier",
+                        "attributes": [
+                            "side of road"
+                        ]
+                    },
+                    {
+                        "name": "other vehicles",
+                        "attributes": [
+                            "headlights visible",
+                            "passing in adjacent lanes"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Tow truck driving at 69.5 mph with a car attached."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle speed decreases to 41.2 mph, indicating slowing down."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Vehicle speed drops to 16.8 mph, pulling over to the right."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "Vehicle comes to a complete stop at 0.0 mph."
+                    },
+                    {
+                        "timestamp": "01:10",
+                        "description": "Vehicle remains stationary with flashing amber lights visible."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a tow truck driving on a highway at night. The video starts with the tow truck traveling at high speeds (around 69 mph) while towing a dark sedan. Over the course of the video, the truck slows down significantly, passing other vehicles. The speed drops from 69 mph to 41 mph, then 16 mph, and finally comes to a complete stop at 0 mph on the right shoulder of the highway. The towed car's license plate is partially visible. Streetlights and headlights from other cars illuminate the scene. The video ends with the tow truck stationary."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.03,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

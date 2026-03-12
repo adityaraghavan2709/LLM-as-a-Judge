@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures key elements from the visual summary and actions. It could be slightly improved by incorporating more specific details about the 'decorative items' or the 'man's actions' if more information were available, but it's generally good for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are largely consistent. The searchable text mentions a 'red toy car on the sofa' which is not present in the visual summary or object list, indicating a minor inconsistency. The domain 'indoor_charades' is plausible given the scene, but the actions described (folding cloth, organizing papers) are not typical charades actions, which slightly impacts consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The described scene (living room, man organizing papers) is plausible for an indoor setting. However, the domain is specified as 'indoor_charades', and the actions described (folding a cloth, organizing papers) are not typical or easily guessable charades actions. This makes the combination of domain and described actions less plausible."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures key elements from the visual summary and actions. It could be slightly improved by incorporating more specific details about the 'decorative items' or the 'man's actions' if more information were available, but it's generally good for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are largely consistent. The searchable text mentions a 'red toy car on the sofa' which is not present in the visual summary or object list, indicating a minor inconsistency. The domain 'indoor_charades' is plausible given the scene, but the actions described (folding cloth, organizing papers) are not typical charades actions, which slightly impacts consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The described scene (living room, man organizing papers) is plausible for an indoor setting. However, the domain is specified as 'indoor_charades', and the actions described (folding a cloth, organizing papers) are not typical or easily guessable charades actions. This makes the combination of domain and described actions less plausible.\"\n    }\n  ]\n}\n```"
+}

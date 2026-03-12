@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "groceries_fridge9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The 'actions' field is present at the root level, which is not part of the specified schema. It should be nested within 'modalities.visual'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is good and descriptive, but it could be slightly more detailed by including the 'kitchen' context explicitly, as it is present in other fields."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, audio summary, objects, and actions are all consistent. However, the 'actions' field at the root level is redundant and inconsistent with the 'modalities.visual.actions' field. The timestamp format in the root 'actions' field ('0:0:0:0') is also inconsistent with the 'modalities.visual.actions' field ('00:00:0')."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a man in a kitchen opening a refrigerator and holding a bottle of wine is a plausible action for charades. The objects and actions are specific and relevant to the domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The 'actions' field is present at the root level, which is not part of the specified schema. It should be nested within 'modalities.visual'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is good and descriptive, but it could be slightly more detailed by including the 'kitchen' context explicitly, as it is present in other fields.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, audio summary, objects, and actions are all consistent. However, the 'actions' field at the root level is redundant and inconsistent with the 'modalities.visual.actions' field. The timestamp format in the root 'actions' field ('0:0:0:0') is also inconsistent with the 'modalities.visual.actions' field ('00:00:0').\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a man in a kitchen opening a refrigerator and holding a bottle of wine is a plausible action for charades. The objects and actions are specific and relevant to the domain.\"\n    }\n  ]\n}\n```"
+}

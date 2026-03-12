@@ -1,0 +1,57 @@
+{
+    "video_filename": "fixing_light6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audible sounds detected."
+            },
+            "visual": {
+                "summary": "A person on a ladder in a hallway reaches toward the ceiling while another individual takes a photo.",
+                "scene_type": "narrow residential hallway",
+                "objects": [
+                    {
+                        "name": "ladder",
+                        "attributes": [
+                            "white",
+                            "metal"
+                        ]
+                    },
+                    {
+                        "name": "t-shirt",
+                        "attributes": [
+                            "black",
+                            "red circular logo"
+                        ]
+                    },
+                    {
+                        "name": "hallway",
+                        "attributes": [
+                            "wooden doors",
+                            "framed wall art"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person on ladder extends arms upward toward ceiling."
+                    },
+                    {
+                        "timestamp": "00:00",
+                        "description": "Second individual holds camera, capturing the scene."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a black t-shirt with a red logo and gray shorts stands on a white ladder in a narrow hallway with wooden doors and framed pictures on the walls. They are reaching up towards the ceiling, possibly painting or hanging an object. Another individual, dressed in black, stands nearby holding a camera, capturing the scene."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 9.21,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

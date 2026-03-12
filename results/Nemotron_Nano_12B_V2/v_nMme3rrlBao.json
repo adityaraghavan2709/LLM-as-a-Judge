@@ -1,0 +1,85 @@
+{
+    "video_filename": "v_nMme3rrlBao.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "distant traffic noise",
+                    "wind rustling leaves",
+                    "footsteps"
+                ],
+                "summary": "No significant audio cues detected; ambient suburban sounds present."
+            },
+            "visual": {
+                "summary": "A suburban residential street with parked cars, moving vehicles, and a pedestrian walking across the road under a partly cloudy sky.",
+                "scene_type": "Residential neighborhood intersection",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black SUV",
+                            "red sedan",
+                            "white pickup truck",
+                            "blue sedan"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "brick",
+                            "two-story",
+                            "garages"
+                        ]
+                    },
+                    {
+                        "name": "street signs",
+                        "attributes": [
+                            "Bird Creek Dr",
+                            "Sun Creek Dr"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "mature"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "wearing jeans and dark jacket"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "17:28:30",
+                        "description": "A person begins crossing the street from the sidewalk."
+                    },
+                    {
+                        "timestamp": "17:28:35",
+                        "description": "A black SUV accelerates and passes the pedestrian."
+                    },
+                    {
+                        "timestamp": "17:28:40",
+                        "description": "The pedestrian continues walking toward the opposite sidewalk."
+                    },
+                    {
+                        "timestamp": "17:28:45",
+                        "description": "A white pickup truck turns onto Bird Creek Dr."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a suburban neighborhood intersection with parked cars, moving vehicles, and a pedestrian crossing the street. The scene includes brick houses, street signs for Bird Creek Dr and Sun Creek Dr, and a partly cloudy sky. A black SUV passes the pedestrian, while a white pickup truck turns onto Bird Creek Dr."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 25.46,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

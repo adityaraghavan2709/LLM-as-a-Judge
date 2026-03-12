@@ -1,0 +1,54 @@
+{
+    "video_filename": "snuggling_blanket_bed0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "string",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laptop keyboard sounds"
+                ],
+                "summary": "Two men in a room, one working on a laptop, the other watching TV."
+            },
+            "visual": {
+                "summary": "Two men in a room, one working on a laptop, the other watching TV.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man_on_laptop",
+                        "attributes": [
+                            "sitting",
+                            "using laptop"
+                        ]
+                    },
+                    {
+                        "name": "man_watching_tv",
+                        "attributes": [
+                            "sitting",
+                            "watching TV"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "Man on laptop starts working."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "Man watching TV starts watching."
+                    }
+                ]
+            },
+            "searchable_text": "Two men in a room, one working on a laptop, the other watching TV."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 19.12,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

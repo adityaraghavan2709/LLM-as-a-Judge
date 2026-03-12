@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by mentioning the audio cues if they were more relevant to the action."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are generally consistent with each other and with the stated domain. The audio summary aligns with the audio cues. The searchable text accurately reflects the visual content. The scene type 'garage or basement' is plausible given the exercise equipment and makeshift bench."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible given the presence of a child opening a box, which could be part of a charades game. The objects and actions described (opening a box, retrieving an item, another child on a phone) are specific enough to be plausible within this domain. The 'SFX' label on the box adds a touch of specificity that fits the context."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by mentioning the audio cues if they were more relevant to the action.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent with each other and with the stated domain. The audio summary aligns with the audio cues. The searchable text accurately reflects the visual content. The scene type 'garage or basement' is plausible given the exercise equipment and makeshift bench.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the presence of a child opening a box, which could be part of a charades game. The objects and actions described (opening a box, retrieving an item, another child on a phone) are specific enough to be plausible within this domain. The 'SFX' label on the box adds a touch of specificity that fits the context.\"\n    }\n  ]\n}\n```"
+}

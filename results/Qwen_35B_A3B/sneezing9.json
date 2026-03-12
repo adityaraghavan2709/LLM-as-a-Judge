@@ -1,0 +1,100 @@
+{
+    "video_filename": "sneezing9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man sits on a staircase, drinks from a cup, and then reaches out to adjust a nearby curtain.",
+                "scene_type": "indoor staircase",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red checkered shirt",
+                            "wearing dark shorts",
+                            "sitting"
+                        ]
+                    },
+                    {
+                        "name": "stairs",
+                        "attributes": [
+                            "white marble",
+                            "indoor"
+                        ]
+                    },
+                    {
+                        "name": "railing",
+                        "attributes": [
+                            "stainless steel",
+                            "metal"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "plastic",
+                            "red liquid"
+                        ]
+                    },
+                    {
+                        "name": "curtain",
+                        "attributes": [
+                            "white",
+                            "tied back"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "metal grille",
+                            "night time outside"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on",
+                            "in background"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is sitting on the stairs holding a cup."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The man drinks from the cup."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man places the cup on the step."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man reaches out towards the curtain."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man leans his head against the wall near the window."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man wearing a red checkered shirt and dark shorts is sitting on a white marble staircase inside a house. He is holding a plastic cup containing a red liquid. He takes a drink from the cup, then places it on the step below him. He then reaches out with his left hand to touch and slightly pull the white curtain covering a window with a metal grille, leaning his head against the wall."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.59,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

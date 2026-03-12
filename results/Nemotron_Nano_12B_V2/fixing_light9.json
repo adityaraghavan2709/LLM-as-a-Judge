@@ -1,0 +1,74 @@
+{
+    "video_filename": "fixing_light9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rustling of clothes",
+                    "footsteps",
+                    "washing machine hum"
+                ],
+                "summary": "No clear dialogue, ambient sounds of movement and appliances."
+            },
+            "visual": {
+                "summary": "A cluttered indoor space with a washing machine, stacked boxes, and a red car. A person interacts with the washing machine while another observes.",
+                "scene_type": "cluttered indoor utility area",
+                "objects": [
+                    {
+                        "name": "washing machine",
+                        "attributes": [
+                            "white",
+                            "top-loading",
+                            "purple lamp on top"
+                        ]
+                    },
+                    {
+                        "name": "boxes",
+                        "attributes": [
+                            "cardboard",
+                            "stacked",
+                            "various sizes"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "parked",
+                            "hood visible"
+                        ]
+                    },
+                    {
+                        "name": "mirror",
+                        "attributes": [
+                            "full-length",
+                            "leaning against wall"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person in white shirt approaches washing machine."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person bends down to place purple object on washing machine."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person steps back and observes the machine."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a white shirt and brown hat interacts with a white washing machine in a cluttered indoor space filled with stacked boxes and a red car. The scene includes a full-length mirror leaning against the wall and ambient sounds of movement and appliances."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.86,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

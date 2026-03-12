@@ -1,0 +1,121 @@
+{
+    "video_filename": "v_G65G-cHkjFM.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "road noise",
+                    "wind"
+                ],
+                "summary": "Ambient road noise and wind sounds typical of a driving video."
+            },
+            "visual": {
+                "summary": "Dashcam footage of a drive on a wet, multi-lane road under cloudy skies, featuring both forward and rear-facing camera angles.",
+                "scene_type": "Rural highway",
+                "objects": [
+                    {
+                        "name": "purple semi-truck",
+                        "attributes": [
+                            "carrying lumber",
+                            "oncoming",
+                            "following"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "oncoming",
+                            "following"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "oncoming",
+                            "following"
+                        ]
+                    },
+                    {
+                        "name": "red tanker truck",
+                        "attributes": [
+                            "oncoming"
+                        ]
+                    },
+                    {
+                        "name": "billboards",
+                        "attributes": [
+                            "on the right",
+                            "on the left"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "along the road"
+                        ]
+                    },
+                    {
+                        "name": "rain",
+                        "attributes": [
+                            "on windshield",
+                            "on rear window"
+                        ]
+                    },
+                    {
+                        "name": "wet road",
+                        "attributes": [
+                            "reflective"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "03:52:20",
+                        "description": "Car driving forward on a wet road, approaching an orange 'Utility Work Ahead' sign."
+                    },
+                    {
+                        "timestamp": "03:52:25",
+                        "description": "Purple semi-truck passes in the oncoming lane."
+                    },
+                    {
+                        "timestamp": "03:52:26",
+                        "description": "Black SUV passes in the oncoming lane."
+                    },
+                    {
+                        "timestamp": "03:52:28",
+                        "description": "Car continues driving, billboards visible on the right."
+                    },
+                    {
+                        "timestamp": "03:52:29",
+                        "description": "Red SUV passes in the oncoming lane."
+                    },
+                    {
+                        "timestamp": "03:52:32",
+                        "description": "Red tanker truck passes in the oncoming lane."
+                    },
+                    {
+                        "timestamp": "03:52:24",
+                        "description": "Rear view shows rain on the rear window and following traffic."
+                    },
+                    {
+                        "timestamp": "03:52:26",
+                        "description": "Rear view shows a purple semi-truck following behind."
+                    },
+                    {
+                        "timestamp": "03:52:29",
+                        "description": "Rear view shows billboards in the distance behind the car."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video recording a drive on a wet, two-lane highway under an overcast sky. The video alternates between forward-facing and rear-facing views. In the forward view, the car travels north, passing an orange 'Utility Work Ahead' sign and approaching billboards. Oncoming traffic includes a purple semi-truck carrying lumber, a black SUV, a red SUV, and a red tanker truck. The rear view, looking south through the rear window (indicated by defroster lines), shows rain on the glass and following traffic, including a purple semi-truck, a black SUV, and a red SUV. The road surface is wet, reflecting the cloudy sky."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 88.3,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

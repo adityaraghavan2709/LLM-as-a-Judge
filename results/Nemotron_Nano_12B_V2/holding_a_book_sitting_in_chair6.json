@@ -1,0 +1,97 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or dialogue present."
+            },
+            "visual": {
+                "summary": "A person reads a book in a kitchen while seated on a chair.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing maroon striped sweater",
+                            "brown pants"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "open",
+                            "held in hands"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden",
+                            "small"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "stainless steel",
+                            "tall"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "black",
+                            "built-in"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "light-colored"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "with curtain",
+                            "partially visible"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits on chair holding a book."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person turns pages of the book."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person pauses to look at the book."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person flips pages again."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person continues reading while seated."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a maroon striped sweater and brown pants is seated on a wooden chair in a kitchen, reading a book. The kitchen features wooden cabinets, a stainless steel refrigerator, and a black stove. The individual is focused on the book, occasionally turning pages while sitting in a cozy, well-lit indoor environment."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.94,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

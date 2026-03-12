@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_cup_watching_tv9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides good detail about the scene, objects, and actions. It includes specific items like 'water bottle' and 'Pok\u00e9 Ball' which enhance its retrievability. It could be slightly improved by incorporating more of the audio cues or explicitly mentioning the cleaning action."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are generally consistent. The domain 'indoor_charades' is plausible for the described scene. The searchable text aligns well with the visual summary and objects. However, the audio summary mentions 'drinking and cleaning' which is reflected in the actions, but the audio cues themselves ('glass clinking', 'water splashing', 'mopping sound') are not explicitly detailed in the visual descriptions or searchable text beyond the general actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible for the described scene of a person performing actions in a living room. The objects and actions (drinking, cleaning a TV stand) are common and fit within this domain. The inclusion of specific items like a 'Pok\u00e9 Ball' in the searchable text adds a touch of specificity that is good for the domain. The 'clothing rack' with 'hanging clothes' and 'jeans', 'shirts' is a plausible detail for a cluttered living room."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides good detail about the scene, objects, and actions. It includes specific items like 'water bottle' and 'Pok\u00e9 Ball' which enhance its retrievability. It could be slightly improved by incorporating more of the audio cues or explicitly mentioning the cleaning action.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent. The domain 'indoor_charades' is plausible for the described scene. The searchable text aligns well with the visual summary and objects. However, the audio summary mentions 'drinking and cleaning' which is reflected in the actions, but the audio cues themselves ('glass clinking', 'water splashing', 'mopping sound') are not explicitly detailed in the visual descriptions or searchable text beyond the general actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for the described scene of a person performing actions in a living room. The objects and actions (drinking, cleaning a TV stand) are common and fit within this domain. The inclusion of specific items like a 'Pok\u00e9 Ball' in the searchable text adds a touch of specificity that is good for the domain. The 'clothing rack' with 'hanging clothes' and 'jeans', 'shirts' is a plausible detail for a cluttered living room.\"\n    }\n  ]\n}\n```"
+}

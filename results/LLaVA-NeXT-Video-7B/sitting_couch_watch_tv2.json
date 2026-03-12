@@ -1,0 +1,60 @@
+{
+    "video_filename": "sitting_couch_watch_tv2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, laughter, conversation"
+                ],
+                "summary": "A man is sitting on a couch, drinking a beverage, and playing a game with others. He is holding a cup and a remote control."
+            },
+            "visual": {
+                "summary": "A man is sitting on a couch, holding a cup and a remote control, and playing a game with others.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "comfortable, casual, furniture"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting, holding cup, remote control"
+                        ]
+                    },
+                    {
+                        "name": "game controller",
+                        "attributes": [
+                            "handheld, electronic device"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man sits on couch"
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Man holds cup"
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Man holds remote control"
+                    }
+                ]
+            },
+            "searchable_text": "A man is sitting on a couch, holding a cup and a remote control, and playing a game with others in a casual, comfortable living room setting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 21.79,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

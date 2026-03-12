@@ -1,0 +1,56 @@
+{
+    "video_filename": "lying_on_floor1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, conversation"
+                ],
+                "summary": "Two people in a room, one holding a bag, the other holding a cup, and a fan in the background."
+            },
+            "visual": {
+                "summary": "Two people in a room, one holding a bag, the other holding a cup, and a fan in the background.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "standing",
+                            "holding bag",
+                            "holding cup"
+                        ]
+                    },
+                    {
+                        "name": "fan",
+                        "attributes": [
+                            "in background"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person holding a bag enters the room."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Person holding a cup enters the room."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "Fan in the background starts."
+                    }
+                ]
+            },
+            "searchable_text": "Two people in a room, one holding a bag and a cup, and a fan in the background."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 594.95,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.02
+    }
+}

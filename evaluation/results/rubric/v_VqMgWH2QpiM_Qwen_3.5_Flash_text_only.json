@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_VqMgWH2QpiM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the video. It effectively captures the scene, objects, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects list, such as the specific models of vehicles if that information is deemed important for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the visual summary and the domain. The objects listed are present in the scene descriptions and actions. The searchable_text accurately reflects the content described in the visual summary, objects, and actions. For example, the black pickup truck mentioned in the visual summary and actions is also present in the searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of commercial establishments (CVS, Jack in the Box, KFC, Walgreens, Chevron), traffic lights, different vehicle types, and typical driving actions (approaching intersection, slowing down, following) are all very realistic for dashcam footage on a commercial street."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the video. It effectively captures the scene, objects, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects list, such as the specific models of vehicles if that information is deemed important for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the visual summary and the domain. The objects listed are present in the scene descriptions and actions. The searchable_text accurately reflects the content described in the visual summary, objects, and actions. For example, the black pickup truck mentioned in the visual summary and actions is also present in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of commercial establishments (CVS, Jack in the Box, KFC, Walgreens, Chevron), traffic lights, different vehicle types, and typical driving actions (approaching intersection, slowing down, following) are all very realistic for dashcam footage on a commercial street.\"\n    }\n  ]\n}\n```"
+}

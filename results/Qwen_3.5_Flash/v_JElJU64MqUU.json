@@ -1,0 +1,143 @@
+{
+    "video_filename": "v_JElJU64MqUU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A dashcam recording captures a sunny day in a shopping center parking lot, panning from a row of restaurants to the right to reveal various parked vehicles and a driving lane.",
+                "scene_type": "shopping center parking lot",
+                "objects": [
+                    {
+                        "name": "Five Guys",
+                        "attributes": [
+                            "restaurant",
+                            "sign",
+                            "building"
+                        ]
+                    },
+                    {
+                        "name": "Hotworx",
+                        "attributes": [
+                            "gym",
+                            "sign",
+                            "building"
+                        ]
+                    },
+                    {
+                        "name": "Noodles & Company",
+                        "attributes": [
+                            "restaurant",
+                            "sign",
+                            "building"
+                        ]
+                    },
+                    {
+                        "name": "Silver sedan",
+                        "attributes": [
+                            "parked",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "Black pickup truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Dark SUV",
+                        "attributes": [
+                            "Mercedes",
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Gold sedan",
+                        "attributes": [
+                            "BMW",
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Yellow Jeep",
+                        "attributes": [
+                            "Wrangler",
+                            "parked",
+                            "sticker on spare tire"
+                        ]
+                    },
+                    {
+                        "name": "Grey SUV",
+                        "attributes": [
+                            "Honda CR-V",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "Red pickup truck",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "White sedan",
+                        "attributes": [
+                            "Volkswagen",
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Silver SUV",
+                        "attributes": [
+                            "Nissan Rogue",
+                            "parked",
+                            "right foreground"
+                        ]
+                    },
+                    {
+                        "name": "Hill",
+                        "attributes": [
+                            "background",
+                            "rocky"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The camera faces a strip mall with Five Guys, Hotworx, and Noodles & Company."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The camera begins to pan to the right, revealing a gold BMW and a yellow Jeep."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The pan continues, showing a grey Honda CR-V and a red pickup truck."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The view shifts further right, showing a white Volkswagen and a silver Nissan Rogue."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The camera settles on a view down the parking lane with the grey Honda driving away in the distance."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a sunny day in a shopping center parking lot. The video starts facing storefronts including Five Guys, Hotworx, and Noodles & Company. The camera pans right, revealing a line of parked cars: a silver sedan, a black pickup, a dark Mercedes SUV, a gold BMW sedan, a yellow Jeep Wrangler with a sticker on the spare tire, and a grey Honda CR-V. As the pan continues, a red pickup truck, a white Volkswagen sedan, and a silver Nissan Rogue come into view. In the background, there is a rocky hill. A grey SUV is seen driving away down the lane in the final seconds."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.01,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

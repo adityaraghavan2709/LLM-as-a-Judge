@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_TWEU1DXK94o",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 1,
+      "reasoning": "The provided JSON is a schema definition, not an instance of annotated data. It is missing all required fields like 'domain', 'modalities.audio.transcript', 'modalities.visual.summary', etc. The provided structure is a template, not a filled output."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is a placeholder description and does not contain any actual searchable text. Therefore, its quality cannot be assessed."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 1,
+      "reasoning": "As the output is a schema definition and not actual annotated data, there are no internal fields to check for consistency. The provided content is a template, not a populated annotation."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 1,
+      "reasoning": "The 'domain' field is presented as a choice ('indoor_charades | outdoor_dashcam') and the rest of the fields are placeholders. There are no specific objects, actions, or scene details to evaluate for plausibility within a given domain."
+    }
+  ],
+  "average_score": 1.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 1,\n      \"reasoning\": \"The provided JSON is a schema definition, not an instance of annotated data. It is missing all required fields like 'domain', 'modalities.audio.transcript', 'modalities.visual.summary', etc. The provided structure is a template, not a filled output.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is a placeholder description and does not contain any actual searchable text. Therefore, its quality cannot be assessed.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 1,\n      \"reasoning\": \"As the output is a schema definition and not actual annotated data, there are no internal fields to check for consistency. The provided content is a template, not a populated annotation.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 1,\n      \"reasoning\": \"The 'domain' field is presented as a choice ('indoor_charades | outdoor_dashcam') and the rest of the fields are placeholders. There are no specific objects, actions, or scene details to evaluate for plausibility within a given domain.\"\n    }\n  ]\n}\n```"
+}

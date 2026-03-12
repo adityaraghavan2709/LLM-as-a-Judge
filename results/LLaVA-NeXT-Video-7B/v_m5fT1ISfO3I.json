@@ -1,0 +1,61 @@
+{
+    "video_filename": "v_m5fT1ISfO3I.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A busy highway with multiple cars and trucks, including a white car in the front and a black car in the back.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: white",
+                            "color: black"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: white"
+                        ]
+                    },
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: black"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00",
+                        "description": "A black car is driving in the back of a white car on the highway."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A white car is driving in the front of a white truck on the highway."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A white truck is driving in the back of a white car on the highway."
+                    }
+                ]
+            },
+            "searchable_text": "A busy highway at night with multiple vehicles, including a white car in the front and a black car in the back."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 23.87,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

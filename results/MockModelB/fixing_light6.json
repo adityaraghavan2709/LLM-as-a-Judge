@@ -1,0 +1,9 @@
+{
+    "video_filename": "fixing_light6.mp4",
+    "inference_output": "{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [],\n      \"summary\": \"No significant audio.\"\n    },\n    \"visual\": {\n      \"summary\": \"Someone is doing something with a light.\",\n      \"scene_type\": \"room\",\n      \"objects\": [\n        {\"name\": \"light\", \"attributes\": [\"on ceiling\"]},\n        {\"name\": \"person\", \"attributes\": [\"standing\"]}\n      ],\n      \"actions\": [\n        {\"timestamp\": \"00:00\", \"description\": \"Person interacts with light.\"}\n      ]\n    }\n  },\n  \"searchable_text\": \"A person fixes a light.\"\n}",
+    "metrics": {
+        "duration_seconds": 8.1,
+        "gpu_model": "Mock GPU",
+        "max_vram_gb": 3.8
+    }
+}

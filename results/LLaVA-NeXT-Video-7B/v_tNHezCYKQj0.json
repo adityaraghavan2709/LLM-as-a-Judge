@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_tNHezCYKQj0.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"A car driving on a highway with a truck in front, passing a car on the right.\",\n      \"scene_type\": \"Highway at daytime\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: Honda\", \"model: Civic\", \"year: 2015\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color: white\", \"make: Ford\", \"model: F-150\", \"year: 2018\"]\n        },\n        {\n          \"name\": \"car_on_right\",\n          \"attributes\": [\"color: silver\", \"make: Toyota\", \"model: Camry\", \"year: 2017\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"Car driving on highway\"\n        },\n        {\n          \"timestamp\": \"000:0:0:0.1\",\n          \"description\": \"Truck driving on highway\"\n        },\n        {\n          \"timestamp\": \"000:0:0:0.2\",\n          \"description\": \"Car on right driving on highway\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A car drives past a truck on a highway during daytime, with a silver car in the background.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 24.06,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

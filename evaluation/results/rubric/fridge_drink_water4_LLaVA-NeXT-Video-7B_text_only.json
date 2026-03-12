@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fridge_drink_water4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist at the top level."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures the main actions and setting. However, it could be slightly more detailed by including the objects involved (bottle, cup) to improve retrieval accuracy."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio cues, visual summary, and searchable text are generally consistent. However, the audio cue 'man opening a box' and 'man holding a cup' are not reflected in the visual summary or actions. The timestamps for actions are also inconsistent (e.g., '00:00:0' vs '0:0:0:0'). The duplicated 'searchable_text' field also indicates a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The actions described (opening a refrigerator, taking out a bottle, pouring a drink) are plausible activities that could be acted out in a charades game. The objects and scene type are also appropriate for this domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist at the top level.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures the main actions and setting. However, it could be slightly more detailed by including the objects involved (bottle, cup) to improve retrieval accuracy.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio cues, visual summary, and searchable text are generally consistent. However, the audio cue 'man opening a box' and 'man holding a cup' are not reflected in the visual summary or actions. The timestamps for actions are also inconsistent (e.g., '00:00:0' vs '0:0:0:0'). The duplicated 'searchable_text' field also indicates a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The actions described (opening a refrigerator, taking out a bottle, pouring a drink) are plausible activities that could be acted out in a charades game. The objects and scene type are also appropriate for this domain.\"\n    }\n  ]\n}\n```"
+}

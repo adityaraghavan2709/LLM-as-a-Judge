@@ -1,0 +1,142 @@
+{
+    "video_filename": "v_hhrPjCbwkr4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient traffic sounds typical of highway driving on a sunny day."
+            },
+            "visual": {
+                "summary": "A compilation of dashcam footage showing a vehicle driving on a multi-lane highway in Hawaii on a sunny day, passing various cars and infrastructure.",
+                "scene_type": "Highway during the day",
+                "objects": [
+                    {
+                        "name": "white Nissan Leaf",
+                        "attributes": [
+                            "hatchback",
+                            "electric car",
+                            "license plate 029U"
+                        ]
+                    },
+                    {
+                        "name": "silver Toyota Camry",
+                        "attributes": [
+                            "sedan",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "silver Lexus RX",
+                        "attributes": [
+                            "SUV",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "white Toyota Highlander",
+                        "attributes": [
+                            "SUV",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "silver Toyota 4Runner",
+                        "attributes": [
+                            "SUV",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "white Toyota Tacoma",
+                        "attributes": [
+                            "pickup truck",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "black Ford F-150",
+                        "attributes": [
+                            "pickup truck",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "white Mitsubishi Eclipse",
+                        "attributes": [
+                            "coupe",
+                            "traffic"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian bridge",
+                        "attributes": [
+                            "overpass",
+                            "concrete"
+                        ]
+                    },
+                    {
+                        "name": "green highway signs",
+                        "attributes": [
+                            "Waikiki",
+                            "School Street"
+                        ]
+                    },
+                    {
+                        "name": "concrete barrier",
+                        "attributes": [
+                            "highway divider",
+                            "median"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle drives in the left lane with a white Nissan Leaf in the right lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The white Nissan Leaf moves further ahead in the right lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The ego vehicle passes a silver SUV in the right lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The ego vehicle passes a line of cars including a white pickup and a black pickup truck."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The ego vehicle approaches a pedestrian bridge overhead."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The ego vehicle passes a white Mitsubishi Eclipse in the right lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The video replays, showing the ego vehicle in the left lane with the white Nissan Leaf ahead."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "The view switches to the ego vehicle in the right lane with the white Nissan Leaf passing on the left."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a sunny highway in Hawaii. The video shows the ego vehicle traveling in the left lane, passing various vehicles including a white Nissan Leaf, a silver Lexus SUV, a silver Toyota 4Runner, a white Toyota Tacoma, a black Ford F-150, and a white Mitsubishi Eclipse. The vehicle passes under a pedestrian bridge and approaches signs for Waikiki and School Street. The footage includes a replay segment and a view from the right lane with the white Nissan Leaf passing on the left."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 76.27,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

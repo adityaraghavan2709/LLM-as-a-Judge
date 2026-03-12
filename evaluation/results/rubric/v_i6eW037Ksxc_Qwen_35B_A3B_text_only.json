@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_i6eW037Ksxc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It effectively captures the progression of traffic and mentions specific landmarks and vehicle types, making it suitable for embedding-based retrieval. It could be slightly improved by including the audio cues or a more direct mention of the overcast conditions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The audio summary complements the visual narrative of driving. The searchable text accurately reflects the details present in the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (specific car models, commercial trucks, highway infrastructure) and actions (driving, passing, traffic congestion, speed changes) are highly plausible for an 'outdoor_dashcam' domain. The mention of specific highway signs ('Don Valley Pkwy', 'Leslie St') adds a layer of realistic detail."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and contextual elements of the dashcam footage. It effectively captures the progression of traffic and mentions specific landmarks and vehicle types, making it suitable for embedding-based retrieval. It could be slightly improved by including the audio cues or a more direct mention of the overcast conditions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions. The audio summary complements the visual narrative of driving. The searchable text accurately reflects the details present in the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (specific car models, commercial trucks, highway infrastructure) and actions (driving, passing, traffic congestion, speed changes) are highly plausible for an 'outdoor_dashcam' domain. The mention of specific highway signs ('Don Valley Pkwy', 'Leslie St') adds a layer of realistic detail.\"\n    }\n  ]\n}\n```"
+}

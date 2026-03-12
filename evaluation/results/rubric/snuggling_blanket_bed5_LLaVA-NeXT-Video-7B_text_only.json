@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "snuggling_blanket_bed5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The output is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only exist within 'modalities'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is descriptive but could be more comprehensive. It accurately reflects the content but lacks specific details about the gestures or the nature of the game, which would improve retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The audio summary, visual summary, objects, and actions all align with the 'indoor_charades' domain and describe the same scenario. The searchable text also accurately reflects this."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The objects (woman, friend), attributes (playing charades, wearing shirts), and actions (making gestures, reacting) are all highly plausible and specific to this domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The output is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only exist within 'modalities'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is descriptive but could be more comprehensive. It accurately reflects the content but lacks specific details about the gestures or the nature of the game, which would improve retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The audio summary, visual summary, objects, and actions all align with the 'indoor_charades' domain and describe the same scenario. The searchable text also accurately reflects this.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The objects (woman, friend), attributes (playing charades, wearing shirts), and actions (making gestures, reacting) are all highly plausible and specific to this domain.\"\n    }\n  ]\n}\n```"
+}

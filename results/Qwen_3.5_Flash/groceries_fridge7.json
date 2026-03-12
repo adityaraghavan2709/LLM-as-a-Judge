@@ -1,0 +1,80 @@
+{
+    "video_filename": "groceries_fridge7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "A woman in a grey hoodie is standing in a kitchen, interacting with pots on a stove and briefly opening a refrigerator.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "oven"
+                        ]
+                    },
+                    {
+                        "name": "pots",
+                        "attributes": [
+                            "red",
+                            "silver"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "grey hoodie",
+                            "dark pants"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Woman standing in front of the stove looking at pots."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Woman opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Woman closes the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Woman interacts with the pots on the stove, possibly stirring."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman wearing a grey hoodie and dark pants is in a kitchen. She stands in front of a white stove with pots on it. She opens the white refrigerator door, looks inside or retrieves something, and then closes the door. She then turns her attention back to the stove, appearing to stir or check the food in the pots."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.28,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

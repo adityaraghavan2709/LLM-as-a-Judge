@@ -1,0 +1,89 @@
+{
+    "video_filename": "snuggling_blanket_bed6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person wearing a beanie is seen lying on a bed, then sitting up and stretching before leaning towards the camera.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "messy sheets",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "mirror",
+                        "attributes": [
+                            "large",
+                            "wall-mounted"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "table lamp",
+                            "beige shade"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing beanie",
+                            "dark shirt"
+                        ]
+                    },
+                    {
+                        "name": "doorway",
+                        "attributes": [
+                            "open",
+                            "leading to another room"
+                        ]
+                    },
+                    {
+                        "name": "ceiling fan",
+                        "attributes": [
+                            "reflected in mirror"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person is lying on a bed, mostly obscured by blankets or motion blur."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person sits up on the bed, raising their arm."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The person stretches their arm upwards while sitting."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The person leans forward, reaching towards the camera or an object nearby."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The person leans very close to the camera, filling the frame with their face and arm."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a bedroom. The person is initially lying on a bed with messy white sheets. They are wearing a black beanie and a dark t-shirt. The room has white walls, a large mirror reflecting a ceiling fan and a bright window, and a lamp on a nightstand. The person sits up, stretches their arms, and then leans forward towards the camera, eventually getting very close to the lens."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.79,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

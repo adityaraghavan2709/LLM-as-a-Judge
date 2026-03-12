@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts activities within a home environment. The scene type 'kitchen' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (person, refrigerator, cabinets, table, chair, cup, carton) and their attributes (colors, types) are accurately identified. The actions described (reaching into cabinets, opening refrigerator, pouring liquid, sitting, drinking, walking) are also precisely matched to the visual content."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The visual summary and actions are comprehensive. The audio cues are relevant and plausible for the described actions. However, the initial close-up of the sweater sleeve is a minor detail that could be considered less critical for overall completeness but is still noted."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 5,
+      "reasoning": "Actions are described with specific timestamps, allowing for precise temporal ordering and understanding of the sequence of events. The timestamps are plausible and align with the visual progression."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys 'domain', 'modalities' (with 'audio' and 'visual' sub-keys), and 'searchable_text'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text field provides a concise yet descriptive summary of the video content, including the setting, the main subject, and the key actions performed. This makes it highly useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.833333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts activities within a home environment. The scene type 'kitchen' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (person, refrigerator, cabinets, table, chair, cup, carton) and their attributes (colors, types) are accurately identified. The actions described (reaching into cabinets, opening refrigerator, pouring liquid, sitting, drinking, walking) are also precisely matched to the visual content.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary and actions are comprehensive. The audio cues are relevant and plausible for the described actions. However, the initial close-up of the sweater sleeve is a minor detail that could be considered less critical for overall completeness but is still noted.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 5,\n      \"reasoning\": \"Actions are described with specific timestamps, allowing for precise temporal ordering and understanding of the sequence of events. The timestamps are plausible and align with the visual progression.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys 'domain', 'modalities' (with 'audio' and 'visual' sub-keys), and 'searchable_text'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text field provides a concise yet descriptive summary of the video content, including the setting, the main subject, and the key actions performed. This makes it highly useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

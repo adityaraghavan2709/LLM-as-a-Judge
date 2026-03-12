@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fridge_drink_water2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant. However, the 'actions' array is missing the closing bracket ']' which makes it invalid JSON. Assuming this was a typo and it should be closed, the schema is followed."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is good, providing a concise summary of the visual and audio information. It could be slightly more descriptive by mentioning the 'cup' and 'interacting with appliances' more explicitly, but it's still very useful for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible for a kitchen scene. The audio summary and visual summary align well. The objects mentioned are consistent with the scene type. The action described is consistent with the visual summary. The searchable text accurately reflects the content of the other fields."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene (man cooking in a kitchen with appliances) is highly plausible for the 'indoor_charades' domain. The objects and actions are specific and relevant to the domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant. However, the 'actions' array is missing the closing bracket ']' which makes it invalid JSON. Assuming this was a typo and it should be closed, the schema is followed.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is good, providing a concise summary of the visual and audio information. It could be slightly more descriptive by mentioning the 'cup' and 'interacting with appliances' more explicitly, but it's still very useful for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for a kitchen scene. The audio summary and visual summary align well. The objects mentioned are consistent with the scene type. The action described is consistent with the visual summary. The searchable text accurately reflects the content of the other fields.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene (man cooking in a kitchen with appliances) is highly plausible for the 'indoor_charades' domain. The objects and actions are specific and relevant to the domain.\"\n    }\n  ]\n}\n```"
+}

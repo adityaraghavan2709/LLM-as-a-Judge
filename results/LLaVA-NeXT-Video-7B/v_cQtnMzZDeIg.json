@@ -1,0 +1,69 @@
+{
+    "video_filename": "v_cQtnMzZDeIg.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car horns",
+                    "engine revving",
+                    "tire noise"
+                ],
+                "summary": "A car drives down a busy street with other vehicles and pedestrians."
+            },
+            "visual": {
+                "summary": "A car drives down a busy street with other vehicles and pedestrians.",
+                "scene_type": "City street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: black",
+                            "make: Honda",
+                            "model: Civic",
+                            "license plate: None"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing: casual",
+                            "gender: male",
+                            "age: 30s"
+                        ]
+                    },
+                    {
+                        "name": "vehicle",
+                        "attributes": [
+                            "color: white",
+                            "make: Toyota",
+                            "model: Corolla"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car drives down the street."
+                    },
+                    {
+                        "timestamp": "000:0:10",
+                        "description": "A car drives down the street."
+                    },
+                    {
+                        "timestamp": "000:0:20",
+                        "description": "A car drives down the street."
+                    }
+                ]
+            },
+            "searchable_text": "A busy city street with cars and pedestrians."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 22.78,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

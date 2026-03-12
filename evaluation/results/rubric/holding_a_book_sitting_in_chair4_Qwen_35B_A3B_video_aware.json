@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "holding_a_book_sitting_in_chair4",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with human actions. The scene type 'kitchen or laundry room' is also accurate given the presence of a washing machine and cleaning supplies."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (man, washing machine, bottles, cabinet, book, laptop) and their attributes (colors, materials, states) accurately match the visual content of the frames. The actions described are also precisely depicted in the video."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary and actions cover the main events in the video. The laptop is mentioned in the objects but not in the actions, which is a minor omission. Audio cues are correctly identified as 'None'."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 5,
+      "reasoning": "Actions are described with specific timestamps, allowing for precise temporal tracking of events. The sequence of actions is logical and follows the flow of the video."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the top-level keys 'domain', 'modalities' (with 'audio' and 'visual' sub-keys), and 'searchable_text'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text field provides a comprehensive and descriptive summary of the video content, including details about the person, their attire, the environment, and the sequence of actions. This makes it highly useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.833333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with human actions. The scene type 'kitchen or laundry room' is also accurate given the presence of a washing machine and cleaning supplies.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (man, washing machine, bottles, cabinet, book, laptop) and their attributes (colors, materials, states) accurately match the visual content of the frames. The actions described are also precisely depicted in the video.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary and actions cover the main events in the video. The laptop is mentioned in the objects but not in the actions, which is a minor omission. Audio cues are correctly identified as 'None'.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 5,\n      \"reasoning\": \"Actions are described with specific timestamps, allowing for precise temporal tracking of events. The sequence of actions is logical and follows the flow of the video.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the top-level keys 'domain', 'modalities' (with 'audio' and 'visual' sub-keys), and 'searchable_text'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text field provides a comprehensive and descriptive summary of the video content, including details about the person, their attire, the environment, and the sequence of actions. This makes it highly useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

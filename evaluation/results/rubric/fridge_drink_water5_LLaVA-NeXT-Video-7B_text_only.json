@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fridge_drink_water5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately reflects the visual and audio summaries. It's good for retrieval, but could potentially include more specific details if available (e.g., type of box, specific kitchen items)."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The visual summary matches the audio summary, the scene_type is 'Kitchen' as described, the objects (woman, man, box) are present in the actions and summaries, and the searchable_text accurately synthesizes this information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (woman opening a box in a kitchen with a man nearby) is plausible for this domain. The actions are simple and observable. The 'list of environmental sounds' in audio_cues is a placeholder and not specific, which slightly reduces plausibility for a real annotation, but the core scene description is good."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately reflects the visual and audio summaries. It's good for retrieval, but could potentially include more specific details if available (e.g., type of box, specific kitchen items).\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The visual summary matches the audio summary, the scene_type is 'Kitchen' as described, the objects (woman, man, box) are present in the actions and summaries, and the searchable_text accurately synthesizes this information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (woman opening a box in a kitchen with a man nearby) is plausible for this domain. The actions are simple and observable. The 'list of environmental sounds' in audio_cues is a placeholder and not specific, which slightly reduces plausibility for a real annotation, but the core scene description is good.\"\n    }\n  ]\n}\n```"
+}

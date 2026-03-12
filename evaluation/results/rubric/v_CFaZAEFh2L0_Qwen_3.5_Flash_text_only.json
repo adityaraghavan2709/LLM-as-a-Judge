@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_CFaZAEFh2L0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is comprehensive and descriptive, effectively summarizing the key visual and navigational elements. It includes specific location details and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more of the specific object names mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the 'highway traffic noise' and 'engine hum'. The visual summary accurately reflects the objects, scene type, and actions described. The actions are chronologically ordered and correspond to the visual elements. The searchable text effectively synthesizes information from both audio and visual modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway, traffic, exit ramps, specific car models, sound barriers, pedestrian bridge, highway signs) are highly plausible for an 'outdoor_dashcam' domain. The details are specific and realistic, such as the 'Toyota RAV4' and 'ivy covered' sound barriers."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is comprehensive and descriptive, effectively summarizing the key visual and navigational elements. It includes specific location details and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more of the specific object names mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the 'highway traffic noise' and 'engine hum'. The visual summary accurately reflects the objects, scene type, and actions described. The actions are chronologically ordered and correspond to the visual elements. The searchable text effectively synthesizes information from both audio and visual modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway, traffic, exit ramps, specific car models, sound barriers, pedestrian bridge, highway signs) are highly plausible for an 'outdoor_dashcam' domain. The details are specific and realistic, such as the 'Toyota RAV4' and 'ivy covered' sound barriers.\"\n    }\n  ]\n}\n```"
+}

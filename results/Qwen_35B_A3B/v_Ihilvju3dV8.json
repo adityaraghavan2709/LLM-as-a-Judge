@@ -1,0 +1,120 @@
+{
+    "video_filename": "v_Ihilvju3dV8.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tires on pavement"
+                ],
+                "summary": "Ambient driving sounds, likely engine noise and road noise, though no specific audio cues are provided."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving through a shopping center parking lot, approaching an intersection with a stop sign, and waiting for a black SUV to cross before proceeding.",
+                "scene_type": "Shopping center parking lot and intersection",
+                "objects": [
+                    {
+                        "name": "Ego vehicle",
+                        "attributes": [
+                            "black dashboard",
+                            "windshield"
+                        ]
+                    },
+                    {
+                        "name": "Black SUV",
+                        "attributes": [
+                            "GMC",
+                            "crossing intersection",
+                            "driving away"
+                        ]
+                    },
+                    {
+                        "name": "Silver SUV",
+                        "attributes": [
+                            "parked",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "White pickup truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Blue minivan",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "Elements Massage",
+                        "attributes": [
+                            "building",
+                            "signage"
+                        ]
+                    },
+                    {
+                        "name": "Residential buildings",
+                        "attributes": [
+                            "apartments",
+                            "yellow siding"
+                        ]
+                    },
+                    {
+                        "name": "Stop sign",
+                        "attributes": [
+                            "red",
+                            "octagonal"
+                        ]
+                    },
+                    {
+                        "name": "Trees",
+                        "attributes": [
+                            "green",
+                            "tall"
+                        ]
+                    },
+                    {
+                        "name": "Road markings",
+                        "attributes": [
+                            "yellow lines",
+                            "arrows"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving through parking lot, passing 'Elements Massage' building."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Vehicle approaching intersection with stop sign."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Black SUV crosses intersection from left to right."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Ego vehicle stopped at intersection, waiting."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Black SUV drives away down the road."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a vehicle driving through a shopping center parking lot on a cloudy day. The vehicle passes a business called 'Elements Massage' and approaches an intersection with a stop sign. A black GMC SUV crosses the intersection from left to right. The ego vehicle stops and waits for the SUV to pass. Once the SUV has cleared the intersection, it drives away down the road. The video includes text overlays 'Stay off your phone and drive safely!' and dashcam metadata 'REDTIGER F7N'."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 78.32,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

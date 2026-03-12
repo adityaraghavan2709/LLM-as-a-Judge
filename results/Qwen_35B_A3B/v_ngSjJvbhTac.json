@@ -1,0 +1,98 @@
+{
+    "video_filename": "v_ngSjJvbhTac.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of a vehicle driving on a highway, likely including engine noise and tire hum, consistent with speeds ranging from 45 to 60 mph."
+            },
+            "visual": {
+                "summary": "Dashcam footage shows a vehicle traveling on a rural two-lane highway on an overcast day, accelerating to over 60 mph before slowing down near an intersection.",
+                "scene_type": "rural highway",
+                "objects": [
+                    {
+                        "name": "dark SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "distant"
+                        ]
+                    },
+                    {
+                        "name": "silver SUV",
+                        "attributes": [
+                            "overtaking",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green directional sign",
+                            "speed limit sign"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "wooden",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "residential",
+                            "set back from road"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving at 45 mph on a rural road with a dark car ahead."
+                    },
+                    {
+                        "timestamp": "00:32",
+                        "description": "Vehicle accelerates to 58 mph."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "A silver SUV overtakes the ego vehicle on the right side."
+                    },
+                    {
+                        "timestamp": "00:44",
+                        "description": "Vehicle reaches peak speed of 61 mph."
+                    },
+                    {
+                        "timestamp": "00:52",
+                        "description": "Vehicle slows down to 46 mph approaching an intersection."
+                    },
+                    {
+                        "timestamp": "00:59",
+                        "description": "Vehicle slows significantly to 16 mph near a green sign for Claremore."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a drive on a rural two-lane highway under overcast skies. The vehicle accelerates from 45 mph to over 60 mph, passing a silver SUV on the right. The road is lined with trees, grass, and occasional houses. Towards the end, the vehicle slows down near an intersection with a green sign indicating directions to Claremore."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.53,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fixing_light6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and effectively summarizes the visual content. It includes details about the people, their clothing, the objects, the setting, and the actions, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible given the scene. The visual summary, objects, actions, and searchable text all describe the same event coherently. For example, the actions describe the man installing a fixture and the second person recording, which is reflected in the objects list (ceiling fixture, phone/camera) and the searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene and actions are plausible for an 'indoor_charades' domain, as installing a ceiling fixture could be a charades clue. The details are specific enough (e.g., 'white step ladder', 'rectangular fixture', 'wooden doors', 'framed artwork') to be useful. The only slight deduction is that 'charades' often implies a more theatrical or exaggerated performance, whereas this scene is quite practical. However, it's still a plausible scenario for a charades game."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and effectively summarizes the visual content. It includes details about the people, their clothing, the objects, the setting, and the actions, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible given the scene. The visual summary, objects, actions, and searchable text all describe the same event coherently. For example, the actions describe the man installing a fixture and the second person recording, which is reflected in the objects list (ceiling fixture, phone/camera) and the searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene and actions are plausible for an 'indoor_charades' domain, as installing a ceiling fixture could be a charades clue. The details are specific enough (e.g., 'white step ladder', 'rectangular fixture', 'wooden doors', 'framed artwork') to be useful. The only slight deduction is that 'charades' often implies a more theatrical or exaggerated performance, whereas this scene is quite practical. However, it's still a plausible scenario for a charades game.\"\n    }\n  ]\n}\n```"
+}

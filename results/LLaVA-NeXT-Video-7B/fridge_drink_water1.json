@@ -1,0 +1,52 @@
+{
+    "video_filename": "fridge_drink_water1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "kitchen appliances"
+                ],
+                "summary": "A man is in a kitchen, interacting with objects and drinking a beverage."
+            },
+            "visual": {
+                "summary": "A man is in a kitchen, drinking a beverage and interacting with objects.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "drinking a beverage",
+                            "holding a cup",
+                            "opening a box"
+                        ]
+                    },
+                    {
+                        "name": "kitchen appliances",
+                        "attributes": [
+                            "oven",
+                            "refrigerator",
+                            "sink"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "The man is holding a cup and opening a box."
+                    }
+                ]
+            },
+            "searchable_text": "A man in a kitchen drinks a beverage, interacts with objects, and opens a box."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 441.83,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.13
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_tNHezCYKQj0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a direct copy of the visual summary. While it provides a good overview, it lacks the detail and specificity that would be beneficial for embedding-based retrieval, such as mentioning specific vehicle types or actions beyond general 'moving' and 'overtaking'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the visual summary, scene_type, objects, and actions described. The audio cues are also consistent with a driving scenario. The searchable_text accurately reflects the visual summary. However, the 'objects' list includes generic attributes like 'color', 'model', 'size', 'position', 'density', 'type', 'height', which are not utilized in the 'actions' descriptions, leading to a slight disconnect."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway, daylight, cars, trucks, grass, trees, road markings, engine noise, wind) are highly plausible for an 'outdoor_dashcam' domain. The actions, such as lane changes and overtaking, are also typical and specific to this environment."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a direct copy of the visual summary. While it provides a good overview, it lacks the detail and specificity that would be beneficial for embedding-based retrieval, such as mentioning specific vehicle types or actions beyond general 'moving' and 'overtaking'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the visual summary, scene_type, objects, and actions described. The audio cues are also consistent with a driving scenario. The searchable_text accurately reflects the visual summary. However, the 'objects' list includes generic attributes like 'color', 'model', 'size', 'position', 'density', 'type', 'height', which are not utilized in the 'actions' descriptions, leading to a slight disconnect.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway, daylight, cars, trucks, grass, trees, road markings, engine noise, wind) are highly plausible for an 'outdoor_dashcam' domain. The actions, such as lane changes and overtaking, are also typical and specific to this environment.\"\n    }\n  ]\n}\n```"
+}

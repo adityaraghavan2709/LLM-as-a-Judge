@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "lying_on_floor1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a concise summary but lacks detail. It could be more descriptive to aid embedding-based retrieval, for example, by mentioning the actions or the presence of two distinct individuals."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, audio summary, and searchable text are highly consistent. The objects and their attributes are reflected in the actions. The domain 'indoor_charades' is plausible for the scene described, though the actions themselves are very basic and don't strongly suggest charades."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades'. While the scene is indoors and involves people, the described actions ('Person holding a bag enters the room', 'Person holding a cup enters the room', 'Fan in the background starts') are very generic and do not specifically suggest a charades game. The actions are too simple to be indicative of charades."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a concise summary but lacks detail. It could be more descriptive to aid embedding-based retrieval, for example, by mentioning the actions or the presence of two distinct individuals.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, audio summary, and searchable text are highly consistent. The objects and their attributes are reflected in the actions. The domain 'indoor_charades' is plausible for the scene described, though the actions themselves are very basic and don't strongly suggest charades.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene is indoors and involves people, the described actions ('Person holding a bag enters the room', 'Person holding a cup enters the room', 'Fan in the background starts') are very generic and do not specifically suggest a charades game. The actions are too simple to be indicative of charades.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sneezing9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and objects. It provides enough detail for effective embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' aligns with the scene type and actions. Objects mentioned in the 'objects' list are present in the 'searchable_text' and implied in the 'actions'. The 'searchable_text' accurately summarizes the visual information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene, objects, and actions are plausible for an 'indoor_charades' domain. The details are specific enough (e.g., 'red checkered shirt', 'plastic cup with red liquid', 'white curtain tied back') to be useful. The inclusion of a TV is also plausible for an indoor setting, though less directly related to charades itself. The 'night time outside' attribute for the window is a good detail."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and objects. It provides enough detail for effective embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' aligns with the scene type and actions. Objects mentioned in the 'objects' list are present in the 'searchable_text' and implied in the 'actions'. The 'searchable_text' accurately summarizes the visual information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene, objects, and actions are plausible for an 'indoor_charades' domain. The details are specific enough (e.g., 'red checkered shirt', 'plastic cup with red liquid', 'white curtain tied back') to be useful. The inclusion of a TV is also plausible for an indoor setting, though less directly related to charades itself. The 'night time outside' attribute for the window is a good detail.\"\n    }\n  ]\n}\n```"
+}

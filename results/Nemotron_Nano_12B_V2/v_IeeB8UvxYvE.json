@@ -1,0 +1,73 @@
+{
+    "video_filename": "v_IeeB8UvxYvE.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "wind",
+                    "distant sirens"
+                ],
+                "summary": "Ambient road sounds with emergency vehicle sirens approaching."
+            },
+            "visual": {
+                "summary": "A white sedan sustains severe front-end damage in a road accident, with emergency responders arriving at the scene.",
+                "scene_type": "Highway during daylight with overcast skies",
+                "objects": [
+                    {
+                        "name": "damaged sedan",
+                        "attributes": [
+                            "white",
+                            "front-end collision",
+                            "hood crumpled",
+                            "bumper detached"
+                        ]
+                    },
+                    {
+                        "name": "police officer",
+                        "attributes": [
+                            "dark uniform",
+                            "holding red tool"
+                        ]
+                    },
+                    {
+                        "name": "traffic signs",
+                        "attributes": [
+                            "speed limit 30",
+                            "construction warning"
+                        ]
+                    },
+                    {
+                        "name": "emergency vehicle",
+                        "attributes": [
+                            "white SUV with flashing lights"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "18:38:00",
+                        "description": "White sedan collides with road barrier, sustaining front-end damage."
+                    },
+                    {
+                        "timestamp": "18:38:20",
+                        "description": "Police officer approaches the accident site with red tool in hand."
+                    },
+                    {
+                        "timestamp": "18:38:45",
+                        "description": "Emergency vehicle arrives with flashing lights activated."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A white sedan crashes into a road barrier on a highway, sustaining significant front-end damage. A police officer approaches the scene with a red tool, while an emergency vehicle with flashing lights arrives shortly after. The accident occurs under overcast skies with visible traffic signs and construction warnings."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 11.41,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

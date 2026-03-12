@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_tEN_a4g0MwQ",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type as 'suburban road'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects and attributes are generally accurate. However, the timestamps in the 'actions' section do not correspond to the provided video frames, and the specific street sign 'Rathway Dr' is not clearly visible or identifiable in the frames. The speed fluctuations are also not precisely aligned with the timestamps provided in the actions."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "Most major visual elements are captured. The audio cues are reasonable for a dashcam recording. However, the temporal granularity of the actions could be improved, and some specific details like the street sign are not fully captured."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The timestamps provided in the 'actions' section are not accurate and do not align with the progression of the video frames. The video frames themselves have timestamps, but these are not utilized in the 'actions' descriptions. The temporal ordering of the actions is plausible, but the specific timing is incorrect."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the video content, including the date, time, location type, weather, speed range, and key visual elements. It is descriptive and useful for retrieval. However, it could be slightly improved by being more specific about the speed changes and the presence of the speed limit sign."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type as 'suburban road'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects and attributes are generally accurate. However, the timestamps in the 'actions' section do not correspond to the provided video frames, and the specific street sign 'Rathway Dr' is not clearly visible or identifiable in the frames. The speed fluctuations are also not precisely aligned with the timestamps provided in the actions.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"Most major visual elements are captured. The audio cues are reasonable for a dashcam recording. However, the temporal granularity of the actions could be improved, and some specific details like the street sign are not fully captured.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The timestamps provided in the 'actions' section are not accurate and do not align with the progression of the video frames. The video frames themselves have timestamps, but these are not utilized in the 'actions' descriptions. The temporal ordering of the actions is plausible, but the specific timing is incorrect.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the video content, including the date, time, location type, weather, speed range, and key visual elements. It is descriptive and useful for retrieval. However, it could be slightly improved by being more specific about the speed changes and the presence of the speed limit sign.\"\n    }\n  ]\n}\n```"
+}

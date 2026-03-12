@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_H97mnxMuD5E",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately summarizing the visual and audio elements. It includes key objects, actions, and scene context, making it highly suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the 'objects' and 'actions' if they were more granular."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions described. The audio cues and summary also fit the context of a vehicle in traffic. The searchable_text accurately reflects the content described in the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (ego vehicle, white pickup truck, man, specific car models like Toyota Sienna and Honda Accord, Tesla Model Y), actions (driver exiting, traffic moving slowly, passing), and scene details (multi-lane road, sunny day, traffic lights) are highly plausible and specific for an 'outdoor_dashcam' domain. The level of detail in object attributes (e.g., 'Toyota Sienna', 'floral shirt') adds to the plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately summarizing the visual and audio elements. It includes key objects, actions, and scene context, making it highly suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the 'objects' and 'actions' if they were more granular.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions described. The audio cues and summary also fit the context of a vehicle in traffic. The searchable_text accurately reflects the content described in the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (ego vehicle, white pickup truck, man, specific car models like Toyota Sienna and Honda Accord, Tesla Model Y), actions (driver exiting, traffic moving slowly, passing), and scene details (multi-lane road, sunny day, traffic lights) are highly plausible and specific for an 'outdoor_dashcam' domain. The level of detail in object attributes (e.g., 'Toyota Sienna', 'floral shirt') adds to the plausibility.\"\n    }\n  ]\n}\n```"
+}

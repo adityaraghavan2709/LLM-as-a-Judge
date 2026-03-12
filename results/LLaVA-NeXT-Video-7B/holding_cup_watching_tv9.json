@@ -1,0 +1,52 @@
+{
+    "video_filename": "holding_cup_watching_tv9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, indoor sounds"
+                ],
+                "summary": "A man drinking water in a room with a cluttered desk."
+            },
+            "visual": {
+                "summary": "A man drinking water in a room with a cluttered desk.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting, drinking, wearing a red shirt"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "clear, plastic, on a desk"
+                        ]
+                    },
+                    {
+                        "name": "desk",
+                        "attributes": [
+                            "cluttered, with papers and other items"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:000:00",
+                        "description": "A man drinking water from a bottle."
+                    }
+                ]
+            },
+            "searchable_text": "A man drinking water in a cluttered indoor room."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 529.54,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 9.0
+    }
+}

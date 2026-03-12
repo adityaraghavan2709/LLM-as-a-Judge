@@ -1,0 +1,10 @@
+{
+    "video_filename": "groceries_fridge7.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"A woman is cooking in a kitchen, with a stove and oven visible. She is wearing a grey hoodie and orange pants. She is stirring a pot on the stove and appears to be focused on her task.\"\n    },\n    \"visual\": {\n      \"summary\": \"A woman is cooking in a kitchen, with a stove and oven visible. She is wearing a grey hoodie and orange pants. She is stirring a pot on the stove and appears to be focused on her task.\",\n      \"scene_type\": \"Kitchen\",\n      \"objects\": [\n        {\n          \"name\": \"woman\",\n          \"attributes\": [\"wearing grey hoodie and orange pants\"]\n        },\n        {\n          \"name\": \"stove\",\n          \"attributes\": [\"visible\"]\n        },\n        {\n          \"name\": \"oven\",\n          \"attributes\": [\"visible\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"00:00:0\",\n          \"description\": \"The woman is stirring a pot on the stove.\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A woman in a grey hoodie and orange pants is cooking in a kitchen, stirring a pot on a stove, with a visible stove and oven.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 512.17,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.16
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_S3t7lIMmmPY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list, like the 'auto sales sign' or 'speed limit sign'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, scene type, objects, and actions are generally consistent. The searchable text accurately reflects the visual summary and actions. However, some attributes in the 'objects' list (e.g., 'turning left', 'crossing traffic' for the white sedan) are not explicitly detailed in the 'actions' list, though implied. The 'auto sales sign' and 'speed limit sign' are mentioned in objects but not explicitly in the searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (sedans, trucks, SUVs, traffic lights, signs, auto sales lot), and actions (turning, driving through intersection) are highly plausible for an 'outdoor_dashcam' domain. The details are specific and relevant to a driving scenario."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list, like the 'auto sales sign' or 'speed limit sign'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, scene type, objects, and actions are generally consistent. The searchable text accurately reflects the visual summary and actions. However, some attributes in the 'objects' list (e.g., 'turning left', 'crossing traffic' for the white sedan) are not explicitly detailed in the 'actions' list, though implied. The 'auto sales sign' and 'speed limit sign' are mentioned in objects but not explicitly in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (sedans, trucks, SUVs, traffic lights, signs, auto sales lot), and actions (turning, driving through intersection) are highly plausible for an 'outdoor_dashcam' domain. The details are specific and relevant to a driving scenario.\"\n    }\n  ]\n}\n```"
+}

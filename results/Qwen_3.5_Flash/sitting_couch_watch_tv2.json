@@ -1,0 +1,117 @@
+{
+    "video_filename": "sitting_couch_watch_tv2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "ambient room noise",
+                    "television sound"
+                ],
+                "summary": "The video likely contains ambient sounds of a room, possibly with a television playing in the background, but no distinct speech or music is indicated."
+            },
+            "visual": {
+                "summary": "A young man is sitting on a couch in a cluttered room, drinking from a glass, then puts it down, picks up a pillow, and stands up.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "clear",
+                            "drinking"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "blue",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "coffee table",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "on",
+                            "displaying image"
+                        ]
+                    },
+                    {
+                        "name": "poster",
+                        "attributes": [
+                            "Jimi Hendrix",
+                            "wall"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "fan",
+                        "attributes": [
+                            "standing",
+                            "white"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is sitting on a couch holding a glass."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man drinks from the glass."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The man puts the glass down on the table."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The man reaches for a pillow on the couch."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The man picks up the pillow and stands up."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "The man stands holding the pillow."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A young man sitting on a beige couch in a cluttered living room drinks from a glass, places it on a coffee table covered in dishes, picks up a blue and white pillow, and stands up holding it while looking towards a television."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 106.02,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

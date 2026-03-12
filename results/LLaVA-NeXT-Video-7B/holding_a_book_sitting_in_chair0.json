@@ -1,0 +1,61 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, indoor sounds"
+                ],
+                "summary": "Two girls playing a game of charades in a room."
+            },
+            "visual": {
+                "summary": "Two girls playing a game of charades in a room, with one girl opening a box and the other holding a cup.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "girls",
+                        "attributes": [
+                            "young",
+                            "playing game",
+                            "charades",
+                            "indoor"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "opening",
+                            "gift box"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "held by girl",
+                            "drinking"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Girl opens a box."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Girl holds a cup."
+                    }
+                ]
+            },
+            "searchable_text": "Two girls playing a game of charades in an indoor setting, with one girl opening a box and the other holding a cup."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 41.24,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

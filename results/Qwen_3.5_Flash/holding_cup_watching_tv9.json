@@ -1,0 +1,119 @@
+{
+    "video_filename": "holding_cup_watching_tv9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A man in a red shirt sits in a room, drinks water from a glass, wipes a dresser with a towel, and drinks again.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red shirt",
+                            "bearded"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "clear",
+                            "holding water"
+                        ]
+                    },
+                    {
+                        "name": "towel",
+                        "attributes": [
+                            "white",
+                            "green trim"
+                        ]
+                    },
+                    {
+                        "name": "dresser",
+                        "attributes": [
+                            "wooden",
+                            "brown"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on",
+                            "displaying image"
+                        ]
+                    },
+                    {
+                        "name": "computer",
+                        "attributes": [
+                            "monitor",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "black",
+                            "office chair"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "floor lamp",
+                            "black"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "plastic",
+                            "on dresser"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man sits in a chair looking towards a TV."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "The man reaches for a glass of water on the dresser."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man drinks from the glass."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The man lowers the glass."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The man wipes the dresser with a towel."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man drinks from the glass again."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "The man places the glass back on the dresser."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man with a beard wearing a red t-shirt is sitting in a bedroom. He reaches for a glass of water on a wooden dresser, drinks from it, and then lowers it. He then picks up a white towel with green trim and wipes the surface of the dresser near a TV. After wiping, he drinks from the glass again and places it back on the dresser. The room contains a computer desk, a black office chair, a floor lamp, and clothes hanging on the wall."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 18.9,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

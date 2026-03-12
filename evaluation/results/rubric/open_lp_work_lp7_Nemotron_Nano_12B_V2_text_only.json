@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is comprehensive and descriptive, summarizing the key visual and audio elements. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by mentioning the specific actions like 'adjusting treadmill speed' or 'typing on laptop'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio summary aligns with the audio cues. The visual summary and scene type match the objects and actions described. The searchable text reflects the visual and audio information. The only minor inconsistency is the action 'Person holds a water bottle while seated on the treadmill' which is not explicitly supported by the objects list (water bottle is 'held in hand' but not explicitly 'seated on treadmill'). Also, the transcript is 'None' while audio cues and summary suggest an indoor exercise environment."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is a bit of a mismatch with the content, which describes a realistic home gym scenario. However, if 'charades' implies acting out a scenario, then the detailed description of actions and objects in a plausible setting makes sense. The objects (treadmill, laptop, water bottle) and actions (exercising, using laptop, adjusting settings) are highly plausible for a home gym environment. The audio cues also fit this scenario."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is comprehensive and descriptive, summarizing the key visual and audio elements. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by mentioning the specific actions like 'adjusting treadmill speed' or 'typing on laptop'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio summary aligns with the audio cues. The visual summary and scene type match the objects and actions described. The searchable text reflects the visual and audio information. The only minor inconsistency is the action 'Person holds a water bottle while seated on the treadmill' which is not explicitly supported by the objects list (water bottle is 'held in hand' but not explicitly 'seated on treadmill'). Also, the transcript is 'None' while audio cues and summary suggest an indoor exercise environment.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is a bit of a mismatch with the content, which describes a realistic home gym scenario. However, if 'charades' implies acting out a scenario, then the detailed description of actions and objects in a plausible setting makes sense. The objects (treadmill, laptop, water bottle) and actions (exercising, using laptop, adjusting settings) are highly plausible for a home gym environment. The audio cues also fit this scenario.\"\n    }\n  ]\n}\n```"
+}

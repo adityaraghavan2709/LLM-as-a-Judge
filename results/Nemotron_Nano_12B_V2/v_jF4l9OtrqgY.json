@@ -1,0 +1,77 @@
+{
+    "video_filename": "v_jF4l9OtrqgY.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues present in the dashcam footage."
+            },
+            "visual": {
+                "summary": "A rainy drive on a multi-lane highway with heavy traffic, construction zones marked by orange cones, and overcast skies. Vehicles include trucks, cars, and a blue vehicle from which the footage is captured.",
+                "scene_type": "highway during rain",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedans",
+                            "SUVs",
+                            "trucks"
+                        ]
+                    },
+                    {
+                        "name": "orange_cones",
+                        "attributes": [
+                            "construction markers",
+                            "striped"
+                        ]
+                    },
+                    {
+                        "name": "traffic_signs",
+                        "attributes": [
+                            "green highway signs",
+                            "speed limit signs"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "dense foliage",
+                            "roadside vegetation"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle begins driving on a wet highway with reduced visibility due to rain."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Braking action observed as traffic slows near construction zones."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Passing a truck on the left lane with consistent speed."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Approaching a green highway sign indicating Exit 400 for Michigan City."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Slowing down further as traffic density increases in the right lane."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a rainy drive on a multi-lane highway with heavy traffic and construction zones marked by orange cones. The footage shows a blue vehicle navigating through wet road conditions, passing trucks, and approaching green highway signs. Overcast skies and dense roadside trees frame the scene, with traffic slowing near construction areas. The timestamp indicates the event occurred on June 18, 2025, at 3:58 PM."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 17.94,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,62 @@
+{
+    "video_filename": "snuggling_blanket_bed7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A man is sitting on a couch, drinking coffee, and talking to someone on the phone."
+            },
+            "visual": {
+                "summary": "A man is sitting on a couch, drinking coffee, and talking to someone on the phone.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "on couch",
+                            "drinking coffee",
+                            "talking on phone"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "on couch",
+                            "drinking coffee"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "on phone"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man starts drinking coffee"
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Man starts talking on phone"
+                    }
+                ]
+            },
+            "searchable_text": "A man drinking coffee and talking on the phone in a living room."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 39.37,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

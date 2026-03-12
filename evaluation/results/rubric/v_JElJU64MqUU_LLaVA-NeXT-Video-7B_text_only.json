@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_JElJU64MqUU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure generally follows the schema. However, 'audio_cues' is expected to be a list of strings, but it's provided as a placeholder string 'list of environmental sounds'. Similarly, 'audio.summary' is a placeholder string. The 'timestamp' in actions is also a placeholder 'MM:SS' instead of a valid time format."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very generic ('A bustling parking lot scene with various vehicles and people.') and lacks specific details that would be useful for embedding-based retrieval. It doesn't incorporate the specific object types or actions mentioned in the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary mentions 'multiple cars and a few pedestrians', which aligns with the objects listed. The action description also aligns with the scene. However, the audio transcript is 'None', which is inconsistent with a busy parking lot that would likely have some ambient noise or activity. The placeholder values for audio summary and timestamps also indicate a lack of full internal consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the scene described ('busy parking lot', 'cars', 'pedestrians') is highly plausible for this domain. The attributes listed for cars and pedestrians are also relevant and specific to a dashcam perspective (e.g., license plate, direction, purpose)."
+    }
+  ],
+  "average_score": 3.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure generally follows the schema. However, 'audio_cues' is expected to be a list of strings, but it's provided as a placeholder string 'list of environmental sounds'. Similarly, 'audio.summary' is a placeholder string. The 'timestamp' in actions is also a placeholder 'MM:SS' instead of a valid time format.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very generic ('A bustling parking lot scene with various vehicles and people.') and lacks specific details that would be useful for embedding-based retrieval. It doesn't incorporate the specific object types or actions mentioned in the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary mentions 'multiple cars and a few pedestrians', which aligns with the objects listed. The action description also aligns with the scene. However, the audio transcript is 'None', which is inconsistent with a busy parking lot that would likely have some ambient noise or activity. The placeholder values for audio summary and timestamps also indicate a lack of full internal consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the scene described ('busy parking lot', 'cars', 'pedestrians') is highly plausible for this domain. The attributes listed for cars and pedestrians are also relevant and specific to a dashcam perspective (e.g., license plate, direction, purpose).\"\n    }\n  ]\n}\n```"
+}

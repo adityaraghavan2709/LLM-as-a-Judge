@@ -1,0 +1,93 @@
+{
+    "video_filename": "open_lp_work_lp9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man sitting on steps indoors prepares a small lap desk, opens a laptop, and begins to use it.",
+                "scene_type": "indoor room with green walls",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "bald",
+                            "wearing plaid shirt"
+                        ]
+                    },
+                    {
+                        "name": "pink pillow",
+                        "attributes": [
+                            "patterned",
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "small black table",
+                        "attributes": [
+                            "folding",
+                            "lap desk"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "Dell logo",
+                            "closed then open"
+                        ]
+                    },
+                    {
+                        "name": "checkered cloth",
+                        "attributes": [
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "green wall",
+                        "attributes": [
+                            "background"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man sits on steps holding a pink patterned pillow."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man adjusts a checkered cloth on a small black folding table."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The man picks up a closed black laptop."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man opens the laptop lid."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man places the open laptop on the table."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man begins typing or using the laptop."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man sitting on indoor steps holding a pink pillow, then arranging a cloth on a small black lap desk, picking up a closed laptop, opening it, and placing it on the desk to use."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.04,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

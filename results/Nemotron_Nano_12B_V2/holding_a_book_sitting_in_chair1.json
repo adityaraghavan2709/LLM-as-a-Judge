@@ -1,0 +1,72 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or dialogue present."
+            },
+            "visual": {
+                "summary": "A person in an office workspace interacts with a computer setup, adjusting headphones and typing.",
+                "scene_type": "Office workspace",
+                "objects": [
+                    {
+                        "name": "Monitors",
+                        "attributes": [
+                            "multiple",
+                            "displaying colorful interfaces"
+                        ]
+                    },
+                    {
+                        "name": "Office chair",
+                        "attributes": [
+                            "black",
+                            "adjustable"
+                        ]
+                    },
+                    {
+                        "name": "Desk",
+                        "attributes": [
+                            "wooden",
+                            "cluttered with papers"
+                        ]
+                    },
+                    {
+                        "name": "Bulletin board",
+                        "attributes": [
+                            "paper notes",
+                            "orange sticky notes"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits in office chair facing three monitors."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person places headphones over ears."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person adjusts headphones and begins typing on keyboard."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person pauses typing and looks at screen."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a black t-shirt and cap sits in an office chair at a desk with three monitors displaying colorful interfaces. They put on headphones, adjust them, and begin typing on a keyboard. The workspace includes a wooden desk cluttered with papers and a bulletin board with notes. The environment suggests a focus on computer-based tasks."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.15,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

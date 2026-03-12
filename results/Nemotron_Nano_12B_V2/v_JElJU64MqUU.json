@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_JElJU64MqUU.mkv",
+    "inference_output": "",
+    "json_valid": false,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 18.0,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

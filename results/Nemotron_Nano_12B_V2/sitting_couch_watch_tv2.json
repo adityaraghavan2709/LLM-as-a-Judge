@@ -1,0 +1,100 @@
+{
+    "video_filename": "sitting_couch_watch_tv2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "TV noise",
+                    "clinking objects"
+                ],
+                "summary": "Ambient sounds of a TV and minor object interactions."
+            },
+            "visual": {
+                "summary": "A man in a cluttered living room drinks from a glass, adjusts pillows, and moves around the couch.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "L-shaped"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "cluttered",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "dark wood",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on",
+                            "displaying content"
+                        ]
+                    },
+                    {
+                        "name": "pillows",
+                        "attributes": [
+                            "white",
+                            "blue"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "held by man",
+                            "contains liquid"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man sits on couch holding a glass."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Man drinks from the glass."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Man stands up from the couch."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Man adjusts and moves pillows on the couch."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Man places pillows on the couch and walks away."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a beige t-shirt and dark pants sits on a beige couch in a cluttered living room. He drinks from a glass, stands up, adjusts white and blue pillows on the couch, and then walks away. The room contains a wooden coffee table with various items, a laptop on a desk, a dark wood bookshelf filled with books, and a TV displaying content in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.88,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

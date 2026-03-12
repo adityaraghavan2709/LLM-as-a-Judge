@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "open_lp_work_lp9",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type 'Office or Study' is plausible given the presence of a laptop and a person working."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 2,
+      "reasoning": "The visual summary and object descriptions are too generic and do not accurately reflect the specific details in the frames. The frames show a man sitting on steps with a portable laptop table, not in an office or study. There is no 'other_person' visible in the frames. The actions described are not depicted."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 1,
+      "reasoning": "The summary and actions are completely inaccurate and do not describe what is happening in the video. The presence of the portable table and the man sitting on steps is missed. The audio cues are also speculative and not directly supported by the visual content."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided for actions are not relevant as the described actions do not occur in the video. The temporal ordering is therefore incorrect."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the top-level keys and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The searchable text is highly inaccurate and misleading, describing a scenario that is not present in the video. It fails to capture any relevant visual information."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type 'Office or Study' is plausible given the presence of a laptop and a person working.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 2,\n      \"reasoning\": \"The visual summary and object descriptions are too generic and do not accurately reflect the specific details in the frames. The frames show a man sitting on steps with a portable laptop table, not in an office or study. There is no 'other_person' visible in the frames. The actions described are not depicted.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 1,\n      \"reasoning\": \"The summary and actions are completely inaccurate and do not describe what is happening in the video. The presence of the portable table and the man sitting on steps is missed. The audio cues are also speculative and not directly supported by the visual content.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided for actions are not relevant as the described actions do not occur in the video. The temporal ordering is therefore incorrect.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the top-level keys and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The searchable text is highly inaccurate and misleading, describing a scenario that is not present in the video. It fails to capture any relevant visual information.\"\n    }\n  ]\n}\n```"
+}

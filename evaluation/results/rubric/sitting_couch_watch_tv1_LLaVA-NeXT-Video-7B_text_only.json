@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sitting_couch_watch_tv1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only appear once at the top level."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The 'searchable_text' is decent but could be more descriptive. It mentions 'friends' and 'relaxed atmosphere' which are not explicitly detailed in the visual or audio summaries. The duplicated 'searchable_text' field also dilutes its quality."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are some inconsistencies. The audio transcript is 'None' but the audio summary mentions 'conversation' and 'laughter'. The actions are also somewhat contradictory: 'start playing' is at 0:00:0, but 'sit down to play' is at 0:0:30. The remote control is listed as 'held by man' but the action 'Man and woman start playing a video game together' implies both are interacting with the game, potentially using the remote."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades', but the content describes playing a video game. While charades can be played indoors, playing a video game is not typically considered charades. The details of the video game setup (man, woman, TV, remote, cups) are plausible for a living room setting, but the domain mismatch is a significant issue."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only appear once at the top level.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The 'searchable_text' is decent but could be more descriptive. It mentions 'friends' and 'relaxed atmosphere' which are not explicitly detailed in the visual or audio summaries. The duplicated 'searchable_text' field also dilutes its quality.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are some inconsistencies. The audio transcript is 'None' but the audio summary mentions 'conversation' and 'laughter'. The actions are also somewhat contradictory: 'start playing' is at 0:00:0, but 'sit down to play' is at 0:0:30. The remote control is listed as 'held by man' but the action 'Man and woman start playing a video game together' implies both are interacting with the game, potentially using the remote.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades', but the content describes playing a video game. While charades can be played indoors, playing a video game is not typically considered charades. The details of the video game setup (man, woman, TV, remote, cups) are plausible for a living room setting, but the domain mismatch is a significant issue.\"\n    }\n  ]\n}\n```"
+}

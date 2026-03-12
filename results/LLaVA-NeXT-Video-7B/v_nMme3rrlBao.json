@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_nMme3rrlBao.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horns\", \"engine revving\", \"tire noise\"],\n      \"summary\": \"A car is driving down a street with a few other vehicles, and there are some sounds of horns and engines.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car is driving down a street with a few other vehicles, and there are some sounds of horns and engines.\",\n      \"scene_type\": \"Street\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: unknown\", \"model: unknown\"]\n        },\n        {\n          \"name\": \"other_vehicles\",\n          \"attributes\": [\"color: unknown\", \"make: unknown\", \"model: unknown\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"A car is driving down a street with a few other vehicles, and there are some sounds of horns and engines.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A car is driving down a street with a few other vehicles, and there are some sounds of horns and engines.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 28.68,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

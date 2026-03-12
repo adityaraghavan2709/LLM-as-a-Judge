@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "open_lp_work_lp9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately summarizes the visual content. It includes details about the person, their attire, the objects, and the actions, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary aligns with the objects and actions. The searchable_text accurately reflects the visual summary and the detailed actions. The objects mentioned in the 'objects' list are present in the 'actions' descriptions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible. The described scene of a person interacting with a laptop on steps is a reasonable scenario. However, the 'charades' aspect isn't explicitly demonstrated by the actions (e.g., acting out something specific), making it slightly less specific to the domain than it could be. The 'green walls' and 'concrete steps' add good specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately summarizes the visual content. It includes details about the person, their attire, the objects, and the actions, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary aligns with the objects and actions. The searchable_text accurately reflects the visual summary and the detailed actions. The objects mentioned in the 'objects' list are present in the 'actions' descriptions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible. The described scene of a person interacting with a laptop on steps is a reasonable scenario. However, the 'charades' aspect isn't explicitly demonstrated by the actions (e.g., acting out something specific), making it slightly less specific to the domain than it could be. The 'green walls' and 'concrete steps' add good specificity.\"\n    }\n  ]\n}\n```"
+}

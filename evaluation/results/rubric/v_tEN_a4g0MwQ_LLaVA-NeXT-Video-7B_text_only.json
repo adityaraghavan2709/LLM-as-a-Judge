@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_tEN_a4g0MwQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is not valid. The 'actions' field is missing the object key and the 'timestamp' and 'description' are not properly formatted as key-value pairs within an object. The 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and should contain actual data or be removed if not applicable. The 'scene_type' 'Highway at daytime' contradicts the 'visual.summary' which describes a street."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text is very generic and lacks specific details that would be useful for embedding-based retrieval. It simply repeats the visual summary without adding any further context or keywords."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 1,
+      "reasoning": "There are significant inconsistencies. The 'scene_type' is 'Highway at daytime' while the 'visual.summary' and 'searchable_text' describe 'a street'. The 'actions' field is malformed and its description is identical to the visual summary, suggesting a lack of distinct action identification. The 'audio_cues' and 'summary' fields are placeholders."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam'. While a car driving on a street is plausible, the details are very generic. The 'scene_type' being 'Highway at daytime' is somewhat plausible for a dashcam, but the contradiction with the summary makes it less so. The object attributes ('color: white', 'make: Toyota', 'model: Camry') are specific and plausible."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is not valid. The 'actions' field is missing the object key and the 'timestamp' and 'description' are not properly formatted as key-value pairs within an object. The 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and should contain actual data or be removed if not applicable. The 'scene_type' 'Highway at daytime' contradicts the 'visual.summary' which describes a street.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text is very generic and lacks specific details that would be useful for embedding-based retrieval. It simply repeats the visual summary without adding any further context or keywords.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 1,\n      \"reasoning\": \"There are significant inconsistencies. The 'scene_type' is 'Highway at daytime' while the 'visual.summary' and 'searchable_text' describe 'a street'. The 'actions' field is malformed and its description is identical to the visual summary, suggesting a lack of distinct action identification. The 'audio_cues' and 'summary' fields are placeholders.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. While a car driving on a street is plausible, the details are very generic. The 'scene_type' being 'Highway at daytime' is somewhat plausible for a dashcam, but the contradiction with the summary makes it less so. The object attributes ('color: white', 'make: Toyota', 'model: Camry') are specific and plausible.\"\n    }\n  ]\n}\n```"
+}

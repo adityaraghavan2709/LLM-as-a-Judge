@@ -1,0 +1,136 @@
+{
+    "video_filename": "v_KuEmsbCgepM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "wind noise"
+                ],
+                "summary": "The audio consists of ambient traffic sounds and wind noise typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A dashcam video showing a car driving through an intersection, under an overpass, and then stopping at a traffic light at Burbank Blvd.",
+                "scene_type": "City street intersection and underpass",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "turning left"
+                        ]
+                    },
+                    {
+                        "name": "blue sedan",
+                        "attributes": [
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "silver SUV",
+                        "attributes": [
+                            "parked on right"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "parked on right"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "yellow",
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete structure"
+                        ]
+                    },
+                    {
+                        "name": "street sign",
+                        "attributes": [
+                            "Burbank Bl"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Car approaches intersection with white SUV ahead."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Car drives under overpass."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Car drives down street with parked cars on right."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Car approaches intersection at Burbank Blvd."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Car is stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "Car remains stopped at intersection."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Car remains stopped at intersection."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving through a city intersection, passing under an overpass, and stopping at a traffic light at Burbank Blvd. The video shows various vehicles including a white SUV, a blue sedan, and parked cars. The traffic light changes from green to yellow to red. The weather is sunny and clear."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 443.25,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

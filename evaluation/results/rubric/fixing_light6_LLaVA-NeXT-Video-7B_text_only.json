@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fixing_light6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The output is mostly compliant. The 'index' field is present but not a required field in the schema description. The 'audio_cues' field contains a placeholder string instead of actual cues."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a decent summary but lacks detail. It could be more descriptive by including the presence of the ladder and the specific action of 'fixing a light fixture' more explicitly. It's a bit too generic."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, audio summary, and searchable text are largely consistent. The objects and their attributes align with the actions described. However, the audio transcript is 'None' which is inconsistent with the presence of audio cues and a summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a man fixing a light fixture while a woman stands nearby is plausible for charades, as it's a recognizable action. The details are specific enough to be acted out."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The output is mostly compliant. The 'index' field is present but not a required field in the schema description. The 'audio_cues' field contains a placeholder string instead of actual cues.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a decent summary but lacks detail. It could be more descriptive by including the presence of the ladder and the specific action of 'fixing a light fixture' more explicitly. It's a bit too generic.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, audio summary, and searchable text are largely consistent. The objects and their attributes align with the actions described. However, the audio transcript is 'None' which is inconsistent with the presence of audio cues and a summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a man fixing a light fixture while a woman stands nearby is plausible for charades, as it's a recognizable action. The details are specific enough to be acted out.\"\n    }\n  ]\n}\n```"
+}

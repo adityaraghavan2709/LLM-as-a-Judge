@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_ta9eY81UV10.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horns\", \"engine revving\", \"tire noise\"],\n      \"summary\": \"A car is driving down a road with other cars and a motorcycle, and the sound of the engine and horns can be heard.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car is driving down a road with other cars and a motorcycle, and the sound of the engine and horns can be heard.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: BMW\", \"model: 3 series\", \"license plate: None\"]\n        },\n        {\n          \"name\": \"motorcycle\",\n          \"attributes\": [\"color: black\", \"make: Harley Davidson\", \"model: None\", \"license plate: None\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"00:00:0\",\n          \"description\": \"A car is driving down a road with other cars and a motorcycle, and the sound of the engine and horns can be heard.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A car is driving down a road with other cars and a motorcycle, and the sound of the engine and horns can be heard.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 45.12,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately reflects the content described in the visual summary and objects. It's good for retrieval, but could potentially be more detailed by incorporating specific actions or attributes if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' aligns with the scene type 'Indoor' and the actions described. The objects mentioned (girls, box, cup) are present in the visual summary and actions. The searchable_text accurately summarizes all these elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario (two girls playing charades indoors, one opening a box, the other holding a cup) is highly plausible for the 'indoor_charades' domain. The objects and actions are specific and relevant to the game."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately reflects the content described in the visual summary and objects. It's good for retrieval, but could potentially be more detailed by incorporating specific actions or attributes if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' aligns with the scene type 'Indoor' and the actions described. The objects mentioned (girls, box, cup) are present in the visual summary and actions. The searchable_text accurately summarizes all these elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario (two girls playing charades indoors, one opening a box, the other holding a cup) is highly plausible for the 'indoor_charades' domain. The objects and actions are specific and relevant to the game.\"\n    }\n  ]\n}\n```"
+}

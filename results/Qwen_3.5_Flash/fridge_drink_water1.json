@@ -1,0 +1,128 @@
+{
+    "video_filename": "fridge_drink_water1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "fridge door opening",
+                    "fridge door closing",
+                    "drinking sound",
+                    "footsteps"
+                ],
+                "summary": "The audio likely consists of ambient kitchen noises, the sound of the refrigerator door opening and closing, and the sound of the person drinking from a glass."
+            },
+            "visual": {
+                "summary": "A man enters a kitchen, retrieves a cup from the refrigerator, drinks from it, and then returns the cup to the fridge before leaving.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "magnets",
+                            "papers attached"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "clear",
+                            "glass"
+                        ]
+                    },
+                    {
+                        "name": "microwave",
+                        "attributes": [
+                            "black"
+                        ]
+                    },
+                    {
+                        "name": "sink",
+                        "attributes": [
+                            "stainless steel"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "white",
+                            "wood"
+                        ]
+                    },
+                    {
+                        "name": "dishes",
+                        "attributes": [
+                            "in sink"
+                        ]
+                    },
+                    {
+                        "name": "dish soap",
+                        "attributes": [
+                            "bottle"
+                        ]
+                    },
+                    {
+                        "name": "paper towels",
+                        "attributes": [
+                            "roll"
+                        ]
+                    },
+                    {
+                        "name": "box of crackers",
+                        "attributes": [
+                            "green",
+                            "on counter"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "A man walks into the kitchen from the right side."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man reaches into the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The man closes the refrigerator door holding a clear cup."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The man drinks from the cup."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man looks around the kitchen while holding the cup."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man takes another sip from the cup."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man opens the refrigerator door again."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man places the cup back inside and walks away to the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a man in a kitchen. He walks in, opens the fridge, takes out a cup, drinks from it, looks around, drinks again, puts the cup back in the fridge, and walks away. The kitchen has white cabinets, a white fridge with magnets, a black microwave, and a sink with dishes."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 18.74,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

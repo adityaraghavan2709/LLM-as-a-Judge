@@ -1,0 +1,102 @@
+{
+    "video_filename": "sitting_couch_watch_tv3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio is provided for analysis."
+            },
+            "visual": {
+                "summary": "A young man in a grey t-shirt is in a cluttered living room, where he picks up a book from a coffee table, sits on the couch, and wraps himself in a blanket.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "dark wood",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white cover"
+                        ]
+                    },
+                    {
+                        "name": "blanket",
+                        "attributes": [
+                            "Snoopy pattern",
+                            "colorful"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "tall",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "bottles",
+                        "attributes": [
+                            "plastic",
+                            "various"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man in a grey shirt stands by a cluttered coffee table, looking down at items on it."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man picks up a book from the table and examines it."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man sits down on the beige couch next to the table."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man reaches for a blanket lying on the couch."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "He pulls the blanket over his legs and body."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The man settles back into the couch, holding the book and blanket, appearing relaxed."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a young man in a grey t-shirt inside a cluttered living room. He starts by standing at a coffee table covered in various items like bottles and boxes. He picks up a book, looks at it briefly, and then sits down on a beige couch. After sitting, he grabs a colorful blanket with a Snoopy design, pulls it over himself, and settles back into a relaxed position, holding the book."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.59,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

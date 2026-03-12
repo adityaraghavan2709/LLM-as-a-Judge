@@ -1,0 +1,128 @@
+{
+    "video_filename": "v_TWEU1DXK94o.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "A dashcam view captures a vehicle waiting at a red light for cross traffic, including a garbage truck and tanker truck, before proceeding through a green light and driving down a multi-lane road.",
+                "scene_type": "Multi-lane road intersection, sunny day",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "silver hood",
+                            "moving",
+                            "stopped"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "turning left",
+                            "crossing traffic"
+                        ]
+                    },
+                    {
+                        "name": "garbage truck",
+                        "attributes": [
+                            "green and white",
+                            "Mid Valley Disposal",
+                            "turning left"
+                        ]
+                    },
+                    {
+                        "name": "tanker truck",
+                        "attributes": [
+                            "yellow and white",
+                            "Central State Sanitation",
+                            "turning left"
+                        ]
+                    },
+                    {
+                        "name": "blue SUV",
+                        "attributes": [
+                            "turning right"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "turning right"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "driving in opposite lane"
+                        ]
+                    },
+                    {
+                        "name": "yellow semi-truck",
+                        "attributes": [
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "palm trees",
+                        "attributes": [
+                            "lining the road"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "02:17:34",
+                        "description": "Ego vehicle is stopped at a red light as a white sedan turns left across the intersection."
+                    },
+                    {
+                        "timestamp": "02:17:40",
+                        "description": "A green and white garbage truck turns left across the ego vehicle's path."
+                    },
+                    {
+                        "timestamp": "02:17:42",
+                        "description": "A yellow and white tanker truck follows the garbage truck, turning left across the intersection."
+                    },
+                    {
+                        "timestamp": "02:17:47",
+                        "description": "The traffic light turns green. A blue SUV turns right from the cross street."
+                    },
+                    {
+                        "timestamp": "02:17:50",
+                        "description": "A black SUV turns right from the cross street as the ego vehicle begins to move."
+                    },
+                    {
+                        "timestamp": "02:17:55",
+                        "description": "The ego vehicle accelerates through the intersection."
+                    },
+                    {
+                        "timestamp": "02:18:00",
+                        "description": "The ego vehicle drives down the road, passing a red SUV in the oncoming lane."
+                    },
+                    {
+                        "timestamp": "02:18:10",
+                        "description": "The ego vehicle approaches a second intersection where a yellow semi-truck is crossing from right to left."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle stopped at a red light at a wide intersection on a sunny day. The driver waits for a white sedan, a green garbage truck, and a yellow tanker truck to cross the intersection. Once the cross traffic clears, the light turns green, and the vehicle proceeds through the intersection, accelerating down the road. The vehicle passes a blue SUV and a black SUV turning right from the cross street. Continuing down the road, the vehicle passes a red SUV in the opposite lane and approaches a second intersection where a yellow semi-truck is crossing."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 27.1,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

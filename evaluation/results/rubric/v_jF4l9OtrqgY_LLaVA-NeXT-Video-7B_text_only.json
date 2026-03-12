@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_jF4l9OtrqgY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure generally follows the schema. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the 'summary' field under 'audio' is also a placeholder string 'string'. The timestamps in 'actions' are not consistently formatted (e.g., '000:00:00', '000:0:0', '000:0')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is good, providing a descriptive summary of the visual scene. It includes details about the weather, road type, and the types and colors of vehicles. It could be slightly improved by mentioning the construction zone explicitly, which is present in the visual summary but not directly in the searchable text."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are some inconsistencies. The visual summary mentions a 'car driving on the right side of the road, a truck on the left side, and a red car in the middle', which is reflected in the searchable text. However, the 'actions' descriptions are very generic and don't fully align with the specific object details provided (e.g., 'A car driving on the right side of the road' is less specific than the blue Toyota Camry details). The timestamps in the actions are also inconsistently formatted. The domain is 'outdoor_dashcam' but the scene type is 'Highway at night', which is plausible, but the visual summary mentions 'rainy' which is not reflected in the scene type. The 'audio_cues' and 'audio.summary' are placeholders."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'outdoor_dashcam' is well-represented. The described scene of a highway with multiple vehicles, including a construction zone, is highly plausible for dashcam footage. The details about vehicle types, colors, speeds, and lanes are specific and realistic for this domain."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure generally follows the schema. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of actual cues, and the 'summary' field under 'audio' is also a placeholder string 'string'. The timestamps in 'actions' are not consistently formatted (e.g., '000:00:00', '000:0:0', '000:0').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is good, providing a descriptive summary of the visual scene. It includes details about the weather, road type, and the types and colors of vehicles. It could be slightly improved by mentioning the construction zone explicitly, which is present in the visual summary but not directly in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are some inconsistencies. The visual summary mentions a 'car driving on the right side of the road, a truck on the left side, and a red car in the middle', which is reflected in the searchable text. However, the 'actions' descriptions are very generic and don't fully align with the specific object details provided (e.g., 'A car driving on the right side of the road' is less specific than the blue Toyota Camry details). The timestamps in the actions are also inconsistently formatted. The domain is 'outdoor_dashcam' but the scene type is 'Highway at night', which is plausible, but the visual summary mentions 'rainy' which is not reflected in the scene type. The 'audio_cues' and 'audio.summary' are placeholders.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is well-represented. The described scene of a highway with multiple vehicles, including a construction zone, is highly plausible for dashcam footage. The details about vehicle types, colors, speeds, and lanes are specific and realistic for this domain.\"\n    }\n  ]\n}\n```"
+}

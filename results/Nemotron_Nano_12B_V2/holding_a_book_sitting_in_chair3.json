@@ -1,0 +1,90 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "pages turning",
+                    "pen clicking",
+                    "sweeping sound"
+                ],
+                "summary": "Person reads aloud, reacts to content, then cleans up."
+            },
+            "visual": {
+                "summary": "A person in a leopard print outfit reads a book in a kitchen, reacts dramatically, then stands to sweep the floor.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "open",
+                            "large pages"
+                        ]
+                    },
+                    {
+                        "name": "red object",
+                        "attributes": [
+                            "long",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "black metal",
+                            "wooden seat"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "wooden",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "with burners"
+                        ]
+                    },
+                    {
+                        "name": "floor",
+                        "attributes": [
+                            "tile",
+                            "dirty"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Sits on chair, opens book, begins reading"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Pauses reading, covers mouth with hand, looks surprised"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Stands up abruptly, grabs red object from table"
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Begins sweeping floor with red object"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman in a leopard print onesie sits in a kitchen reading a large book. She reacts dramatically to the content, covering her mouth, then stands up and uses a red object to sweep the floor. The kitchen has a white stove, wooden table, and tile flooring with scattered items."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.2,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

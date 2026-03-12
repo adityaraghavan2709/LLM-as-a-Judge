@@ -1,0 +1,50 @@
+{
+    "video_filename": "lying_on_floor0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "footsteps",
+                    "door opening"
+                ],
+                "summary": "A man is opening a box in a room with a door open."
+            },
+            "visual": {
+                "summary": "A man is opening a box in a room with a door open.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "standing",
+                            "holding box"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "opening",
+                            "being held"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man opens a box."
+                    }
+                ]
+            },
+            "searchable_text": "A man opens a box in a room with a door open."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 445.3,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 8.97
+    }
+}

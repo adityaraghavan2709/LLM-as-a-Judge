@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "holding_a_book_sitting_in_chair6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main action and setting. It could be slightly improved by mentioning the 'young man' and the 'kitchen' explicitly, as these are key elements. The addition of the shirt color is a nice detail."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. The actions describe the process of reading a book, which aligns with the summary and searchable text. The objects listed are plausible for a kitchen. The only minor inconsistency is that the 'young man' is mentioned in the searchable text but not explicitly in the visual summary or actions, though it's implied by the context."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a person reading a book in a kitchen is plausible for this domain. The objects and actions are specific and relevant to a domestic indoor setting. The charades aspect is not explicitly shown, but the setup is a reasonable precursor to a charades game."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main action and setting. It could be slightly improved by mentioning the 'young man' and the 'kitchen' explicitly, as these are key elements. The addition of the shirt color is a nice detail.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. The actions describe the process of reading a book, which aligns with the summary and searchable text. The objects listed are plausible for a kitchen. The only minor inconsistency is that the 'young man' is mentioned in the searchable text but not explicitly in the visual summary or actions, though it's implied by the context.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a person reading a book in a kitchen is plausible for this domain. The objects and actions are specific and relevant to a domestic indoor setting. The charades aspect is not explicitly shown, but the setup is a reasonable precursor to a charades game.\"\n    }\n  ]\n}\n```"
+}

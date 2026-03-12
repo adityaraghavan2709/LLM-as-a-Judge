@@ -1,0 +1,100 @@
+{
+    "video_filename": "v_ta9eY81UV10.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "motorcycle engine revving",
+                    "wind noise",
+                    "tire road noise"
+                ],
+                "summary": "The audio consists of the ambient sounds of a motorcycle ride, including engine noise and wind, consistent with the visual of riding on a road."
+            },
+            "visual": {
+                "summary": "A first-person perspective of a motorcyclist navigating a roundabout and riding along a dual carriageway, eventually overtaking a black sedan that pulls over to the side.",
+                "scene_type": "Road / Highway",
+                "objects": [
+                    {
+                        "name": "motorcycle",
+                        "attributes": [
+                            "white",
+                            "handlebars",
+                            "dashboard",
+                            "mirrors"
+                        ]
+                    },
+                    {
+                        "name": "rider",
+                        "attributes": [
+                            "gloved hands",
+                            "dark jacket"
+                        ]
+                    },
+                    {
+                        "name": "black car",
+                        "attributes": [
+                            "BMW",
+                            "sedan",
+                            "license plate GU14 NVX"
+                        ]
+                    },
+                    {
+                        "name": "silver van",
+                        "attributes": [
+                            "parked or moving slowly"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "blue arrow",
+                            "yellow chevrons"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "foliage"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The motorcyclist approaches a roundabout with blue arrow signs."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The rider exits the roundabout and accelerates onto a main road."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The motorcyclist follows a black BMW sedan in the same lane."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The black BMW pulls over to the right side of the road."
+                    },
+                    {
+                        "timestamp": "00:22",
+                        "description": "The motorcyclist overtakes the stationary black car."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The rider continues down the road, accelerating past other vehicles."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A first-person view video of a motorcyclist riding on a road. The rider approaches and navigates a roundabout marked with blue arrows and yellow chevrons. After exiting, the rider accelerates onto a dual carriageway under an overcast sky. The motorcyclist follows a black BMW sedan (license plate GU14 NVX) for a short distance. The black car then signals and pulls over to the right side of the road. The rider overtakes the black car and continues driving down the road, passing a silver van and other traffic. The video captures the dashboard of the white motorcycle, showing speed and gear indicators."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 30.26,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

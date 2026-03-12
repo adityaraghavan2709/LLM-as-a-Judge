@@ -1,0 +1,72 @@
+{
+    "video_filename": "v_hhrPjCbwkr4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio present in the video."
+            },
+            "visual": {
+                "summary": "A busy highway with multiple lanes of traffic, surrounded by urban infrastructure, under a clear blue sky with scattered clouds.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white Nissan Leaf",
+                            "silver SUV",
+                            "black sedan",
+                            "white pickup truck"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "high-rise apartment complex",
+                            "low-rise commercial structures"
+                        ]
+                    },
+                    {
+                        "name": "infrastructure",
+                        "attributes": [
+                            "concrete barriers",
+                            "overpass bridge",
+                            "streetlights"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "White Nissan Leaf accelerates from a stopped position in the center lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Silver SUV merges into the right lane from an on-ramp."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Traffic slows due to congestion in the left lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Pedestrian crosses under the overpass bridge."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "White Nissan Leaf exits the frame after reaching the end of the highway."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a busy highway scene with multiple lanes of traffic, including a white Nissan Leaf, silver SUV, and other vehicles. The highway is flanked by concrete barriers and urban buildings, with an overpass bridge visible overhead. The sky is clear and blue, and traffic flows steadily until congestion causes a slowdown. A pedestrian is seen crossing under the overpass, and the Nissan Leaf eventually exits the frame after reaching the end of the highway."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 26.91,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

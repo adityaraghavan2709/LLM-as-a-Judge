@@ -1,0 +1,87 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "cabinet opening",
+                    "object handling",
+                    "page turning"
+                ],
+                "summary": "Indoor kitchen environment with ambient sounds of object manipulation"
+            },
+            "visual": {
+                "summary": "A person in pajamas interacts with kitchen items and reads a book in a domestic setting",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "top surface storage"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "wooden",
+                            "orange-colored"
+                        ]
+                    },
+                    {
+                        "name": "cleaning products",
+                        "attributes": [
+                            "green bottle",
+                            "blue bottle"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "red cover",
+                            "held while reading"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "on desk",
+                            "illuminated screen"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person opens upper cabinet door"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Reaches for green bottle in cabinet"
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Places bottle on refrigerator top"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Opens book and begins reading"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Flips through book pages"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in pajamas stands in a kitchen, opens a wooden cabinet, retrieves a green cleaning bottle, places it on a white refrigerator, then sits down to read a red book while occasionally flipping pages. The scene includes a laptop on a desk with an illuminated screen in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.58,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

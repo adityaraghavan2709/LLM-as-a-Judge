@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a direct copy of the summary and lacks additional descriptive detail that would enhance its utility for embedding-based retrieval. It's accurate but not comprehensive."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary, visual summary, objects, and actions all describe the same scene and subject. The searchable text accurately reflects the visual and audio summaries."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the described scene (woman on floor with laptop and remote) is plausible for an indoor setting, it's not inherently specific to 'charades'. The description could be more indicative of a charades-like activity, but it's not implausible."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a direct copy of the summary and lacks additional descriptive detail that would enhance its utility for embedding-based retrieval. It's accurate but not comprehensive.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary, visual summary, objects, and actions all describe the same scene and subject. The searchable text accurately reflects the visual and audio summaries.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the described scene (woman on floor with laptop and remote) is plausible for an indoor setting, it's not inherently specific to 'charades'. The description could be more indicative of a charades-like activity, but it's not implausible.\"\n    }\n  ]\n}\n```"
+}

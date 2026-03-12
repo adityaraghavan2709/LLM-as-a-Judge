@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sitting_couch_watch_tv1",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is appropriate as the video depicts an indoor scene with a person interacting with objects, which could be part of a charades game. The scene_type 'living room' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects like the television, remote control, bowl, and door are present. The attributes are generally correct. However, the actions described are not entirely accurate. The person does not open the door and enter in the first frame, nor do they walk back towards the door at the end. The timestamped actions are also not fully aligned with the visual progression."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "Most of the major objects are identified. The summary captures the essence of the video. However, the actions are not fully complete or accurately described, and the audio cues are plausible but not explicitly detailed in the transcript."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided for the actions are not accurate and do not reflect the actual sequence of events in the video. The actions described do not occur at the specified times, and the temporal ordering is incorrect."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields like 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides a good overview of the video content. It accurately summarizes the main actions and objects, making it useful for retrieval. However, it could be slightly more detailed about the specific content on the TV."
+    }
+  ],
+  "average_score": 3.6666666666666665,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is appropriate as the video depicts an indoor scene with a person interacting with objects, which could be part of a charades game. The scene_type 'living room' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects like the television, remote control, bowl, and door are present. The attributes are generally correct. However, the actions described are not entirely accurate. The person does not open the door and enter in the first frame, nor do they walk back towards the door at the end. The timestamped actions are also not fully aligned with the visual progression.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"Most of the major objects are identified. The summary captures the essence of the video. However, the actions are not fully complete or accurately described, and the audio cues are plausible but not explicitly detailed in the transcript.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided for the actions are not accurate and do not reflect the actual sequence of events in the video. The actions described do not occur at the specified times, and the temporal ordering is incorrect.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields like 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides a good overview of the video content. It accurately summarizes the main actions and objects, making it useful for retrieval. However, it could be slightly more detailed about the specific content on the TV.\"\n    }\n  ]\n}\n```"
+}

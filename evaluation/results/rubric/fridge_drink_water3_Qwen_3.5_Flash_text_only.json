@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fridge_drink_water3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is comprehensive and descriptive, accurately summarizing the visual content and including key details about the man, his actions, and the environment. It is well-suited for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described kitchen scene. The visual summary, objects, actions, and searchable text all align perfectly, describing the same sequence of events and elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene and actions are plausible for an 'indoor_charades' domain. While the actions themselves (getting a drink) are common, the context of a person performing them in a kitchen while potentially being observed for charades makes it plausible. The objects and their attributes are specific enough."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is comprehensive and descriptive, accurately summarizing the visual content and including key details about the man, his actions, and the environment. It is well-suited for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described kitchen scene. The visual summary, objects, actions, and searchable text all align perfectly, describing the same sequence of events and elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene and actions are plausible for an 'indoor_charades' domain. While the actions themselves (getting a drink) are common, the context of a person performing them in a kitchen while potentially being observed for charades makes it plausible. The objects and their attributes are specific enough.\"\n    }\n  ]\n}\n```"
+}

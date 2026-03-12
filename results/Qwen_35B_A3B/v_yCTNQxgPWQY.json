@@ -1,0 +1,112 @@
+{
+    "video_filename": "v_yCTNQxgPWQY.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A static view of a parking lot on a hazy afternoon, featuring a central sign and flower bed, with various vehicles moving in the background and a black minivan driving across the foreground.",
+                "scene_type": "parking lot near a gas station",
+                "objects": [
+                    {
+                        "name": "black minivan",
+                        "attributes": [
+                            "moving",
+                            "foreground"
+                        ]
+                    },
+                    {
+                        "name": "grey pickup truck",
+                        "attributes": [
+                            "parked",
+                            "stationary"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "driving",
+                            "background"
+                        ]
+                    },
+                    {
+                        "name": "black sedan",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "parked",
+                            "far right"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "parked",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "tall sign",
+                        "attributes": [
+                            "black",
+                            "vertical",
+                            "center"
+                        ]
+                    },
+                    {
+                        "name": "flower bed",
+                        "attributes": [
+                            "colorful",
+                            "base of sign"
+                        ]
+                    },
+                    {
+                        "name": "gas station",
+                        "attributes": [
+                            "background",
+                            "canopy"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "03:58:45",
+                        "description": "A white car drives from left to right in the background parking lane."
+                    },
+                    {
+                        "timestamp": "03:58:52",
+                        "description": "A black minivan enters the frame from the left side, moving towards the center."
+                    },
+                    {
+                        "timestamp": "03:58:54",
+                        "description": "The black minivan is now in the center foreground, driving past the flower bed."
+                    },
+                    {
+                        "timestamp": "03:58:57",
+                        "description": "The black minivan continues driving towards the right side of the frame."
+                    },
+                    {
+                        "timestamp": "03:59:00",
+                        "description": "The black minivan is further down the lane on the right, and other cars are visible in the background."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a parking lot on a hazy afternoon. A tall black sign with a flower bed at its base stands in the center. A grey pickup truck is parked near the sign. In the background, a gas station is visible. Throughout the video, various cars drive through the lot. Notably, a black minivan enters from the left around the 52-second mark and drives across the foreground to the right. Other vehicles, including a grey sedan, a white sedan, and a red SUV, are parked or moving in the background lanes."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 17.59,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

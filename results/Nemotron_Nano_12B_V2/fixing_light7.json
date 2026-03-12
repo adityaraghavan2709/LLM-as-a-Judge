@@ -1,0 +1,85 @@
+{
+    "video_filename": "fixing_light7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues"
+            },
+            "visual": {
+                "summary": "A person interacts with a yellow bag and a book in a room with a white door, checkered curtain, and wall decorations.",
+                "scene_type": "kitchen/hallway",
+                "objects": [
+                    {
+                        "name": "white door",
+                        "attributes": [
+                            "open",
+                            "wooden frame"
+                        ]
+                    },
+                    {
+                        "name": "checkered curtain",
+                        "attributes": [
+                            "brown and white",
+                            "hanging on a door"
+                        ]
+                    },
+                    {
+                        "name": "calendar",
+                        "attributes": [
+                            "February 2016",
+                            "lion image"
+                        ]
+                    },
+                    {
+                        "name": "clock",
+                        "attributes": [
+                            "wall-mounted",
+                            "red frame"
+                        ]
+                    },
+                    {
+                        "name": "yellow bag",
+                        "attributes": [
+                            "plastic",
+                            "held by the person"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "held in the person's hand"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person reaches upward toward the checkered curtain."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person holds the yellow bag in one hand and a book in the other."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person looks upward, possibly at the curtain or ceiling."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person lowers the yellow bag and places it on the floor."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person enters a room with a white door and checkered curtain. They reach upward, hold a yellow bag and a book, look up, and then place the bag on the floor. The room has a calendar with a lion image and a wall clock."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.19,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

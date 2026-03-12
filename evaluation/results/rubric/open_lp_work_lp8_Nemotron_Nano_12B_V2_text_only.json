@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "open_lp_work_lp8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the specific objects like the poster and shelf more explicitly if they are important for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The domain 'indoor_charades' aligns with the bedroom scene and the actions. The searchable_text reflects the visual summary and actions. However, the visual summary mentions 'dimly lit bedroom' and 'adjusts a bed', while the searchable text adds 'brick walls' which is not mentioned in the visual summary or objects. The objects listed are present in the scene described by the actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "Given the domain 'indoor_charades', the described scene (bedroom), objects (bed, laptop, poster, shelf), and actions (adjusting bed, using laptop) are highly plausible and specific. These are common elements that could be used in a charades game."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the specific objects like the poster and shelf more explicitly if they are important for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The domain 'indoor_charades' aligns with the bedroom scene and the actions. The searchable_text reflects the visual summary and actions. However, the visual summary mentions 'dimly lit bedroom' and 'adjusts a bed', while the searchable text adds 'brick walls' which is not mentioned in the visual summary or objects. The objects listed are present in the scene described by the actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"Given the domain 'indoor_charades', the described scene (bedroom), objects (bed, laptop, poster, shelf), and actions (adjusting bed, using laptop) are highly plausible and specific. These are common elements that could be used in a charades game.\"\n    }\n  ]\n}\n```"
+}

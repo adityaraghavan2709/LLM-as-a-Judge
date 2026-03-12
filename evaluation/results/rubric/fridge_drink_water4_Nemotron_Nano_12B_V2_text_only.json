@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fridge_drink_water4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately summarizing the visual and audio elements. It includes details about the actions, objects, and setting, making it highly suitable for embedding-based retrieval. It could be slightly improved by incorporating the specific audio cues mentioned."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described kitchen scene and actions. The audio cues align with the visual actions (refrigerator opening, pouring, clinking). The visual summary, scene type, objects, and actions are all cohesive and accurately reflected in the searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described actions (opening refrigerator, pouring water, drinking) and objects (refrigerator, pitcher, glass, dishwasher) are highly plausible within a domestic kitchen setting, which aligns with the 'indoor_charades' domain. The attributes provided for the objects are specific and add to the plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately summarizing the visual and audio elements. It includes details about the actions, objects, and setting, making it highly suitable for embedding-based retrieval. It could be slightly improved by incorporating the specific audio cues mentioned.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described kitchen scene and actions. The audio cues align with the visual actions (refrigerator opening, pouring, clinking). The visual summary, scene type, objects, and actions are all cohesive and accurately reflected in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described actions (opening refrigerator, pouring water, drinking) and objects (refrigerator, pitcher, glass, dishwasher) are highly plausible within a domestic kitchen setting, which aligns with the 'indoor_charades' domain. The attributes provided for the objects are specific and add to the plausibility.\"\n    }\n  ]\n}\n```"
+}

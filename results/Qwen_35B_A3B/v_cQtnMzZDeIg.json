@@ -1,0 +1,112 @@
+{
+    "video_filename": "v_cQtnMzZDeIg.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving, including engine noise and road friction, typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving along a tree-lined road, following a black SUV, and eventually approaching and stopping at a red light at an urban intersection.",
+                "scene_type": "suburban road transitioning to urban intersection",
+                "objects": [
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving",
+                            "in front",
+                            "Honda CR-V"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "two-lane",
+                            "curved"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lush",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "guardrail",
+                        "attributes": [
+                            "metal",
+                            "silver",
+                            "side of road"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "hanging",
+                            "intersection"
+                        ]
+                    },
+                    {
+                        "name": "bus stop",
+                        "attributes": [
+                            "shelter",
+                            "glass",
+                            "on the right"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "high-rise",
+                            "residential",
+                            "tall"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green",
+                            "directional",
+                            "yellow chevron"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The camera car follows a black SUV along a curving road lined with trees."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The vehicle continues driving, passing a green road sign on the right."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The road straightens and the car approaches an intersection with visible high-rise buildings."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The car slows down and stops at a red traffic light at the intersection."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a drive on a sunny day starting on a two-lane road surrounded by dense green trees and a metal guardrail. The camera vehicle follows a black SUV as the road curves gently to the right. As the journey progresses, the environment transitions from a wooded area to a more urban setting with tall apartment buildings visible in the distance. The car passes a bus stop shelter on the right side and approaches a major intersection controlled by traffic lights. The traffic lights are red, and the vehicle comes to a stop at the intersection, waiting for the signal to change. Other vehicles, including a silver sedan and a white SUV, are seen navigating the intersection."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 22.09,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

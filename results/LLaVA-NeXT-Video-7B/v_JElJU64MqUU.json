@@ -1,0 +1,51 @@
+{
+    "video_filename": "v_JElJU64MqUU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A busy parking lot with multiple cars and a few pedestrians.",
+                "scene_type": "Parking lot",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color",
+                            "make",
+                            "model",
+                            "license plate"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing",
+                            "direction",
+                            "purpose"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "MM:SS",
+                        "description": "Cars entering and exiting the parking lot, pedestrians walking around."
+                    }
+                ]
+            },
+            "searchable_text": "A bustling parking lot scene with various vehicles and people."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 17.45,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

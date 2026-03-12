@@ -1,0 +1,112 @@
+{
+    "video_filename": "fridge_drink_water0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "footsteps",
+                    "cabinet doors opening",
+                    "refrigerator door opening",
+                    "pouring liquid"
+                ],
+                "summary": "The video likely contains ambient kitchen sounds associated with the actions performed, such as opening doors and pouring a drink."
+            },
+            "visual": {
+                "summary": "A person in a green sweater is seen in a kitchen preparing a drink, sitting down to consume it, and then approaching the camera.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing green sweater",
+                            "black leggings",
+                            "pink sneakers"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "upper"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "wooden",
+                            "dining"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "carton",
+                        "attributes": [
+                            "milk or juice"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Close-up shot of a green sweater sleeve."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "Person stands in the kitchen adjusting their clothing."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person reaches into the upper kitchen cabinets."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "Person pours liquid from a carton into a cup."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "Person sits down on a chair at the table."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person drinks from the cup."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "Person stands up and walks towards the camera."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a green sweater and black leggings in a kitchen. The person interacts with kitchen cabinets and a refrigerator, pours a drink into a cup, sits at a table to drink it, and then walks towards the camera."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.37,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

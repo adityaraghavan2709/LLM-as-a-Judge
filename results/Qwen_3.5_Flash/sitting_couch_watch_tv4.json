@@ -1,0 +1,99 @@
+{
+    "video_filename": "sitting_couch_watch_tv4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "footsteps",
+                    "rustling of cardboard"
+                ],
+                "summary": "Ambient indoor sounds likely present, including footsteps and movement."
+            },
+            "visual": {
+                "summary": "A boy sits on a couch in a living room while another person enters holding a box and bends down near the coffee table.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "grey",
+                            "sectional"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "fireplace",
+                        "attributes": [
+                            "stone",
+                            "wooden mantel"
+                        ]
+                    },
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "on",
+                            "blue screen"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "cardboard"
+                        ]
+                    },
+                    {
+                        "name": "cups",
+                        "attributes": [
+                            "yellow",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "toy car",
+                        "attributes": [
+                            "silver"
+                        ]
+                    },
+                    {
+                        "name": "bunting flags",
+                        "attributes": [
+                            "colorful"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A boy in a yellow shirt sits on a grey couch looking forward."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A person wearing a dark hoodie enters from the left holding a cardboard box."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The person bends down near the coffee table and the couch."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person stands back up, still holding the box."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video set in a living room featuring a boy in a yellow shirt sitting on a grey sectional couch. In front of him is a wooden coffee table with yellow and white cups and a toy car. Behind the table is a stone fireplace with a wooden mantel decorated with colorful bunting flags. To the right, a television displays a blue screen. Around the 10-second mark, a person wearing a dark hoodie and jeans walks into the frame from the left, carrying a cardboard box. They approach the coffee table, bend down as if interacting with the boy or placing an item, and then stand back up."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.54,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

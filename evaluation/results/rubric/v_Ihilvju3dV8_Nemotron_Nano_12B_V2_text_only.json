@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_Ihilvju3dV8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by incorporating more specific details from the actions, like the turning maneuvers."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the scene_type and described objects/actions. The searchable_text accurately reflects the visual summary and the objects/actions listed. The actions are consistent with the presence of cars and a stop sign. One minor inconsistency is the mention of a 'silver SUV' in an action, but no 'silver SUV' is listed as an object, though 'cars' is a general category."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (cars, buildings, trees, stop sign), and actions (turning, driving, stopping) are highly plausible for an 'outdoor_dashcam' domain. The details are specific enough to be useful without being overly generic."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the essence of the scene for retrieval purposes. It could be slightly improved by incorporating more specific details from the actions, like the turning maneuvers.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the scene_type and described objects/actions. The searchable_text accurately reflects the visual summary and the objects/actions listed. The actions are consistent with the presence of cars and a stop sign. One minor inconsistency is the mention of a 'silver SUV' in an action, but no 'silver SUV' is listed as an object, though 'cars' is a general category.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (cars, buildings, trees, stop sign), and actions (turning, driving, stopping) are highly plausible for an 'outdoor_dashcam' domain. The details are specific enough to be useful without being overly generic.\"\n    }\n  ]\n}\n```"
+}

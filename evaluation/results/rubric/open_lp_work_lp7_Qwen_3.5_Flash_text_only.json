@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and actions. It provides good detail for embedding-based retrieval. It could be slightly improved by mentioning the 'white plastic object' more explicitly as it's a key detail in the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary aligns with the objects and actions. The searchable text accurately reflects the visual summary and actions. However, the 'silver object' mentioned in the first action is not explicitly listed as an object, and the 'white plastic object' is described as a 'frame' in objects but just 'object' in the visual summary. The laptop is described as both 'closed' and 'open' in attributes, which is slightly contradictory but understandable in context of the actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene, objects (woman, laptop, white plastic frame), and actions (handling objects, opening laptop) are highly plausible for this domain. The details like 'brick walls' and 'window with bars' add specificity without being out of place."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately reflecting the visual summary and actions. It provides good detail for embedding-based retrieval. It could be slightly improved by mentioning the 'white plastic object' more explicitly as it's a key detail in the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary aligns with the objects and actions. The searchable text accurately reflects the visual summary and actions. However, the 'silver object' mentioned in the first action is not explicitly listed as an object, and the 'white plastic object' is described as a 'frame' in objects but just 'object' in the visual summary. The laptop is described as both 'closed' and 'open' in attributes, which is slightly contradictory but understandable in context of the actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene, objects (woman, laptop, white plastic frame), and actions (handling objects, opening laptop) are highly plausible for this domain. The details like 'brick walls' and 'window with bars' add specificity without being out of place.\"\n    }\n  ]\n}\n```"
+}

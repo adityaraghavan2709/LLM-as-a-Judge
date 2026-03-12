@@ -1,0 +1,113 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "ambient room noise",
+                    "rustling of bag",
+                    "turning pages"
+                ],
+                "summary": "The video likely contains ambient sounds of a room, the sound of a bottle being opened and closed, and the rustling of a bag and book pages."
+            },
+            "visual": {
+                "summary": "A man sitting at a desk with a laptop drinks from a small bottle, puts it down, and then retrieves a book from a bag to read.",
+                "scene_type": "bedroom or home office",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "black",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "mouse",
+                        "attributes": [
+                            "black",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "small",
+                            "glass/plastic",
+                            "containing liquid"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "black",
+                            "backpack"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white pages",
+                            "notebook"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "covered with pink tablecloth"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is sitting at a desk in front of a laptop."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man picks up a small bottle and opens it."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man drinks from the bottle."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The man closes the bottle."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man places the bottle on the table."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man picks up a black bag."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man takes a book out of the bag."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "The man opens the book."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man sitting at a desk with a laptop drinks from a small bottle, puts it down, and then retrieves a book from a bag to read."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 19.03,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

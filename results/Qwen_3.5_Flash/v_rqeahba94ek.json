@@ -1,0 +1,117 @@
+{
+    "video_filename": "v_rqeahba94ek.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine idling",
+                    "car doors opening",
+                    "ambient night traffic noise"
+                ],
+                "summary": "The audio likely consists of the ambient sounds of a car engine idling, street noise, and the sounds of car doors opening and closing as the occupants exit their vehicles."
+            },
+            "visual": {
+                "summary": "A dashcam recording captures a night drive starting at an intersection under an overpass, proceeding down a city street, and ending with the vehicle pulling over behind a red sedan where the occupants exit their cars.",
+                "scene_type": "City streets and intersection at night",
+                "objects": [
+                    {
+                        "name": "Ego vehicle",
+                        "attributes": [
+                            "black hood",
+                            "dashcam view"
+                        ]
+                    },
+                    {
+                        "name": "Red sedan",
+                        "attributes": [
+                            "Chevrolet Impala",
+                            "Texas license plate",
+                            "stopped on road"
+                        ]
+                    },
+                    {
+                        "name": "Black car",
+                        "attributes": [
+                            "at intersection",
+                            "left turn lane"
+                        ]
+                    },
+                    {
+                        "name": "Overpass",
+                        "attributes": [
+                            "concrete structure",
+                            "above intersection"
+                        ]
+                    },
+                    {
+                        "name": "Traffic lights",
+                        "attributes": [
+                            "red",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "Street signs",
+                        "attributes": [
+                            "One Way",
+                            "Left Turn Only"
+                        ]
+                    },
+                    {
+                        "name": "Person",
+                        "attributes": [
+                            "driver of red car",
+                            "exiting vehicle"
+                        ]
+                    },
+                    {
+                        "name": "Person",
+                        "attributes": [
+                            "driver of ego car",
+                            "exiting vehicle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle approaches an intersection under an overpass with a red light."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle comes to a complete stop at the intersection."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Traffic light turns green and the vehicle begins to move forward."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle accelerates on a multi-lane road."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle slows down and stops behind a red sedan."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "The driver of the red sedan opens the door and exits the vehicle."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The driver of the ego vehicle exits the car and stands on the road."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a night drive beginning at a city intersection beneath a highway overpass. The vehicle waits at a red light, then proceeds through the intersection when it turns green. The drive continues along a multi-lane road with city lights and buildings visible. The vehicle eventually slows down and pulls over behind a red Chevrolet Impala. The driver of the red car exits the vehicle, followed by the driver of the ego vehicle, who steps out and stands on the road facing the other driver."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 25.95,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

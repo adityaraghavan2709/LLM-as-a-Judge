@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_yGTcu7Y9bLE.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"A busy highway with multiple cars and trucks, including a black BMW, a red car, and a white truck. The weather is sunny.\",\n      \"scene_type\": \"Highway at daytime\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: black\", \"make: BMW\", \"model: 3 series\", \"license_plate: YYG62YH\"]\n        },\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: red\", \"make: Honda\", \"model: Civic\", \"license_plate: YG6YH\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color: white\", \"make: Ford\", \"model: Ranger\", \"license_plate: YG6YH\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"A black BMW 3 series car is driving on the highway.\"\n        },\n        {\n          \"timestamp\": \"000:0:0\",\n          \"description\": \"A red Honda Civic is driving on the highway.\"\n        },\n        {\n          \"timestamp\": \"000:0\",\n          \"description\": \"A white Ford Ranger truck is driving on the highway.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A busy highway with multiple cars and trucks, including a black BMW, a red car, and a white truck. The weather is sunny.\"\n  }\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 28.39,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

@@ -1,0 +1,85 @@
+{
+    "video_filename": "sitting_couch_watch_tv1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "TV audio",
+                    "footsteps",
+                    "remote control beep"
+                ],
+                "summary": "Ambient sounds of a TV show and occasional movement noises."
+            },
+            "visual": {
+                "summary": "A person in a red shirt interacts with a cluttered living room, using a remote to control a TV displaying a food program.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "black",
+                            "on",
+                            "displaying food program"
+                        ]
+                    },
+                    {
+                        "name": "remote control",
+                        "attributes": [
+                            "black",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "bowl",
+                        "attributes": [
+                            "white",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "white",
+                            "closed"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person opens the door and enters the room."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person walks to the table and sits down."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person picks up the remote control and points it at the TV."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "TV screen changes to show a close-up of a dessert."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person leans forward to watch the TV more closely."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person stands up and walks back toward the door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a red shirt enters a cluttered living room, sits at a table, and uses a remote control to watch a food program on TV. He leans forward to focus on the screen before standing up and walking toward the door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.97,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

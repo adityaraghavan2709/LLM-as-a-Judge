@@ -1,0 +1,25 @@
+{
+    "video_filename": "v_Mz-Grd8JQJM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video captures a busy highway with multiple cars and trucks, including a white car driving in the right lane and a white truck in the left lane. The weather is cloudy, and there are no discernible audio cues."
+            },
+            "visual": {
+                "summary": "The video shows a highway with multiple cars and trucks, including a white car driving in the right lane and a white truck in the left lane. The weather is cloudy, and there are no discernible actions."
+            },
+            "searchable_text": "The video captures a busy highway with multiple cars and trucks, including a white car driving in the right lane and a white truck in the left lane. The weather is cloudy, and there are no discernible actions."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 18.57,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

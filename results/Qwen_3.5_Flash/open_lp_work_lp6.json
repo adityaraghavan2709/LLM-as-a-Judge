@@ -1,0 +1,84 @@
+{
+    "video_filename": "open_lp_work_lp6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person enters a room, sits on a carpeted staircase, opens a laptop, and uses it.",
+                "scene_type": "staircase inside a house",
+                "objects": [
+                    {
+                        "name": "stairs",
+                        "attributes": [
+                            "green carpet",
+                            "wooden steps"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "Toshiba"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing black hoodie",
+                            "ripped jeans",
+                            "boots"
+                        ]
+                    },
+                    {
+                        "name": "handrail",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "doorway",
+                        "attributes": [
+                            "open"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "A person walks into the frame from the right side."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person sits down on the lower steps of the staircase."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The person opens a black laptop resting on their lap."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person brings their hand to their mouth while looking at the screen."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person touches their face again while using the laptop."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a black hoodie and ripped jeans walks into a room with a staircase, sits on the green carpeted steps, opens a black Toshiba laptop, and begins using it while occasionally touching their face."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 10.96,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

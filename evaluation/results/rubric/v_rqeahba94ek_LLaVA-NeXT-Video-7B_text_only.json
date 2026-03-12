@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_rqeahba94ek",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'actions' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. The timestamp format in 'actions' is inconsistent (e.g., '000:0:10' vs '000:00:00')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "There are inconsistencies between the 'audio.summary' and 'visual.scene_type'. The summary describes a 'busy street', while the scene type is 'Highway at night'. A highway at night is less likely to have pedestrians crossing. The actions are extremely repetitive and lack detail, not reflecting the presence of traffic lights or pedestrians mentioned in the objects. The timestamps are also inconsistent and some are clearly erroneous (e.g., '000:0:1000')."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam'. The audio cues (horns, engine revving, brake squeaking) and objects (car, traffic light, pedestrian) are plausible. However, the scene type 'Highway at night' is somewhat contradictory to the presence of a pedestrian crossing, and the overall description lacks specificity. The repetitive and generic action descriptions ('Car is driving on the road') are not plausible for a dashcam recording that would typically capture more dynamic events."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'actions' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. The timestamp format in 'actions' is inconsistent (e.g., '000:0:10' vs '000:00:00').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"There are inconsistencies between the 'audio.summary' and 'visual.scene_type'. The summary describes a 'busy street', while the scene type is 'Highway at night'. A highway at night is less likely to have pedestrians crossing. The actions are extremely repetitive and lack detail, not reflecting the presence of traffic lights or pedestrians mentioned in the objects. The timestamps are also inconsistent and some are clearly erroneous (e.g., '000:0:1000').\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. The audio cues (horns, engine revving, brake squeaking) and objects (car, traffic light, pedestrian) are plausible. However, the scene type 'Highway at night' is somewhat contradictory to the presence of a pedestrian crossing, and the overall description lacks specificity. The repetitive and generic action descriptions ('Car is driving on the road') are not plausible for a dashcam recording that would typically capture more dynamic events.\"\n    }\n  ]\n}\n```"
+}

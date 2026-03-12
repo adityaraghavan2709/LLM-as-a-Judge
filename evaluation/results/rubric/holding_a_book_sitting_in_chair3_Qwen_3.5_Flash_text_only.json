@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected data types."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the person's attire, actions, and the environment, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list, like the 'shoe organizer'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The 'domain' (indoor_charades) aligns with the 'scene_type' (kitchen) and the described actions. The 'objects' are present in the 'actions' and reflected in the 'searchable_text'. However, the 'shoe organizer' object is listed but not mentioned in the summary or searchable text, creating a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "Given the 'indoor_charades' domain, the described scene and actions are highly plausible. A person in pajamas reading and then sweeping in a kitchen is a common indoor scenario. The objects and their attributes are specific and fit well within a domestic kitchen setting."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected data types.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the person's attire, actions, and the environment, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object details mentioned in the 'objects' list, like the 'shoe organizer'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The 'domain' (indoor_charades) aligns with the 'scene_type' (kitchen) and the described actions. The 'objects' are present in the 'actions' and reflected in the 'searchable_text'. However, the 'shoe organizer' object is listed but not mentioned in the summary or searchable text, creating a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"Given the 'indoor_charades' domain, the described scene and actions are highly plausible. A person in pajamas reading and then sweeping in a kitchen is a common indoor scenario. The objects and their attributes are specific and fit well within a domestic kitchen setting.\"\n    }\n  ]\n}\n```"
+}

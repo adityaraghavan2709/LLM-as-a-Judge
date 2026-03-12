@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_esmKWLuwdmQ",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Suburban commercial street with palm trees and office buildings' accurately describes the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (white SUV, motorcycle, parked cars, palm trees, buildings) and actions (driving, slowing, stopping, accelerating, crossing intersection) are all accurately represented in the video frames. The attributes assigned to the objects are also correct."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary and object descriptions are comprehensive. The actions are well-described, but could potentially include more subtle details like the specific speed changes or the presence of other vehicles in the distance. The audio cues are reasonable for a dashcam recording."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "The actions are described with timestamps, which is good. However, the timestamps are not precise enough to capture the exact moment of each action, and the progression of speeds could be more detailed. The temporal ordering of events is plausible."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is comprehensive, descriptive, and effectively summarizes the key visual elements and events in the video. It uses relevant keywords that would be useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.666666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Suburban commercial street with palm trees and office buildings' accurately describes the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (white SUV, motorcycle, parked cars, palm trees, buildings) and actions (driving, slowing, stopping, accelerating, crossing intersection) are all accurately represented in the video frames. The attributes assigned to the objects are also correct.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary and object descriptions are comprehensive. The actions are well-described, but could potentially include more subtle details like the specific speed changes or the presence of other vehicles in the distance. The audio cues are reasonable for a dashcam recording.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"The actions are described with timestamps, which is good. However, the timestamps are not precise enough to capture the exact moment of each action, and the progression of speeds could be more detailed. The temporal ordering of events is plausible.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is comprehensive, descriptive, and effectively summarizes the key visual elements and events in the video. It uses relevant keywords that would be useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

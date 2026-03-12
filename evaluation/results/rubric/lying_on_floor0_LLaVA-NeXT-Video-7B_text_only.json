@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "lying_on_floor0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a direct copy of the summary and lacks additional descriptive detail that would enhance its utility for embedding-based retrieval. It's accurate but not comprehensive."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary, visual summary, objects, actions, and searchable text all describe the same event of a man opening a box. The audio cues also align with the scene described."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a man opening a box indoors is plausible for this domain. While 'opening a box' is a valid charades action, it could be more specific or dynamic to better fit the 'charades' aspect. However, it's not generic and fits the context."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a direct copy of the summary and lacks additional descriptive detail that would enhance its utility for embedding-based retrieval. It's accurate but not comprehensive.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary, visual summary, objects, actions, and searchable text all describe the same event of a man opening a box. The audio cues also align with the scene described.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a man opening a box indoors is plausible for this domain. While 'opening a box' is a valid charades action, it could be more specific or dynamic to better fit the 'charades' aspect. However, it's not generic and fits the context.\"\n    }\n  ]\n}\n```"
+}

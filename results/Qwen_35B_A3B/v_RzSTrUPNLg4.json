@@ -1,0 +1,112 @@
+{
+    "video_filename": "v_RzSTrUPNLg4.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise on pavement",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving on a suburban road, likely including engine noise and wind, with no distinct speech or loud events."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving down a suburban road at dusk, approaching and following a blue Toyota Corolla while oncoming traffic passes.",
+                "scene_type": "Suburban road at dusk",
+                "objects": [
+                    {
+                        "name": "blue Toyota Corolla",
+                        "attributes": [
+                            "sedan",
+                            "brake lights on",
+                            "license plate DAYN-065"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "oncoming traffic",
+                            "passing"
+                        ]
+                    },
+                    {
+                        "name": "black sedan",
+                        "attributes": [
+                            "oncoming traffic",
+                            "BMW"
+                        ]
+                    },
+                    {
+                        "name": "silver minivan",
+                        "attributes": [
+                            "oncoming traffic"
+                        ]
+                    },
+                    {
+                        "name": "orange construction sign",
+                        "attributes": [
+                            "arrow pointing left",
+                            "road work"
+                        ]
+                    },
+                    {
+                        "name": "portable speed sign",
+                        "attributes": [
+                            "orange trailer",
+                            "blank display"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "wooden",
+                            "power lines"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "residential",
+                            "brick"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The camera car drives down a multi-lane road, approaching a silver vehicle in the opposite lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The car continues forward, passing an orange construction sign on the right shoulder."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The vehicle approaches a blue Toyota Corolla ahead in the same lane."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The camera car follows the blue Corolla, which has its brake lights illuminated."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A white sedan and a black sedan pass in the oncoming lane while the camera car remains behind the blue car."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "The camera car maintains a close following distance behind the blue Toyota Corolla."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from July 6, 2025, showing a drive down a suburban road at dusk. The camera vehicle travels in the right lane, initially with clear road ahead but soon approaching a blue Toyota Corolla sedan with license plate DAYN-065. Orange construction signs and a portable speed limit sign are visible on the right shoulder. Throughout the clip, various oncoming vehicles pass in the left lane, including a silver minivan, a white sedan, and a black BMW. The sky is clear with evening light, and residential houses line the right side of the road."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 26.91,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

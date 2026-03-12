@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and accurately summarizes the visual actions. It's descriptive enough for embedding-based retrieval, though it could potentially include more specific details about the objects or the type of drink being prepared for even better specificity."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio cues (fridge opening, pouring) align with the visual actions. The objects described (sweater, refrigerator, cup, carton) are present in the actions and the visual summary. The scene type 'kitchen' matches the described actions and objects. The searchable text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described actions (preparing a drink, interacting with kitchen appliances) and objects (refrigerator, cabinets, cup, carton) are highly plausible for a charades game played indoors, especially in a kitchen setting. The actions are specific enough to be mimed."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and accurately summarizes the visual actions. It's descriptive enough for embedding-based retrieval, though it could potentially include more specific details about the objects or the type of drink being prepared for even better specificity.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio cues (fridge opening, pouring) align with the visual actions. The objects described (sweater, refrigerator, cup, carton) are present in the actions and the visual summary. The scene type 'kitchen' matches the described actions and objects. The searchable text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described actions (preparing a drink, interacting with kitchen appliances) and objects (refrigerator, cabinets, cup, carton) are highly plausible for a charades game played indoors, especially in a kitchen setting. The actions are specific enough to be mimed.\"\n    }\n  ]\n}\n```"
+}

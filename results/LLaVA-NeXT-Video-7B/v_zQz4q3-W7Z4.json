@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_zQz4q3-W7Z4.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"A car driving on a highway with multiple vehicles, including a red SUV and a white car, passing by a green field and a tree.\",\n      \"scene_type\": \"Highway at daytime\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"red\", \"SUV\", \"white\", \"green field\", \"tree\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"A car driving on a highway with multiple vehicles, including a red SUV and a white car, passing by a green field and a tree.\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A car driving on a highway with multiple vehicles, including a red SUV and a white car, passing by a green field and a tree.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 20.05,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

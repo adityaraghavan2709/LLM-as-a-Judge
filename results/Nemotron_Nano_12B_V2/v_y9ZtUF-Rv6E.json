@@ -1,0 +1,84 @@
+{
+    "video_filename": "v_y9ZtUF-Rv6E.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "wind noise",
+                    "distant traffic honking"
+                ],
+                "summary": "Ambient highway sounds with occasional vehicle noises."
+            },
+            "visual": {
+                "summary": "A multi-lane highway with moderate traffic under a partly cloudy sky. Vehicles include cars, trucks, and a white van. A bridge spans the road in the distance.",
+                "scene_type": "Highway during daylight",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black",
+                            "red",
+                            "gray",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "white semi-truck",
+                            "black pickup truck"
+                        ]
+                    },
+                    {
+                        "name": "traffic_signs",
+                        "attributes": [
+                            "green highway signs",
+                            "yellow merge sign"
+                        ]
+                    },
+                    {
+                        "name": "bridge",
+                        "attributes": [
+                            "concrete overpass",
+                            "multi-lane"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall metal poles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A black SUV merges into the right lane from the left."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A white van slows down near a traffic sign."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A red car passes a yellow merge sign."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "A black pickup truck exits the highway via an off-ramp."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording of a busy highway with multiple lanes, cars, trucks, and a white van. The sky is partly cloudy, and a concrete bridge spans the road. Vehicles merge, slow down, and exit the highway. Traffic signs and streetlights line the road, with grassy areas and trees visible on both sides."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.72,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_Elkp-NQwu84",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'modalities.visual.objects' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. This violates the schema requirements."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality. Therefore, it scores the lowest."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary and audio summary are highly consistent, describing a similar highway scene. The identified objects (cars, trucks) are plausible for a highway scene. However, the incompleteness of the JSON (missing searchable_text and cut-off objects) prevents a full assessment of internal consistency across all fields."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the described scene ('Highway at day', 'busy street scene with multiple cars and trucks driving on a highway, with some vehicles stopped at a red light', 'sunny and clear' weather) is highly plausible for this domain. The list of car makes and models is also realistic for a highway environment. The only minor detraction is the generic 'list of environmental sounds' for audio cues."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'modalities.visual.objects' array is cut off mid-entry, and the 'searchable_text' field is entirely missing. This violates the schema requirements.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing from the provided JSON, making it impossible to evaluate its quality. Therefore, it scores the lowest.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary and audio summary are highly consistent, describing a similar highway scene. The identified objects (cars, trucks) are plausible for a highway scene. However, the incompleteness of the JSON (missing searchable_text and cut-off objects) prevents a full assessment of internal consistency across all fields.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the described scene ('Highway at day', 'busy street scene with multiple cars and trucks driving on a highway, with some vehicles stopped at a red light', 'sunny and clear' weather) is highly plausible for this domain. The list of car makes and models is also realistic for a highway environment. The only minor detraction is the generic 'list of environmental sounds' for audio cues.\"\n    }\n  ]\n}\n```"
+}

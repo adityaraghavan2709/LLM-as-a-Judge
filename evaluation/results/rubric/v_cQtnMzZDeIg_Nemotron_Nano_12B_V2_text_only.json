@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_cQtnMzZDeIg",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and actions. It includes details about the vehicle type, road conditions, intersection elements, and the sequence of events, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'suburban road intersection' scene type. The objects (car, traffic light, buildings, trees, bus stop) are all relevant to the scene and the described actions. The searchable_text accurately summarizes the visual summary and actions, and mentions objects present in the visual description."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. A suburban road intersection with traffic lights, various vehicles (SUV, sedan), buildings, trees, and a bus stop are common and specific details expected in such a scenario. The actions of approaching, stopping at a red light, waiting, and proceeding are also entirely plausible."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately reflects the visual summary and actions. It includes details about the vehicle type, road conditions, intersection elements, and the sequence of events, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the 'suburban road intersection' scene type. The objects (car, traffic light, buildings, trees, bus stop) are all relevant to the scene and the described actions. The searchable_text accurately summarizes the visual summary and actions, and mentions objects present in the visual description.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. A suburban road intersection with traffic lights, various vehicles (SUV, sedan), buildings, trees, and a bus stop are common and specific details expected in such a scenario. The actions of approaching, stopping at a red light, waiting, and proceeding are also entirely plausible.\"\n    }\n  ]\n}\n```"
+}

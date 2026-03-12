@@ -1,0 +1,116 @@
+{
+    "video_filename": "v_IeeB8UvxYvE.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a drive along a rural road with green embankments, approaching a curve with a convex mirror, followed by still images of a white sedan with significant front-end collision damage.",
+                "scene_type": "rural two-lane road",
+                "objects": [
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "damaged",
+                            "crumpled hood",
+                            "detached bumper"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "double yellow lines"
+                        ]
+                    },
+                    {
+                        "name": "vegetation",
+                        "attributes": [
+                            "green",
+                            "bushes",
+                            "trees"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "wooden",
+                            "power lines"
+                        ]
+                    },
+                    {
+                        "name": "convex mirror",
+                        "attributes": [
+                            "traffic safety",
+                            "circular"
+                        ]
+                    },
+                    {
+                        "name": "police car",
+                        "attributes": [
+                            "white",
+                            "blue markings"
+                        ]
+                    },
+                    {
+                        "name": "police officer",
+                        "attributes": [
+                            "uniform",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "debris",
+                        "attributes": [
+                            "car parts",
+                            "red tool"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Video begins with black screen and text overlay 'ON JUNE, 18TH IN 2025, 08:40 A.M.' over a road scene."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Dashcam footage shows a vehicle driving along a paved road with grassy hills on the left and trees on the right."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The vehicle approaches a curve, passing utility poles and a convex traffic mirror on the left side."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Text overlay 'EVERYONE IS FINE, NO ONE WAS INJURE' appears as the vehicle passes the mirror."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The video cuts to a still image of a white sedan with severe front-end damage, including a crumpled hood and broken bumper."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "Another angle shows the white sedan with the driver's door open and a police car in the background."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A side view of the damaged white sedan shows the extent of the impact on the front fender and wheel area."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video footage from February 4, 2010, showing a drive along a rural two-lane road with double yellow lines. The road is flanked by grassy embankments and dense vegetation. Utility poles line the right side of the road. The camera vehicle approaches a right-hand curve marked by a convex traffic safety mirror. Text overlays appear with a future date of June 18, 2025, and a message stating everyone is fine. The video concludes with a series of still photographs depicting the aftermath of a traffic accident involving a white sedan. The car has significant front-end damage, a detached bumper, and debris scattered on the road. A police officer and a police vehicle are visible at the scene."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 27.66,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

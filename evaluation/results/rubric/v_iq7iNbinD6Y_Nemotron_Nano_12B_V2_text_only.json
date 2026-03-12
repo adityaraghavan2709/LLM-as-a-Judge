@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_iq7iNbinD6Y",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing good context for embedding-based retrieval. It elaborates on the visual summary with specific details like car types and weather conditions, and mentions the absence of pedestrians or accidents, which is useful for search. It could be slightly improved by incorporating more of the specific object attributes mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene description. The objects and actions described in the visual modality are reflected in the visual summary and the searchable_text. The audio summary correctly indicates no audio."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. A city street with a truck, parked cars, brick buildings, streetlights, and vegetation is a common scene. The specific labeling on the truck ('SCOFFLAW ATLANTA, GA') adds a realistic and specific detail that enhances plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing good context for embedding-based retrieval. It elaborates on the visual summary with specific details like car types and weather conditions, and mentions the absence of pedestrians or accidents, which is useful for search. It could be slightly improved by incorporating more of the specific object attributes mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene description. The objects and actions described in the visual modality are reflected in the visual summary and the searchable_text. The audio summary correctly indicates no audio.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. A city street with a truck, parked cars, brick buildings, streetlights, and vegetation is a common scene. The specific labeling on the truck ('SCOFFLAW ATLANTA, GA') adds a realistic and specific detail that enhances plausibility.\"\n    }\n  ]\n}\n```"
+}

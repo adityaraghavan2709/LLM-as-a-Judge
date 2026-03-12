@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "open_lp_work_lp9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by including more specific details like the 'Dell logo' or the 'green walls' for richer retrieval, but it is generally very good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The visual summary accurately reflects the objects and actions. The objects are present in the actions, and the searchable_text summarizes the visual content effectively. The scene type 'indoor room with green walls' is consistent with the objects and actions described."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the actions described (preparing a lap desk, using a laptop) are plausible for an indoor setting, they are not particularly indicative of 'charades'. The objects and actions are specific enough, but the connection to the 'charades' domain is weak. If the domain were simply 'indoor activity', this would be a 5."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by including more specific details like the 'Dell logo' or the 'green walls' for richer retrieval, but it is generally very good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The visual summary accurately reflects the objects and actions. The objects are present in the actions, and the searchable_text summarizes the visual content effectively. The scene type 'indoor room with green walls' is consistent with the objects and actions described.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the actions described (preparing a lap desk, using a laptop) are plausible for an indoor setting, they are not particularly indicative of 'charades'. The objects and actions are specific enough, but the connection to the 'charades' domain is weak. If the domain were simply 'indoor activity', this would be a 5.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_CF2rDRC8EPQ",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key events and elements. However, it includes a timestamp ('14:41:15') that is not present in the 'actions' timestamps, which slightly reduces its accuracy and usefulness for direct embedding retrieval based on the provided actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The audio summary is consistent with the audio cues. The visual summary accurately reflects the actions. The only minor inconsistency is the mention of a specific timestamp in the searchable_text that doesn't match the provided action timestamps."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (rainy highway, cars, collision, road signs, weather) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'silver van', 'black SUV', 'speed limit 75', and 'blue with Union Jack and stars' flag add to the specificity and realism."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key events and elements. However, it includes a timestamp ('14:41:15') that is not present in the 'actions' timestamps, which slightly reduces its accuracy and usefulness for direct embedding retrieval based on the provided actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The audio summary is consistent with the audio cues. The visual summary accurately reflects the actions. The only minor inconsistency is the mention of a specific timestamp in the searchable_text that doesn't match the provided action timestamps.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (rainy highway, cars, collision, road signs, weather) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'silver van', 'black SUV', 'speed limit 75', and 'blue with Union Jack and stars' flag add to the specificity and realism.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type is accurately identified as 'Kitchen'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The visual description is generally accurate. The presence of a woman in a kitchen preparing food is correct. However, the description of 'cooking' might be an overstatement as she appears to be preparing a drink or snack. The attributes for 'kitchen' are generic but appropriate."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The summary captures the main elements. However, it misses the specific action of the woman preparing a drink and sitting down. The audio cues are reasonable but could be more specific if possible. The visual objects are listed, but the actions are very limited."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "Only one action is described with a timestamp, and it's at the very beginning of the video. There are no timestamps for subsequent actions, and the temporal ordering of events is not detailed."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structure."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a decent summary but lacks specific details about the actions being performed (e.g., preparing a drink, sitting down). It could be more descriptive to improve retrieval."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type is accurately identified as 'Kitchen'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The visual description is generally accurate. The presence of a woman in a kitchen preparing food is correct. However, the description of 'cooking' might be an overstatement as she appears to be preparing a drink or snack. The attributes for 'kitchen' are generic but appropriate.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The summary captures the main elements. However, it misses the specific action of the woman preparing a drink and sitting down. The audio cues are reasonable but could be more specific if possible. The visual objects are listed, but the actions are very limited.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"Only one action is described with a timestamp, and it's at the very beginning of the video. There are no timestamps for subsequent actions, and the temporal ordering of events is not detailed.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structure.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a decent summary but lacks specific details about the actions being performed (e.g., preparing a drink, sitting down). It could be more descriptive to improve retrieval.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all mandatory fields: domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides a good overview of the scene, including details about the environment, characters, and their interactions. It's useful for retrieval, though it could be slightly more detailed about the specific actions or objects mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The domain 'indoor_charades' aligns with the scene type and actions. The objects described in 'objects' are present in the 'actions' and reflected in the 'searchable_text'. The audio cues also fit the described scenario. Minor inconsistency: the searchable text mentions 'dimly lit indoor room with yellow walls' which is not explicitly stated in the visual summary or scene_type."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (cardboard box, paper, smartphone, dumbbells, stool) and actions (opening box, examining contents, using phone) are highly plausible for an 'indoor_charades' domain. The scene type 'indoor playroom' also fits perfectly. The details are specific and not generic."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all mandatory fields: domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides a good overview of the scene, including details about the environment, characters, and their interactions. It's useful for retrieval, though it could be slightly more detailed about the specific actions or objects mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The domain 'indoor_charades' aligns with the scene type and actions. The objects described in 'objects' are present in the 'actions' and reflected in the 'searchable_text'. The audio cues also fit the described scenario. Minor inconsistency: the searchable text mentions 'dimly lit indoor room with yellow walls' which is not explicitly stated in the visual summary or scene_type.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (cardboard box, paper, smartphone, dumbbells, stool) and actions (opening box, examining contents, using phone) are highly plausible for an 'indoor_charades' domain. The scene type 'indoor playroom' also fits perfectly. The details are specific and not generic.\"\n    }\n  ]\n}\n```"
+}

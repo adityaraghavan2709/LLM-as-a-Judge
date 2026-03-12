@@ -1,0 +1,92 @@
+{
+    "video_filename": "fixing_light9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man wearing a white t-shirt and a beanie enters a cluttered garage and begins interacting with a washing machine.",
+                "scene_type": "cluttered garage",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "white t-shirt",
+                            "beanie",
+                            "dark pants"
+                        ]
+                    },
+                    {
+                        "name": "washing machine",
+                        "attributes": [
+                            "white",
+                            "top-loading"
+                        ]
+                    },
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "red",
+                            "partial view"
+                        ]
+                    },
+                    {
+                        "name": "boxes",
+                        "attributes": [
+                            "cardboard",
+                            "stacked"
+                        ]
+                    },
+                    {
+                        "name": "bins",
+                        "attributes": [
+                            "blue",
+                            "green",
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "blue shade",
+                            "purple base"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man walks into the frame from the left side."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man approaches the white washing machine."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "The man leans over the open washing machine."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man appears to be pouring liquid or placing an object into the water in the machine."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man continues to interact with the contents of the washing machine."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a white t-shirt and beanie walks into a cluttered garage filled with boxes, bins, and a red car. He approaches a white top-loading washing machine, leans over it, and appears to be pouring something or placing an item into the water inside."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.03,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

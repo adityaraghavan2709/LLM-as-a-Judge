@@ -1,0 +1,107 @@
+{
+    "video_filename": "v_n2DYBVK-c5c.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio track provided for analysis."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a night drive on a multi-lane highway, transitioning from a well-lit section with moderate traffic to a darker, emptier section later in the evening.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "dashboard visible",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "on the left",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "on the left",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "dark SUV",
+                        "attributes": [
+                            "on the left",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "illuminating the road",
+                            "yellow glow"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green overhead signs",
+                            "directional"
+                        ]
+                    },
+                    {
+                        "name": "lane markings",
+                        "attributes": [
+                            "white dashed lines",
+                            "solid white lines"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle is driving on a multi-lane highway at night, illuminated by streetlights."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The ego vehicle passes a white pickup truck in the left lane."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The ego vehicle passes a dark SUV in the left lane."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The ego vehicle passes a white SUV in the left lane."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The video cuts to a later time (21:18), showing a much darker highway with no streetlights."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The vehicle continues driving on the dark highway, headlights illuminating the road ahead."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The vehicle approaches a green overhead highway sign."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a night drive on a highway. The video begins on a well-lit section of the road with streetlights and moderate traffic, including a white pickup truck, a white SUV, and a dark SUV which are overtaken by the ego vehicle. The scene then cuts to a much later time (21:18) on a dark, unlit stretch of highway where the road is illuminated only by the car's headlights. The vehicle approaches green overhead directional signs."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 35.24,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

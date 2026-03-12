@@ -1,0 +1,107 @@
+{
+    "video_filename": "v_rqeahba94ek.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a night drive through city streets and intersections, eventually stopping behind a red sedan where a driver exits the vehicle.",
+                "scene_type": "City streets and highway at night",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "black",
+                            "moving",
+                            "stopped"
+                        ]
+                    },
+                    {
+                        "name": "red sedan",
+                        "attributes": [
+                            "Chevrolet Impala",
+                            "stopped",
+                            "brake lights on"
+                        ]
+                    },
+                    {
+                        "name": "black car",
+                        "attributes": [
+                            "parked",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "elevated"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "driver",
+                            "exiting vehicle"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "grey shirt",
+                            "standing on road"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle approaches an intersection under an overpass at night."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle comes to a stop at a red light."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle proceeds through the intersection and accelerates."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle drives on a multi-lane road, slowing down for traffic."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Vehicle stops behind a red sedan."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "The driver of the red sedan opens the door and exits the vehicle."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "A man in a grey shirt stands on the left side of the road facing the red car."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage recorded at night shows a vehicle driving through an urban environment. The video begins with the car approaching an intersection beneath a large concrete overpass, waiting at a red traffic light. After the light turns green, the vehicle proceeds through the intersection and accelerates onto a wider road. The car then slows down in traffic and eventually comes to a stop behind a red Chevrolet Impala. The driver of the red car exits the vehicle with the door open. A second individual, a man wearing a grey shirt, is seen standing on the left side of the road, appearing to observe or film the situation."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 26.7,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

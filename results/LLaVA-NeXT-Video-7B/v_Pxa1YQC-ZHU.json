@@ -1,0 +1,56 @@
+{
+    "video_filename": "v_Pxa1YQC-ZHU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car horns",
+                    "engine revving",
+                    "tire noise"
+                ],
+                "summary": "A car is driving on a highway at night with other vehicles."
+            },
+            "visual": {
+                "summary": "A car is driving on a highway at night with other vehicles.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: black",
+                            "make: unknown",
+                            "model: unknown"
+                        ]
+                    },
+                    {
+                        "name": "other_vehicles",
+                        "attributes": [
+                            "color: white",
+                            "make: unknown",
+                            "model: unknown"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car starts driving on the highway."
+                    },
+                    {
+                        "timestamp": "000:0:10",
+                        "description": "Other vehicles are on the highway."
+                    }
+                ]
+            },
+            "searchable_text": "A car drives on a highway at night with other vehicles."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 21.09,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

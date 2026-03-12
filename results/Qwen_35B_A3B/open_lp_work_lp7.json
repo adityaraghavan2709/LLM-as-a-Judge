@@ -1,0 +1,77 @@
+{
+    "video_filename": "open_lp_work_lp7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A woman sits on the floor indoors, handling a white plastic object before opening a silver laptop on her lap.",
+                "scene_type": "indoor room with brick walls",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "sitting",
+                            "black hoodie",
+                            "dark hair"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "silver",
+                            "closed",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "white plastic frame",
+                        "attributes": [
+                            "rectangular"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "bars",
+                            "background"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Woman holding a silver object in her hands."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Woman holding and inspecting a white plastic frame."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Woman holding a closed silver laptop on her lap."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Woman lifting the lid to open the laptop."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Woman looking at the screen of the open laptop."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman with dark hair tied up sits cross-legged on the floor in a room with white brick walls and a window with bars. She is wearing a black zip-up hoodie. She initially holds a silver object and then a white plastic frame-like object. She then places a closed silver laptop on her lap, opens the lid, and looks at the screen."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.75,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_ykmhzbTHUI4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The `modalities.audio.summary` field is a placeholder string, and the `modalities.audio.audio_cues` field is a placeholder list. The `modalities.visual.objects` list is missing the closing bracket. The `modalities.visual.actions` list is truncated, and the last action description is incomplete. The `searchable_text` field is entirely missing."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The `searchable_text` field is completely missing from the provided JSON output."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "The `scene_type` is 'Highway at daytime' but the `visual.summary` describes a 'busy street scene with multiple cars and pedestrians', which is less specific and potentially contradictory. The `actions` are all identical and have a timestamp of '000:00', indicating a lack of actual temporal information or distinct events. The `audio_cues` and `audio.summary` are placeholders and do not reflect any specific audio content. The `objects` list is not properly closed."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam'. The `scene_type` 'Highway at daytime' is plausible. The `objects` 'car' and 'pedestrian' are also plausible. However, the `attributes` listed for 'car' (color, make, model, license plate) and 'pedestrian' (clothing, gender, age) are generic and not specific to a dashcam context where such details might be difficult to discern. The repeated, generic action description also detracts from plausibility."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The `modalities.audio.summary` field is a placeholder string, and the `modalities.audio.audio_cues` field is a placeholder list. The `modalities.visual.objects` list is missing the closing bracket. The `modalities.visual.actions` list is truncated, and the last action description is incomplete. The `searchable_text` field is entirely missing.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The `searchable_text` field is completely missing from the provided JSON output.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"The `scene_type` is 'Highway at daytime' but the `visual.summary` describes a 'busy street scene with multiple cars and pedestrians', which is less specific and potentially contradictory. The `actions` are all identical and have a timestamp of '000:00', indicating a lack of actual temporal information or distinct events. The `audio_cues` and `audio.summary` are placeholders and do not reflect any specific audio content. The `objects` list is not properly closed.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. The `scene_type` 'Highway at daytime' is plausible. The `objects` 'car' and 'pedestrian' are also plausible. However, the `attributes` listed for 'car' (color, make, model, license plate) and 'pedestrian' (clothing, gender, age) are generic and not specific to a dashcam context where such details might be difficult to discern. The repeated, generic action description also detracts from plausibility.\"\n    }\n  ]\n}\n```"
+}

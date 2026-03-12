@@ -1,0 +1,80 @@
+{
+    "video_filename": "holding_cup_watching_tv9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "glass clinking",
+                    "water splashing",
+                    "mopping sound"
+                ],
+                "summary": "Ambient sounds of drinking and cleaning"
+            },
+            "visual": {
+                "summary": "A man in a red shirt drinks from a glass and cleans a cluttered TV stand in a small room.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "clear",
+                            "tall",
+                            "empty"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "flat-screen",
+                            "on",
+                            "displaying colorful content"
+                        ]
+                    },
+                    {
+                        "name": "desk",
+                        "attributes": [
+                            "wooden",
+                            "cluttered",
+                            "with computer peripherals"
+                        ]
+                    },
+                    {
+                        "name": "clothing rack",
+                        "attributes": [
+                            "hanging clothes",
+                            "jeans",
+                            "shirts"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man picks up glass from desk"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Man drinks from glass"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Man grabs cloth from TV stand"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Man wipes TV stand with cloth"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a red shirt sits in a cluttered living room, drinking from a clear glass. He then picks up a cloth and wipes a wooden TV stand covered with various items, including a water bottle and a Pok\u00e9 Ball. The room has a computer desk with pens and a monitor, and clothes hanging on a rack nearby."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.61,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

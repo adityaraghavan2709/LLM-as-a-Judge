@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fixing_light8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes key objects, actions, and the setting, making it suitable for embedding-based retrieval. It could be slightly improved by mentioning the alternating nature of the scenes more explicitly."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary aligns with the objects and actions described. The domain 'indoor_charades' is plausible given the actions, though the actions themselves are not explicitly charades-like. The audio section is marked as 'None' which is consistent with the lack of audio information. The objects listed are present in the actions and summary. The only minor inconsistency is that the domain 'indoor_charades' implies a game, but the actions described are more like everyday activities, which slightly weakens the domain plausibility."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades'. While the setting (living room) and objects (sofa, pillow, electrical box) are plausible for an indoor environment, the described actions ('sitting on a sofa holding a pillow and drinking water', 'standing on a chair fixing an electrical box') are not typical or specific examples of charades. Charades usually involves miming specific words or phrases, which is not evident here. The actions are more like general indoor activities."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes key objects, actions, and the setting, making it suitable for embedding-based retrieval. It could be slightly improved by mentioning the alternating nature of the scenes more explicitly.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary aligns with the objects and actions described. The domain 'indoor_charades' is plausible given the actions, though the actions themselves are not explicitly charades-like. The audio section is marked as 'None' which is consistent with the lack of audio information. The objects listed are present in the actions and summary. The only minor inconsistency is that the domain 'indoor_charades' implies a game, but the actions described are more like everyday activities, which slightly weakens the domain plausibility.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the setting (living room) and objects (sofa, pillow, electrical box) are plausible for an indoor environment, the described actions ('sitting on a sofa holding a pillow and drinking water', 'standing on a chair fixing an electrical box') are not typical or specific examples of charades. Charades usually involves miming specific words or phrases, which is not evident here. The actions are more like general indoor activities.\"\n    }\n  ]\n}\n```"
+}

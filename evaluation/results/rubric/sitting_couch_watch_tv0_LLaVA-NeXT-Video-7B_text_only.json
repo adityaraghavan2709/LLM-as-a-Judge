@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sitting_couch_watch_tv0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is somewhat descriptive but lacks detail. It mentions 'two young men playing a game of charades' and a 'cluttered table with a cup', but misses key visual elements like the book and the actions performed. It could be more comprehensive to aid embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are consistent. The objects described (man, table, book, cup) are plausible within the scene. The actions generally align with the objects present, although the actions are very generic and don't fully reflect the 'charades' aspect of the domain. The searchable text is the weakest link in terms of consistency, as it omits several details present in the visual summary and objects."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible. The scene type 'Living room' and objects like 'man', 'table', 'book', and 'cup' are appropriate. However, the actions described ('Man sitting down at table', 'Man picks up book', etc.) are very generic and don't specifically illustrate the act of playing charades, which is the core of the domain. More descriptive actions related to miming or guessing would enhance plausibility."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is somewhat descriptive but lacks detail. It mentions 'two young men playing a game of charades' and a 'cluttered table with a cup', but misses key visual elements like the book and the actions performed. It could be more comprehensive to aid embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are consistent. The objects described (man, table, book, cup) are plausible within the scene. The actions generally align with the objects present, although the actions are very generic and don't fully reflect the 'charades' aspect of the domain. The searchable text is the weakest link in terms of consistency, as it omits several details present in the visual summary and objects.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible. The scene type 'Living room' and objects like 'man', 'table', 'book', and 'cup' are appropriate. However, the actions described ('Man sitting down at table', 'Man picks up book', etc.) are very generic and don't specifically illustrate the act of playing charades, which is the core of the domain. More descriptive actions related to miming or guessing would enhance plausibility.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "groceries_fridge8",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type is accurately identified as 'Kitchen'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The description of the man wearing a red shirt and pink shorts is accurate. The woman is wearing a blue dress. The refrigerator is black. However, the man is not holding a cup, and the woman is not actively laughing in all frames, though she appears to be engaged. The actions described are plausible but not perfectly aligned with every frame."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The main subjects (man and woman) and the prominent object (refrigerator) are captured. However, the context of 'charades' is inferred rather than explicitly shown through actions. The audio cues are generic and not specific to the video content. The actions are limited and don't fully represent the interaction."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided are all '0:0:0', '0:0:1', and '0:0:2', which is not granular enough to represent the actual flow of actions in the video. The actions are described as if they happen sequentially within the first few seconds, which is not accurate for the entire video duration."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and includes key elements like the subjects, their attire, the setting, and the inferred activity. It provides a good summary for retrieval. However, it could be more specific about the actions if the temporal granularity were better."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type is accurately identified as 'Kitchen'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The description of the man wearing a red shirt and pink shorts is accurate. The woman is wearing a blue dress. The refrigerator is black. However, the man is not holding a cup, and the woman is not actively laughing in all frames, though she appears to be engaged. The actions described are plausible but not perfectly aligned with every frame.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The main subjects (man and woman) and the prominent object (refrigerator) are captured. However, the context of 'charades' is inferred rather than explicitly shown through actions. The audio cues are generic and not specific to the video content. The actions are limited and don't fully represent the interaction.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided are all '0:0:0', '0:0:1', and '0:0:2', which is not granular enough to represent the actual flow of actions in the video. The actions are described as if they happen sequentially within the first few seconds, which is not accurate for the entire video duration.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and includes key elements like the subjects, their attire, the setting, and the inferred activity. It provides a good summary for retrieval. However, it could be more specific about the actions if the temporal granularity were better.\"\n    }\n  ]\n}\n```"
+}

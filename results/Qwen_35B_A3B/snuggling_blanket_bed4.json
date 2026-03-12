@@ -1,0 +1,108 @@
+{
+    "video_filename": "snuggling_blanket_bed4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person is seen lying in a bed, then sitting up, stretching, playing with a pillow, and finally getting out of bed to stand up and hold a bag.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white sheets",
+                            "blue blanket"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing plaid shirt",
+                            "dark pants"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "grey",
+                            "handbag"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "brown",
+                            "in foreground"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person is lying down in bed under a blue blanket."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "The person sits up on the bed."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The person stretches their arms upwards."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The person grabs a white pillow."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The person lies back down holding the pillow."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person sits up again holding the pillow."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The person lies down on their stomach."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The person sits on the edge of the bed."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The person stands up from the bed."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "The person adjusts their pants while standing."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The person holds a grey bag in their hand."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a bedroom with yellow walls. The person starts by lying in bed, then sits up and stretches their arms. They grab a pillow, lie back down with it, then sit up again. They lie on their stomach briefly before sitting on the edge of the bed. Finally, they stand up, adjust their clothing, and pick up a grey bag."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 16.29,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

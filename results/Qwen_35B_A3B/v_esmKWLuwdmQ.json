@@ -1,0 +1,120 @@
+{
+    "video_filename": "v_esmKWLuwdmQ.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "wind noise",
+                    "tires on asphalt"
+                ],
+                "summary": "Ambient driving sounds consistent with a vehicle moving through a quiet suburban or commercial area."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving down a sunny street, slowing down to let a white SUV and a motorcycle cross from the left, then continuing forward.",
+                "scene_type": "Suburban commercial street with palm trees and office buildings",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "pulling out",
+                            "crossing intersection"
+                        ]
+                    },
+                    {
+                        "name": "motorcycle",
+                        "attributes": [
+                            "rider",
+                            "passing"
+                        ]
+                    },
+                    {
+                        "name": "red sedan",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "grey SUV",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "blue sedan",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "palm trees",
+                        "attributes": [
+                            "tall",
+                            "lining the street"
+                        ]
+                    },
+                    {
+                        "name": "office building",
+                        "attributes": [
+                            "white",
+                            "South Valley Vascular"
+                        ]
+                    },
+                    {
+                        "name": "apartment complex",
+                        "attributes": [
+                            "white",
+                            "multi-story"
+                        ]
+                    },
+                    {
+                        "name": "sun",
+                        "attributes": [
+                            "bright",
+                            "causing glare"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving down a sunny street at 37 km/h."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A white SUV becomes visible on the left, preparing to pull out."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The white SUV pulls out into the road, crossing the ego vehicle's path."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The ego vehicle slows down significantly as the white SUV and a motorcycle pass."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The ego vehicle comes to a near stop (0 km/h) to allow traffic to clear."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The white SUV drives away, and the ego vehicle begins to accelerate."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The vehicle resumes driving down the road, passing parked cars."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle driving down a sunny commercial street lined with palm trees and office buildings. The vehicle approaches an intersection where a white SUV pulls out from the left. The ego vehicle slows to a stop to let the white SUV and a motorcycle pass. Once clear, the vehicle accelerates and continues down the road past parked cars and apartment complexes."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 29.85,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

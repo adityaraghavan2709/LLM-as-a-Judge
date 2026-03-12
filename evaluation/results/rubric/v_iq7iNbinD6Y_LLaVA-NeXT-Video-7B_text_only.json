@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_iq7iNbinD6Y",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 1,
+      "reasoning": "The provided output is not valid JSON. It contains extraneous text before and after the JSON structure, and the JSON itself is incomplete. It also includes placeholder text like 'string or 'None'' and 'object_name' which are not actual data. The schema itself is also incomplete as noted by the user, but the primary issue is the invalid and incomplete JSON output."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field contains only a placeholder description ('A comprehensive, prose-style description optimized for embedding models.') and no actual descriptive text. Therefore, it is not useful for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 1,
+      "reasoning": "The output is not internally consistent because it is not valid JSON and contains placeholder values. The domain is listed as 'indoor_charades | outdoor_dashcam', which is ambiguous. The analysis sections for each domain also contain placeholder text for 'transcript', 'summary', 'scene_type', 'objects', and 'actions', indicating a lack of actual data and thus no consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 2,
+      "reasoning": "The descriptions provided for 'indoor_charades' and 'outdoor_dashcam' are very generic and rely heavily on placeholder text. While the general concepts of 'indoor_charades' involving human-object interaction and 'outdoor_dashcam' focusing on traffic are plausible, the lack of specific details, objects, or actions makes it impossible to assess true plausibility or specificity. The audio cues provided ('microwave', 'person talking', 'car horn', 'wind sound') are plausible for the respective domains but are not tied to any specific events or objects."
+    }
+  ],
+  "average_score": 1.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 1,\n      \"reasoning\": \"The provided output is not valid JSON. It contains extraneous text before and after the JSON structure, and the JSON itself is incomplete. It also includes placeholder text like 'string or 'None'' and 'object_name' which are not actual data. The schema itself is also incomplete as noted by the user, but the primary issue is the invalid and incomplete JSON output.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field contains only a placeholder description ('A comprehensive, prose-style description optimized for embedding models.') and no actual descriptive text. Therefore, it is not useful for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 1,\n      \"reasoning\": \"The output is not internally consistent because it is not valid JSON and contains placeholder values. The domain is listed as 'indoor_charades | outdoor_dashcam', which is ambiguous. The analysis sections for each domain also contain placeholder text for 'transcript', 'summary', 'scene_type', 'objects', and 'actions', indicating a lack of actual data and thus no consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 2,\n      \"reasoning\": \"The descriptions provided for 'indoor_charades' and 'outdoor_dashcam' are very generic and rely heavily on placeholder text. While the general concepts of 'indoor_charades' involving human-object interaction and 'outdoor_dashcam' focusing on traffic are plausible, the lack of specific details, objects, or actions makes it impossible to assess true plausibility or specificity. The audio cues provided ('microwave', 'person talking', 'car horn', 'wind sound') are plausible for the respective domains but are not tied to any specific events or objects.\"\n    }\n  ]\n}\n```"
+}

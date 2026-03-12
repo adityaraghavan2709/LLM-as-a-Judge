@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fridge_drink_water2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures the main actions and objects. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the 'magnets' on the refrigerator or the 'curly hair' of the man, to enhance retrieval potential."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio cues (cup clinking, fridge opening) align with the visual actions. The visual summary accurately reflects the objects and actions described. The searchable text is a good textual representation of the visual and audio information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (kitchen, man interacting with food and refrigerator) and actions (drinking, opening fridge) are highly plausible for a charades game played indoors. The objects and their attributes are specific and realistic for such a setting."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures the main actions and objects. It could be slightly improved by incorporating more specific details from the visual summary and objects, such as the 'magnets' on the refrigerator or the 'curly hair' of the man, to enhance retrieval potential.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio cues (cup clinking, fridge opening) align with the visual actions. The visual summary accurately reflects the objects and actions described. The searchable text is a good textual representation of the visual and audio information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (kitchen, man interacting with food and refrigerator) and actions (drinking, opening fridge) are highly plausible for a charades game played indoors. The objects and their attributes are specific and realistic for such a setting.\"\n    }\n  ]\n}\n```"
+}

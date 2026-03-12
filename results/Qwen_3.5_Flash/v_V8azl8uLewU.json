@@ -1,0 +1,119 @@
+{
+    "video_filename": "v_V8azl8uLewU.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle driving down a multi-lane road on a sunny day, passing construction zones and commercial buildings, eventually revealing a silver sedan parked on a grassy embankment with a man standing nearby.",
+                "scene_type": "Multi-lane road with commercial areas and construction",
+                "objects": [
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "parked",
+                            "on grass",
+                            "off-road"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "grey shirt",
+                            "tan shorts",
+                            "standing",
+                            "walking"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving",
+                            "ahead"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "driving",
+                            "ahead"
+                        ]
+                    },
+                    {
+                        "name": "white car",
+                        "attributes": [
+                            "driving",
+                            "ahead"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "passing",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "orange construction barrels",
+                        "attributes": [
+                            "lining the road",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "tall towers"
+                        ]
+                    },
+                    {
+                        "name": "Ross sign",
+                        "attributes": [
+                            "billboard",
+                            "commercial"
+                        ]
+                    },
+                    {
+                        "name": "Welcome Home sign",
+                        "attributes": [
+                            "yard sign",
+                            "colorful"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle drives down a multi-lane road with construction barrels on the left."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "A silver sedan is visible parked on the grassy embankment to the right."
+                    },
+                    {
+                        "timestamp": "00:34",
+                        "description": "A man in a grey shirt and tan shorts is standing near the right edge of the road."
+                    },
+                    {
+                        "timestamp": "00:37",
+                        "description": "The man turns and begins walking up the grassy hill away from the road."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving on a sunny day along a multi-lane road. The road has construction barrels on the left side. On the right, there are commercial buildings including a Ross and Five Below. A silver sedan is parked off-road on a grassy hill. A man is seen standing near the road edge and then walking up the hill towards the parked car. Other vehicles, including a black SUV, a red car, and a grey sedan, are driving in the adjacent lanes."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 44.28,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

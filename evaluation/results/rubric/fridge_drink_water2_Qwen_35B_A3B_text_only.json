@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fridge_drink_water2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected data types."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by mentioning the specific actions like 'eating', 'drinking', and 'opening refrigerator' more explicitly, as these are key to retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary aligns with the visual summary and actions. The objects listed are present in the actions and visual summary. The searchable text accurately reflects the visual summary and actions. The only minor inconsistency is that 'sandwich' is listed as an object but the action description is 'piece of bread or a sandwich', which is a slight ambiguity."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene, objects (kitchen, man, cup, refrigerator, stove, cabinets, sandwich, clock, sink), and actions (eating, drinking, opening fridge) are highly plausible for a charades game played indoors, especially in a kitchen setting. The actions are common and easily mimed."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected data types.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by mentioning the specific actions like 'eating', 'drinking', and 'opening refrigerator' more explicitly, as these are key to retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary aligns with the visual summary and actions. The objects listed are present in the actions and visual summary. The searchable text accurately reflects the visual summary and actions. The only minor inconsistency is that 'sandwich' is listed as an object but the action description is 'piece of bread or a sandwich', which is a slight ambiguity.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene, objects (kitchen, man, cup, refrigerator, stove, cabinets, sandwich, clock, sink), and actions (eating, drinking, opening fridge) are highly plausible for a charades game played indoors, especially in a kitchen setting. The actions are common and easily mimed.\"\n    }\n  ]\n}\n```"
+}

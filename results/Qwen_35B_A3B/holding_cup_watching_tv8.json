@@ -1,0 +1,125 @@
+{
+    "video_filename": "holding_cup_watching_tv8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A woman in a patterned dress moves a pink pillow in a living area, followed by a man pouring and drinking water at a glass table.",
+                "scene_type": "living room / bedroom",
+                "objects": [
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "black and white patterned"
+                        ]
+                    },
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "pink sheet"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "pink"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on"
+                        ]
+                    },
+                    {
+                        "name": "glass table",
+                        "attributes": [
+                            "dining table"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "metal cup",
+                        "attributes": [
+                            "silver"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "wearing patterned dress"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing striped shirt",
+                            "pink shorts"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A woman sits on a patterned sofa."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The woman stands up and walks towards a bed."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The woman picks up a pink pillow from the bed."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The woman carries the pink pillow towards a TV stand."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The woman places the pillow on a small wooden table."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The woman sits on the small wooden table."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A man sits at a glass table."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "The man pours water from a bottle into a metal cup."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The man drinks from the metal cup."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "The man places the cup back on the table."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a woman in a patterned nightgown sitting on a sofa, then getting up to pick up a pink pillow from a bed. She carries the pillow to a small table near a TV and sits on it. The scene then cuts to a man in a striped shirt and pink shorts sitting at a glass table. He pours water from a bottle into a metal cup and drinks it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.59,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

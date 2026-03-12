@@ -1,0 +1,116 @@
+{
+    "video_filename": "v_k1Ah1wQxavs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine hum",
+                    "tire noise"
+                ],
+                "summary": "Ambient highway sounds consistent with slow-moving traffic, including engine idling and tire rumble."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle navigating congested highway traffic on a sunny day, passing various cars and large trucks.",
+                "scene_type": "Highway / Freeway",
+                "objects": [
+                    {
+                        "name": "Blue Hyundai Tucson",
+                        "attributes": [
+                            "SUV",
+                            "rear view",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "White Semi-Trailer",
+                        "attributes": [
+                            "J.B. Hunt",
+                            "360box",
+                            "large truck"
+                        ]
+                    },
+                    {
+                        "name": "Black Jeep Grand Cherokee",
+                        "attributes": [
+                            "SUV",
+                            "rear view",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "Blue Container Truck",
+                        "attributes": [
+                            "Seaco",
+                            "shipping container",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "White Sedan",
+                        "attributes": [
+                            "Toyota Corolla",
+                            "rear view"
+                        ]
+                    },
+                    {
+                        "name": "Tanker Truck",
+                        "attributes": [
+                            "silver tank",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "Silver Minivan",
+                        "attributes": [
+                            "Kia Sedona",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "Overpass",
+                        "attributes": [
+                            "green signs",
+                            "I-355"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle is driving slowly behind a blue Hyundai Tucson in the left lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Traffic is stopped or moving very slowly; a large white semi-truck is visible in the right lane."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The ego vehicle is now following a black Jeep Grand Cherokee in the center lane."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "A silver tanker truck is driving in the left lane next to the black Jeep."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "The ego vehicle is behind a white sedan, with a large blue Seaco container truck in the left lane."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "The vehicle approaches an overpass with green highway signs indicating I-355 North and South."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a multi-lane highway during the day. The video starts with the ego vehicle following a blue Hyundai Tucson in slow traffic. A white J.B. Hunt semi-truck is in the adjacent right lane. As the video progresses, the ego vehicle shifts lanes or traffic moves, and the vehicle ends up following a black Jeep Grand Cherokee. A silver tanker truck passes on the left. Later, the ego vehicle is behind a white Toyota Corolla, with a large blue Seaco shipping container truck in the left lane. The video ends as the vehicle approaches an overpass with signs for I-355 North and South, with a white pickup truck visible in the right lane."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 25.28,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

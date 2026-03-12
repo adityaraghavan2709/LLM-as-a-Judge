@@ -1,0 +1,10 @@
+{
+    "video_filename": "fixing_light9.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise, indoor sounds\"],\n      \"summary\": \"A man is seen working in a cluttered room with various items scattered around, including a washing machine, a dryer, and a pile of clothes.\"\n    },\n    \"visual\": {\n      \"summary\": \"A man is seen working in a cluttered room with various items scattered around, including a washing machine, a dryer, and a pile of clothes.\",\n      \"scene_type\": \"Indoor\",\n      \"objects\": [\n        {\n          \"name\": \"washing_machine\",\n          \"attributes\": [\"white\", \"plastic\", \"electrical\", \"appliance\"]\n        },\n        {\n          \"name\": \"dryer\",\n          \"attributes\": [\"white\", \"plastic\", \"electrical\", \"appliance\"]\n        },\n        {\n          \"name\": \"pile_of_clothes\",\n          \"attributes\": [\"clothing\", \"fabric\", \"pile\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"A man is seen working in a cluttered room with various items scattered around, including a washing machine, a dryer, and a pile of clothes.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A man is seen working in a cluttered room with various items scattered around, including a washing machine, a dryer, and a pile of clothes.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 557.11,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.17
+    }
+}

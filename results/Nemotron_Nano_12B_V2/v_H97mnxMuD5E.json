@@ -1,0 +1,70 @@
+{
+    "video_filename": "v_H97mnxMuD5E.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A busy highway with multiple vehicles, including a white pickup truck, and a person exiting the truck. Trees, power lines, and roadside infrastructure are visible.",
+                "scene_type": "highway during daytime",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "gray",
+                            "moving",
+                            "stopped"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "white",
+                            "pickup",
+                            "open door"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "dense"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "multiple"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "wearing floral shirt and shorts"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person exits white pickup truck and walks towards the roadside"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a busy highway scene with heavy traffic, including a white pickup truck. A person wearing a floral shirt and shorts exits the truck and walks toward the roadside. The surroundings include green trees, power lines, and roadside infrastructure under a partly cloudy sky."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 9.73,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

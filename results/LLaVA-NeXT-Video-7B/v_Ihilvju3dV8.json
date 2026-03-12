@@ -1,0 +1,86 @@
+{
+    "video_filename": "v_Ihilvju3dV8.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car engine noise",
+                    "honking",
+                    "bird chirping"
+                ],
+                "summary": "A car drives down a street with a few pedestrians and birds in the background."
+            },
+            "visual": {
+                "summary": "A car drives down a street with a few pedestrians and birds in the background.",
+                "scene_type": "Street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: black",
+                            "make: Honda",
+                            "model: Civic"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing: casual",
+                            "gender: male"
+                        ]
+                    },
+                    {
+                        "name": "bird",
+                        "attributes": [
+                            "species: sparrow"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "Car starts moving"
+                    },
+                    {
+                        "timestamp": "000:0:10",
+                        "description": "Car accelerates"
+                    },
+                    {
+                        "timestamp": "000:0:20",
+                        "description": "Car turns left"
+                    },
+                    {
+                        "timestamp": "000:0:30",
+                        "description": "Car slows down"
+                    },
+                    {
+                        "timestamp": "000:0:40",
+                        "description": "Car stops"
+                    },
+                    {
+                        "timestamp": "000:0:50",
+                        "description": "Pedestrian crosses street"
+                    },
+                    {
+                        "timestamp": "000:0:60",
+                        "description": "Pedestrian walks away"
+                    },
+                    {
+                        "timestamp": "000:0:70",
+                        "description": "Bird flies away"
+                    }
+                ]
+            },
+            "searchable_text": "A car drives down a street with a few pedestrians and birds in the background."
+        },
+        "searchable_text": "A car drives down a street with a few pedestrians and birds in the background."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 30.36,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.81
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "lying_on_floor0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It's good for retrieval, but could be slightly more detailed by mentioning the 'dresser' or 'clothes' if they were prominent, though their absence doesn't significantly detract."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are consistent. The domain 'indoor_charades' is plausible for the described actions. The visual summary accurately reflects the objects and actions. The searchable text aligns perfectly with the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The actions described (opening a closet, retrieving an item, sitting inside) are highly plausible for a game like 'indoor charades'. The objects and scene details (bedroom, closet with shelves, person with specific clothing) are specific and fit the domain well."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It's good for retrieval, but could be slightly more detailed by mentioning the 'dresser' or 'clothes' if they were prominent, though their absence doesn't significantly detract.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are consistent. The domain 'indoor_charades' is plausible for the described actions. The visual summary accurately reflects the objects and actions. The searchable text aligns perfectly with the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The actions described (opening a closet, retrieving an item, sitting inside) are highly plausible for a game like 'indoor charades'. The objects and scene details (bedroom, closet with shelves, person with specific clothing) are specific and fit the domain well.\"\n    }\n  ]\n}\n```"
+}

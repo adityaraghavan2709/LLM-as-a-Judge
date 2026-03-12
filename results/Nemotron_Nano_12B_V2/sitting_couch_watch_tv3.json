@@ -1,0 +1,78 @@
+{
+    "video_filename": "sitting_couch_watch_tv3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or dialogue present."
+            },
+            "visual": {
+                "summary": "A person interacts with items on a cluttered coffee table before sitting on a couch with a large bag.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "cluttered with pillows"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "wooden",
+                            "cluttered with books, cans, and a red water bottle"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "dark wood",
+                            "filled with books and binders"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "on desk"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "large brown duffel bag with white text"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person bends over coffee table to pick up a book."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person places the book down and adjusts items on the table."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person sits on the couch and pulls the large bag onto their lap."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person leans back on the couch, holding the bag."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a gray shirt and gray pants is seen in a cluttered living room. He bends over a coffee table filled with books, cans, and a red water bottle, picks up a book, and places it down. He then sits on a beige couch, pulling a large brown duffel bag with white text onto his lap. The room includes a bookshelf, a laptop on a desk, and scattered items around the coffee table."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.86,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

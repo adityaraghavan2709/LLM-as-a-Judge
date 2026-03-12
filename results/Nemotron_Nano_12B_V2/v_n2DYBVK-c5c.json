@@ -1,0 +1,88 @@
+{
+    "video_filename": "v_n2DYBVK-c5c.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "wind noise",
+                    "occasional horn honking"
+                ],
+                "summary": "Nighttime highway driving with ambient traffic sounds"
+            },
+            "visual": {
+                "summary": "Nighttime highway driving with multiple lanes, streetlights, and mixed traffic flow",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedans",
+                            "SUVs",
+                            "various colors"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "large cargo trucks",
+                            "white and red coloration"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "yellow illumination",
+                            "overhead positioning"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green directional signs",
+                            "white speed limit signs"
+                        ]
+                    },
+                    {
+                        "name": "dashboard",
+                        "attributes": [
+                            "black interior",
+                            "visible air vents"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:09:03",
+                        "description": "White sedan changes lanes to the right"
+                    },
+                    {
+                        "timestamp": "00:09:05",
+                        "description": "Large white truck enters the highway from the left"
+                    },
+                    {
+                        "timestamp": "00:09:07",
+                        "description": "Black SUV overtakes a silver sedan in the left lane"
+                    },
+                    {
+                        "timestamp": "00:09:11",
+                        "description": "Red truck exits the highway via the right exit ramp"
+                    },
+                    {
+                        "timestamp": "00:09:13",
+                        "description": "Blue sedan merges into the right lane from the exit"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A nighttime dashcam recording shows a multi-lane highway with vehicles including sedans, SUVs, and trucks. Streetlights illuminate the road as cars change lanes, merge, and exit. Green directional signs and white speed limit signs are visible along the roadside. The dashboard interior is partially visible with air vents and a black surface."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 23.28,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

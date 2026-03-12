@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_RzSTrUPNLg4.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"Traffic sounds and weather conditions\"\n    },\n    \"visual\": {\n      \"summary\": \"High-level 1-2 sentence overview of traffic and weather\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"truck\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"lights\",\n          \"attributes\": [\"color\", \"type\"]\n        },\n        {\n          \"name\": \"weather\",\n          \"attributes\": [\"cloudiness\", \"temperature\"]\n        }\n    ],\n    \"actions\": [\n      \"timestamp\": \"MM:SS\",\n      \"description\": \"Granular action description\"\n    ]\n  },\n  \"searchable_text\": \"A comprehensive, prose-style description optimized for embedding models.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 41.66,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

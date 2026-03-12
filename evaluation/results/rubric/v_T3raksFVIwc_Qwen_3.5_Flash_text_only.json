@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and highly useful for retrieval. It synthesizes information from the visual summary, objects, and actions, providing context (sunny day, scattered clouds) and specific details (Exit 13, Winchester, Lexington, I-60, I-75, I-64, silver hatchback, black sedan, white Ford Bronco, silver pickup truck, red light). It effectively captures the essence of the scene for embedding-based search."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, actions, and searchable text. The audio cues and summary describe ambient driving sounds, which are expected in a dashcam recording. The objects described (SUVs, hatchback, sedan, pickup truck, signs, traffic lights) are all present and accounted for in the actions and searchable text. The timestamps in actions logically progress the narrative described in the visual summary and searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. The scene type (highway exit ramp and signalized intersection), objects (various vehicles, road signs, traffic lights, barriers), and actions (driving, exiting, stopping, crossing intersection) are all typical of dashcam footage. The specific details like 'Exit 13', 'Winchester', 'Lexington', 'I-60', 'I-75', 'I-64', and the description of a traffic accident involving specific vehicle types (silver hatchback, black sedan) add to the specificity and plausibility."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and highly useful for retrieval. It synthesizes information from the visual summary, objects, and actions, providing context (sunny day, scattered clouds) and specific details (Exit 13, Winchester, Lexington, I-60, I-75, I-64, silver hatchback, black sedan, white Ford Bronco, silver pickup truck, red light). It effectively captures the essence of the scene for embedding-based search.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, actions, and searchable text. The audio cues and summary describe ambient driving sounds, which are expected in a dashcam recording. The objects described (SUVs, hatchback, sedan, pickup truck, signs, traffic lights) are all present and accounted for in the actions and searchable text. The timestamps in actions logically progress the narrative described in the visual summary and searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. The scene type (highway exit ramp and signalized intersection), objects (various vehicles, road signs, traffic lights, barriers), and actions (driving, exiting, stopping, crossing intersection) are all typical of dashcam footage. The specific details like 'Exit 13', 'Winchester', 'Lexington', 'I-60', 'I-75', 'I-64', and the description of a traffic accident involving specific vehicle types (silver hatchback, black sedan) add to the specificity and plausibility.\"\n    }\n  ]\n}\n```"
+}

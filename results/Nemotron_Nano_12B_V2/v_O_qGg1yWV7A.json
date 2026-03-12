@@ -1,0 +1,73 @@
+{
+    "video_filename": "v_O_qGg1yWV7A.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or speech present in the footage."
+            },
+            "visual": {
+                "summary": "A vehicle travels along a multi-lane highway during daylight, passing other cars and approaching road signs under clear skies.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "large",
+                            "four-door",
+                            "traveling in adjacent lane"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "dashboard view",
+                            "partial front visible"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green directional signs",
+                            "orange construction warning"
+                        ]
+                    },
+                    {
+                        "name": "vegetation",
+                        "attributes": [
+                            "dense trees",
+                            "grassy median"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "19:24:27",
+                        "description": "Vehicle accelerates from a stationary position, merging into traffic."
+                    },
+                    {
+                        "timestamp": "19:24:34",
+                        "description": "White SUV overtakes the red car's lane."
+                    },
+                    {
+                        "timestamp": "19:24:40",
+                        "description": "Approach to a highway exit ramp with directional signage."
+                    },
+                    {
+                        "timestamp": "19:25:01",
+                        "description": "Vehicle passes a construction zone marked by orange signage."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a white SUV driving on a sunny highway, passing other vehicles and approaching road signs. The footage shows clear skies, greenery along the roadside, and a red car's dashboard in the foreground. Traffic flows smoothly with occasional lane changes and exit ramp signage visible."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 11.92,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

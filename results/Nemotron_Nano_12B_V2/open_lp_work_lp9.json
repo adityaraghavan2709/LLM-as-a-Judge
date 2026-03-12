@@ -1,0 +1,76 @@
+{
+    "video_filename": "open_lp_work_lp9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or dialogue present."
+            },
+            "visual": {
+                "summary": "A person interacts with a laptop and surrounding objects in a small indoor space with green walls.",
+                "scene_type": "Indoor room with green walls and a small table",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "Dell logo",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "cushion",
+                        "attributes": [
+                            "red",
+                            "patterned",
+                            "resting on lap"
+                        ]
+                    },
+                    {
+                        "name": "cloth",
+                        "attributes": [
+                            "patterned",
+                            "folded",
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "small",
+                            "black",
+                            "metal legs"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits on a low table with a cushion on their lap."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person places a folded patterned cloth on the table."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person adjusts the laptop screen and begins typing."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person leans forward to focus on the laptop screen."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A bald individual wearing a checkered shirt sits on a low table indoors, using a Dell laptop. They place a patterned cloth on the table and adjust the laptop while focusing on the screen. The room has green walls and natural light from a window."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 6.54,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

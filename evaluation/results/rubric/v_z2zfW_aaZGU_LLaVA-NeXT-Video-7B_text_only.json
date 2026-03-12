@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_z2zfW_aaZGU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist at the top level as per the schema."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures the key elements of the scene (highway, vehicles, weather). It could be slightly more detailed by including the presence of trucks mentioned in the summary, but it's good for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, audio summary, objects, actions, and searchable text are largely consistent. The audio summary mentions 'multiple cars and trucks', while the visual summary and objects only detail cars. The actions also align with the visual descriptions. The duplicated 'searchable_text' field is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene (highway, cars, trucks, bridge, sunny weather) is highly plausible for an 'outdoor_dashcam' domain. The details like car colors and lane positioning are specific and relevant."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within 'modalities.visual'. It should only exist at the top level as per the schema.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures the key elements of the scene (highway, vehicles, weather). It could be slightly more detailed by including the presence of trucks mentioned in the summary, but it's good for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, audio summary, objects, actions, and searchable text are largely consistent. The audio summary mentions 'multiple cars and trucks', while the visual summary and objects only detail cars. The actions also align with the visual descriptions. The duplicated 'searchable_text' field is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene (highway, cars, trucks, bridge, sunny weather) is highly plausible for an 'outdoor_dashcam' domain. The details like car colors and lane positioning are specific and relevant.\"\n    }\n  ]\n}\n```"
+}

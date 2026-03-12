@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_Ihilvju3dV8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key events and objects. It includes details like the business name, vehicle types, and actions. It could be slightly improved by incorporating more specific visual details if available, but it's very good for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the driving context. The visual summary, scene type, objects, and actions all describe the same event sequence. The searchable text accurately reflects the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario, objects (Ego vehicle, Black SUV, Silver SUV, White pickup truck, Blue minivan, Elements Massage building, residential buildings, stop sign, trees, road markings), and actions (driving through parking lot, approaching intersection, waiting, crossing intersection) are all highly plausible for an 'outdoor_dashcam' domain. The details are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key events and objects. It includes details like the business name, vehicle types, and actions. It could be slightly improved by incorporating more specific visual details if available, but it's very good for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the driving context. The visual summary, scene type, objects, and actions all describe the same event sequence. The searchable text accurately reflects the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario, objects (Ego vehicle, Black SUV, Silver SUV, White pickup truck, Blue minivan, Elements Massage building, residential buildings, stop sign, trees, road markings), and actions (driving through parking lot, approaching intersection, waiting, crossing intersection) are all highly plausible for an 'outdoor_dashcam' domain. The details are specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

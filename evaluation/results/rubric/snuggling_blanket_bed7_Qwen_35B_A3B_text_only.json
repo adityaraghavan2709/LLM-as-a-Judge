@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "snuggling_blanket_bed7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It could be slightly improved by incorporating more specific details from the objects and actions, such as the man's attire or the patterned blanket."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is a bit of a mismatch with the described scene, which is more of a daily routine. The searchable text mentions 'red walls and wooden floors' which are not explicitly listed in the objects or visual summary, creating a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 2,
+      "reasoning": "The domain 'indoor_charades' is not plausible for the described content. The actions of waking up, putting on glasses, and making coffee are typical daily activities, not charades. The objects and scene type are plausible for an indoor setting, but the overall context does not fit the charades domain."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It could be slightly improved by incorporating more specific details from the objects and actions, such as the man's attire or the patterned blanket.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is a bit of a mismatch with the described scene, which is more of a daily routine. The searchable text mentions 'red walls and wooden floors' which are not explicitly listed in the objects or visual summary, creating a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 2,\n      \"reasoning\": \"The domain 'indoor_charades' is not plausible for the described content. The actions of waking up, putting on glasses, and making coffee are typical daily activities, not charades. The objects and scene type are plausible for an indoor setting, but the overall context does not fit the charades domain.\"\n    }\n  ]\n}\n```"
+}

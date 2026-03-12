@@ -1,0 +1,56 @@
+{
+    "video_filename": "v_z2zfW_aaZGU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "wind noise",
+                    "tire noise"
+                ],
+                "summary": "Ambient sounds of highway driving, including engine noise and wind, potentially with traffic sounds."
+            },
+            "visual": {
+                "summary": "Dashcam footage of a car driving on a multi-lane highway during late afternoon, passing under overpasses and avoiding a stopped vehicle on the shoulder.",
+                "scene_type": "highway",
+                "objects": [
+                    "white car (ego vehicle)",
+                    "red car",
+                    "white SUV",
+                    "white pickup truck",
+                    "overpass",
+                    "highway signs",
+                    "trees",
+                    "windshield smudges"
+                ],
+                "actions": [
+                    {
+                        "timestamp": "22:16:36",
+                        "description": "The ego vehicle is driving on a multi-lane highway with a red car visible in the left lane."
+                    },
+                    {
+                        "timestamp": "22:17:06",
+                        "description": "The vehicle passes under a large green highway sign indicating I-5 North towards Seattle."
+                    },
+                    {
+                        "timestamp": "22:18:34",
+                        "description": "A white pickup truck is visible stopped on the right shoulder with dust or debris around it."
+                    },
+                    {
+                        "timestamp": "22:18:42",
+                        "description": "The ego vehicle passes the stopped truck where people appear to be standing near the driver's side door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "This video captures a drive along a multi-lane highway, likely I-5 North towards Seattle, during late afternoon. The footage begins with the ego vehicle traveling in a middle lane, passing a red sedan in the left lane. The car drives under an overpass displaying exit signs for NE 16th St and Mill Plain Blvd. As the journey continues, the sun creates significant glare on the windshield. Towards the end of the clip, the driver approaches a white pickup truck stopped on the right shoulder, kicking up dust, with individuals standing beside it. The ego vehicle slows and moves to the left lane to safely pass the stationary vehicle and the people."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 24.0,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

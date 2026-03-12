@@ -1,0 +1,103 @@
+{
+    "video_filename": "v_vUgf2ToQKmk.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine idling",
+                    "tires on pavement"
+                ],
+                "summary": "Ambient sounds of a vehicle at an intersection and driving on a road, including engine noise and traffic."
+            },
+            "visual": {
+                "summary": "Dashcam footage shows a vehicle waiting at an intersection as a large Dollar General truck turns left, followed by the vehicle proceeding through the intersection, turning left onto a ramp, and merging onto a highway.",
+                "scene_type": "Intersection and highway on-ramp",
+                "objects": [
+                    {
+                        "name": "Dollar General Truck",
+                        "attributes": [
+                            "white",
+                            "semi-trailer",
+                            "turning left"
+                        ]
+                    },
+                    {
+                        "name": "Black SUV",
+                        "attributes": [
+                            "Honda Pilot",
+                            "turning right"
+                        ]
+                    },
+                    {
+                        "name": "White Pickup Truck",
+                        "attributes": [
+                            "Ford Ranger",
+                            "driving straight"
+                        ]
+                    },
+                    {
+                        "name": "Traffic Lights",
+                        "attributes": [
+                            "hanging",
+                            "green arrow"
+                        ]
+                    },
+                    {
+                        "name": "Grey SUV",
+                        "attributes": [
+                            "Volvo",
+                            "driving ahead"
+                        ]
+                    },
+                    {
+                        "name": "Road Signs",
+                        "attributes": [
+                            "Farmington Rd",
+                            "Exit 16"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A large white Dollar General semi-truck is turning left across the intersection in front of the camera car."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The camera car begins to move forward as the truck clears the intersection."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A white pickup truck drives past the camera car from the right."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A black SUV turns right in front of the camera car."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The camera car turns left onto a curved on-ramp."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The camera car is driving on the curved ramp, following a grey SUV."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The camera car merges onto the main highway lanes."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a car at an intersection with a Dollar General truck turning left. The car proceeds through the intersection, passes a white pickup truck, and turns left onto a ramp. The car drives along a curved on-ramp, following a grey SUV, and merges onto a highway. Traffic lights and road signs for Farmington Rd and Exit 16 are visible."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.35,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

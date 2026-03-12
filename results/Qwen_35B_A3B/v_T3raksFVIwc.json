@@ -1,0 +1,117 @@
+{
+    "video_filename": "v_T3raksFVIwc.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise on pavement",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of a vehicle driving on a highway and slowing down for a stop at an intersection."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle exiting a highway onto an exit ramp and stopping at a red light intersection where a silver car appears to be stopped or involved in an incident.",
+                "scene_type": "Highway exit ramp and intersection",
+                "objects": [
+                    {
+                        "name": "blue SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "Chevrolet Equinox"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "on the left",
+                            "Nissan Rogue"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "crossing traffic",
+                            "Ford Bronco"
+                        ]
+                    },
+                    {
+                        "name": "silver hatchback",
+                        "attributes": [
+                            "stopped in intersection",
+                            "possibly damaged"
+                        ]
+                    },
+                    {
+                        "name": "silver pickup truck",
+                        "attributes": [
+                            "crossing traffic"
+                        ]
+                    },
+                    {
+                        "name": "highway signs",
+                        "attributes": [
+                            "green",
+                            "Exit 13",
+                            "I-75",
+                            "I-64",
+                            "US-60"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "hanging"
+                        ]
+                    },
+                    {
+                        "name": "concrete barrier",
+                        "attributes": [
+                            "left side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving on the highway approaching Exit 13."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle merges onto the exit ramp, following a blue SUV."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle drives up the exit ramp under overhead signs for Winchester and Lexington."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Vehicle approaches the intersection and sees red traffic lights."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle slows down, observing cross traffic including a white SUV and a silver hatchback."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Vehicle comes to a complete stop at the stop line."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle waits at the red light as other cars cross the intersection."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a drive on a sunny day with scattered clouds. The vehicle travels on a multi-lane highway, approaching Exit 13 which leads to US-60, I-75, and I-64 towards Winchester and Lexington. The car merges onto the exit ramp, following a blue SUV. As the vehicle approaches the end of the ramp, it encounters a traffic light intersection. The lights are red. In the intersection, there appears to be a stopped silver hatchback and a black sedan, possibly involved in a minor collision or breakdown, blocking part of the cross traffic. A white SUV and a silver pickup truck are seen crossing the intersection. The ego vehicle slows down and comes to a complete stop at the stop line, waiting for the light to change."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 25.33,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

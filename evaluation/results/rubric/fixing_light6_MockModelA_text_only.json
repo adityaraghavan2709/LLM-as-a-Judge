@@ -1,0 +1,29 @@
+{
+  "model_name": "MockModelA",
+  "video_name": "fixing_light6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, covering the main actions, objects, and scene. It also includes a relevant domain-specific tag ('Indoor charades-style activity'). It could be slightly improved by incorporating more specific details from the audio cues if they were more relevant to the visual action."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary mentions 'clicking sound' and 'light fixture manipulation', which aligns with the visual actions of fixing a ceiling light. The objects described are present in the actions, and the searchable text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The actions of fixing a ceiling light using a step stool are plausible for a charades game, and the details provided (e.g., 'white, round, flush mount' light, 'metal, foldable' step stool) are specific and fitting for the scenario."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, covering the main actions, objects, and scene. It also includes a relevant domain-specific tag ('Indoor charades-style activity'). It could be slightly improved by incorporating more specific details from the audio cues if they were more relevant to the visual action.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary mentions 'clicking sound' and 'light fixture manipulation', which aligns with the visual actions of fixing a ceiling light. The objects described are present in the actions, and the searchable text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The actions of fixing a ceiling light using a step stool are plausible for a charades game, and the details provided (e.g., 'white, round, flush mount' light, 'metal, foldable' step stool) are specific and fitting for the scenario.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 1,
+      "reasoning": "The domain is incorrectly classified as 'indoor_charades'. The video clearly depicts a person in what appears to be a home gym setting, interacting with a laptop and what looks like exercise equipment. There is no indication of charades being played."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 2,
+      "reasoning": "The visual summary and object descriptions are inaccurate. The person is not on a treadmill; they are seated on the floor with their legs crossed. The object identified as a 'water bottle' appears to be a metal object, possibly a tool or part of a device, and it is not being held in the hand in the initial frames. The actions described, such as 'exercising on a treadmill' and 'adjusts the treadmill's speed settings,' are completely absent from the video."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 2,
+      "reasoning": "The description of the scene and actions is fundamentally flawed, missing the actual activities and objects present. The audio cues are also speculative and not directly supported by the visual content. The summary does not reflect what is actually happening in the video."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps are associated with actions that are not occurring in the video. For example, the action 'Person holds a water bottle while seated on the treadmill' at '00:00' is incorrect as the person is not on a treadmill and the object is not clearly a water bottle. The entire sequence of described actions is fabricated."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The searchable text is highly inaccurate and misleading. It describes a scenario that is not present in the video, making it useless for embedding-based retrieval. It mentions a treadmill and exercise, which are not depicted."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 1,\n      \"reasoning\": \"The domain is incorrectly classified as 'indoor_charades'. The video clearly depicts a person in what appears to be a home gym setting, interacting with a laptop and what looks like exercise equipment. There is no indication of charades being played.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 2,\n      \"reasoning\": \"The visual summary and object descriptions are inaccurate. The person is not on a treadmill; they are seated on the floor with their legs crossed. The object identified as a 'water bottle' appears to be a metal object, possibly a tool or part of a device, and it is not being held in the hand in the initial frames. The actions described, such as 'exercising on a treadmill' and 'adjusts the treadmill's speed settings,' are completely absent from the video.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 2,\n      \"reasoning\": \"The description of the scene and actions is fundamentally flawed, missing the actual activities and objects present. The audio cues are also speculative and not directly supported by the visual content. The summary does not reflect what is actually happening in the video.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps are associated with actions that are not occurring in the video. For example, the action 'Person holds a water bottle while seated on the treadmill' at '00:00' is incorrect as the person is not on a treadmill and the object is not clearly a water bottle. The entire sequence of described actions is fabricated.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The searchable text is highly inaccurate and misleading. It describes a scenario that is not present in the video, making it useless for embedding-based retrieval. It mentions a treadmill and exercise, which are not depicted.\"\n    }\n  ]\n}\n```"
+}

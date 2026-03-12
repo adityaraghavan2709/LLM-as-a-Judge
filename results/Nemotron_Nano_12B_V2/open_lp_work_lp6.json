@@ -1,0 +1,73 @@
+{
+    "video_filename": "open_lp_work_lp6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "typing sounds",
+                    "crunching apple"
+                ],
+                "summary": "Person typing on laptop and eating an apple"
+            },
+            "visual": {
+                "summary": "A person sits on a carpeted staircase indoors, using a laptop and eating an apple.",
+                "scene_type": "Staircase in a residential interior",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "Toshiba logo",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "apple",
+                        "attributes": [
+                            "red",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "stairs",
+                        "attributes": [
+                            "carpeted",
+                            "wooden railing"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits on the stairs"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person opens laptop and begins typing"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person picks up red apple"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person takes a bite of the apple"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person resumes typing on laptop"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a black hoodie and ripped jeans sits on a carpeted staircase inside a home. They open a black Toshiba laptop, type on it, and simultaneously eat a red apple. The scene includes a wooden handrail on the right and a doorway leading to another room in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.58,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

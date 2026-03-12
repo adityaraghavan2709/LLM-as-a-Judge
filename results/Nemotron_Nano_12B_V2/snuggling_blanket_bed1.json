@@ -1,0 +1,85 @@
+{
+    "video_filename": "snuggling_blanket_bed1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rustling fabric",
+                    "laptop fan noise",
+                    "footsteps"
+                ],
+                "summary": "Ambient sounds of movement and objects."
+            },
+            "visual": {
+                "summary": "A person wakes up in a bedroom, interacts with a laptop, and exits the room.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white sheets",
+                            "striped blanket",
+                            "pillows"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "silver",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "nightstand",
+                        "attributes": [
+                            "wooden",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "wooden",
+                            "open"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person lies in bed, covered by a striped blanket."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person sits up, adjusts the blanket, and looks around."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Person puts on blue glasses and reaches for a laptop."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person opens the laptop and begins using it."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Person stands up, places the laptop on the bed, and walks toward the door."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person exits the room through the open door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wakes up in a bedroom, sits up, puts on glasses, opens a laptop, and exits the room through an open door. The scene includes a bed with white sheets and a striped blanket, a wooden nightstand, and a cluttered room with a visible door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.71,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_VqMgWH2QpiM.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio present in the video."
+            },
+            "visual": {
+                "summary": "A busy urban intersection with multiple lanes, traffic lights, and commercial buildings under a cloudy sky.",
+                "scene_type": "Highway intersection during daytime",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "blue",
+                            "gray"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "commercial",
+                            "retail"
+                        ]
+                    },
+                    {
+                        "name": "palm trees",
+                        "attributes": [
+                            "tall",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "directional",
+                            "speed limit"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A white van enters the intersection from the left lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A black pickup truck accelerates and merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Traffic lights switch from green to red for the main road."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A pedestrian crosses the crosswalk near the gas station."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a busy urban intersection with multiple lanes, traffic lights, and commercial buildings under a cloudy sky. Vehicles including white vans, black pickup trucks, and blue cars navigate the intersection while pedestrians cross the street. The scene includes directional road signs, palm trees, and retail establishments like a gas station and pharmacy."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 18.45,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

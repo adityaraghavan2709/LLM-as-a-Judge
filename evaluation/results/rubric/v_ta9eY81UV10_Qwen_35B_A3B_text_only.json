@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_ta9eY81UV10",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres perfectly to the specified JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately reflects the visual and audio content. It includes specific details like the car's license plate and the type of road signs, making it highly effective for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the visual description of a motorcycle ride. The objects and actions described in the visual section are well-integrated and logically sequenced. The searchable_text accurately summarizes and expands upon these elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (motorcycle, rider, car, road signs, dual carriageway, roundabout) are highly plausible and specific for an 'outdoor_dashcam' domain. The details provided, such as the car's make and license plate, and the specific road signs, enhance the domain plausibility."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres perfectly to the specified JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately reflects the visual and audio content. It includes specific details like the car's license plate and the type of road signs, making it highly effective for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the visual description of a motorcycle ride. The objects and actions described in the visual section are well-integrated and logically sequenced. The searchable_text accurately summarizes and expands upon these elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (motorcycle, rider, car, road signs, dual carriageway, roundabout) are highly plausible and specific for an 'outdoor_dashcam' domain. The details provided, such as the car's make and license plate, and the specific road signs, enhance the domain plausibility.\"\n    }\n  ]\n}\n```"
+}

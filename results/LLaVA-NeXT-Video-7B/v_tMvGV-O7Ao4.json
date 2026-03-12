@@ -1,0 +1,50 @@
+{
+    "video_filename": "v_tMvGV-O7Ao4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video captures a highway scene with a clear sky and a few cars driving on the road. The sound of tires on the asphalt and occasional engine noises can be heard."
+            },
+            "visual": {
+                "summary": "The video shows a highway scene with a clear sky and a few cars driving on the road. The cars are in motion, and the road is clear.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color",
+                            "make",
+                            "model"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car is driving on the highway."
+                    },
+                    {
+                        "timestamp": "000:0:10",
+                        "description": "Another car is driving on the highway."
+                    },
+                    {
+                        "timestamp": "000:0:20",
+                        "description": "A third car is driving on the highway."
+                    }
+                ]
+            },
+            "searchable_text": "A highway scene at night with cars in motion."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 65.87,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

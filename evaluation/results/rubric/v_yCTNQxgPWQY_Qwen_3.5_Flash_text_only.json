@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_yCTNQxgPWQY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content and key actions. It provides good context for embedding-based retrieval. It could be slightly improved by incorporating the 'hazy afternoon' detail from the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The `searchable_text` aligns well with the `visual.summary` and the `visual.objects` and `visual.actions`. The domain 'outdoor_dashcam' is consistent with the scene type and described objects/actions. The timestamps in actions are plausible for a dashcam recording. The only minor inconsistency is the absence of 'hazy afternoon' in the searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (minivan, pickup truck, sedans, SUV, sign, flower bed, gas station), and actions (driving, parked) are highly plausible for an 'outdoor_dashcam' domain, specifically in a parking lot near a gas station. The details are specific and not overly generic."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content and key actions. It provides good context for embedding-based retrieval. It could be slightly improved by incorporating the 'hazy afternoon' detail from the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The `searchable_text` aligns well with the `visual.summary` and the `visual.objects` and `visual.actions`. The domain 'outdoor_dashcam' is consistent with the scene type and described objects/actions. The timestamps in actions are plausible for a dashcam recording. The only minor inconsistency is the absence of 'hazy afternoon' in the searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (minivan, pickup truck, sedans, SUV, sign, flower bed, gas station), and actions (driving, parked) are highly plausible for an 'outdoor_dashcam' domain, specifically in a parking lot near a gas station. The details are specific and not overly generic.\"\n    }\n  ]\n}\n```"
+}

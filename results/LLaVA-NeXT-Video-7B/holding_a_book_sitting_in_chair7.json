@@ -1,0 +1,66 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "laughter",
+                    "conversation"
+                ],
+                "summary": "A woman is playing a game of charades in her office, with a focus on her actions and the objects she interacts with."
+            },
+            "visual": {
+                "summary": "The video shows a woman in an office setting, playing a game of charades with a focus on her actions and the objects she interacts with.",
+                "scene_type": "Office",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "blonde hair",
+                            "smiling",
+                            "holding a book"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "red cover",
+                            "opened"
+                        ]
+                    },
+                    {
+                        "name": "monitor",
+                        "attributes": [
+                            "on",
+                            "displaying a video"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The woman smiles and holds up a book."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "The woman opens the book."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "The woman holds the book up."
+                    }
+                ]
+            },
+            "searchable_text": "A woman in an office is playing charades, holding a book and smiling while opening it."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 556.27,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.17
+    }
+}

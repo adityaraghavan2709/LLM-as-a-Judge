@@ -1,0 +1,126 @@
+{
+    "video_filename": "sitting_couch_watch_tv0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "television sound",
+                    "chewing",
+                    "ambient room noise"
+                ],
+                "summary": "Ambient noise from a television and eating sounds."
+            },
+            "visual": {
+                "summary": "Two men are relaxing in a cluttered living room; one is eating and drinking while watching TV, and the other is looking at a phone.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "wooden",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "on",
+                            "flat screen"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "black",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "computer",
+                        "attributes": [
+                            "monitor",
+                            "on"
+                        ]
+                    },
+                    {
+                        "name": "green plate",
+                        "attributes": [
+                            "plastic",
+                            "food on it"
+                        ]
+                    },
+                    {
+                        "name": "white mug",
+                        "attributes": [
+                            "ceramic",
+                            "handle"
+                        ]
+                    },
+                    {
+                        "name": "snack bag",
+                        "attributes": [
+                            "yellow",
+                            "chips"
+                        ]
+                    },
+                    {
+                        "name": "game controller",
+                        "attributes": [
+                            "black",
+                            "wired"
+                        ]
+                    },
+                    {
+                        "name": "smartphone",
+                        "attributes": [
+                            "black",
+                            "held by man"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man in beige hoodie sits on couch looking forward."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Man in beige hoodie eats from green plate."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Man in beige hoodie drinks from white mug."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Man in beige hoodie reaches for items on table."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "Man in beige hoodie eats again."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Man in beige hoodie drinks from mug."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Two men are in a cluttered living room. One man, wearing a beige hoodie, sits on a beige couch and is eating from a green plate and drinking from a white mug while watching a television. The other man, wearing a cap, sits next to him looking at a smartphone. The coffee table is covered with various items including a bag of chips, a game controller, cups, and electronics. A bookshelf filled with books and a computer monitor are visible in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 90.13,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

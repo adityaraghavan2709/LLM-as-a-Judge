@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_IeeB8UvxYvE.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"The video captures a busy street with various vehicles and pedestrians, including a white car that is involved in a collision with another vehicle.\"\n    },\n    \"visual\": {\n      \"summary\": \"The video shows a white car in the middle of a collision with another vehicle on a busy street, with multiple pedestrians and vehicles in the background.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color: white\", \"damage: visible\"]\n        },\n        {\n          \"name\": \"pedestrian\",\n          \"attributes\": [\"clothing: casual\"]\n        },\n        {\n          \"name\": \"vehicle\",\n          \"attributes\": [\"color: white\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"000:00:00\",\n          \"description\": \"A white car is seen driving on the highway at night, with another vehicle in front of it.\"\n        },\n        {\n          \"timestamp\": \"000:0:0\",\n          \"description\": \"The white car suddenly brakes and collides with the other vehicle.\"\n        },\n        {\n          \"timestamp\": \"000:0:0\",\n          \"description\": \"The white car's front end is damaged, and it comes to a stop.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A car is involved in a collision with another vehicle on a busy street at night, with pedestrians and other vehicles in the background.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 47.84,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

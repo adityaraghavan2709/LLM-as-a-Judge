@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_O_qGg1yWV7A",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The output is missing the required 'modalities.visual.scene_type' and 'modalities.visual.objects' fields. It also lacks 'modalities.visual.actions' and 'modalities.audio.transcript' is 'None' which is not ideal."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very generic and lacks specific details that would be useful for embedding-based retrieval. It's a direct repetition of parts of the summary without adding new information or context."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are highly consistent, describing the same scene. The searchable text is also consistent with these summaries, though it is less detailed. The domain 'outdoor_dashcam' aligns well with the described scene."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene of a busy highway with cars, trucks, pedestrians, cloudy weather, and bright lighting is highly plausible for an 'outdoor_dashcam' domain. The audio cues mentioned (engines, tires, honking) are also very fitting."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The output is missing the required 'modalities.visual.scene_type' and 'modalities.visual.objects' fields. It also lacks 'modalities.visual.actions' and 'modalities.audio.transcript' is 'None' which is not ideal.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very generic and lacks specific details that would be useful for embedding-based retrieval. It's a direct repetition of parts of the summary without adding new information or context.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are highly consistent, describing the same scene. The searchable text is also consistent with these summaries, though it is less detailed. The domain 'outdoor_dashcam' aligns well with the described scene.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene of a busy highway with cars, trucks, pedestrians, cloudy weather, and bright lighting is highly plausible for an 'outdoor_dashcam' domain. The audio cues mentioned (engines, tires, honking) are also very fitting.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,52 @@
+{
+    "video_filename": "open_lp_work_lp6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "footsteps",
+                    "door opening",
+                    "laptop keyboard sounds"
+                ],
+                "summary": "A person is sitting on a staircase, working on a laptop, and eating a snack."
+            },
+            "visual": {
+                "summary": "A person is sitting on a staircase, working on a laptop, and eating a snack.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "sitting",
+                            "working on laptop",
+                            "eating snack"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person starts sitting on the stairs"
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Person starts working on the laptop"
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "Person starts eating a snack"
+                    }
+                ]
+            },
+            "searchable_text": "A person is sitting on a staircase, working on a laptop, and eating a snack."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 481.72,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.14
+    }
+}

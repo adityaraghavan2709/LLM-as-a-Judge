@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately reflecting the visual and audio information. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating the 'pajamas' detail from the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The audio cues ('cabinet opening', 'object handling', 'page turning') align with the visual actions. The objects mentioned are present in the actions and the searchable text. The domain 'indoor_charades' is plausible given the domestic setting and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (refrigerator, cabinet, cleaning products, book, laptop) and actions (opening cabinet, handling objects, reading) are highly plausible within an 'indoor_charades' domain, especially in a kitchen setting. The details are specific and not overly generic."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately reflecting the visual and audio information. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating the 'pajamas' detail from the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The audio cues ('cabinet opening', 'object handling', 'page turning') align with the visual actions. The objects mentioned are present in the actions and the searchable text. The domain 'indoor_charades' is plausible given the domestic setting and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (refrigerator, cabinet, cleaning products, book, laptop) and actions (opening cabinet, handling objects, reading) are highly plausible within an 'indoor_charades' domain, especially in a kitchen setting. The details are specific and not overly generic.\"\n    }\n  ]\n}\n```"
+}

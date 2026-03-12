@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_zQz4q3-W7Z4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, accurately reflecting the visual summary and object descriptions. It provides a good narrative of the scene, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The audio summary aligns with the 'traffic noise' cues. The visual summary, scene_type, objects, and actions all describe the same highway driving scenario. The searchable_text accurately integrates information from all these modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (red Jeep Grand Cherokee, grey SUV, black SUV, white cars, trees, guardrail, road markings) and actions (merging, following, driving on highway) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'New York license plate' and specific vehicle models add to the specificity."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, accurately reflecting the visual summary and object descriptions. It provides a good narrative of the scene, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The audio summary aligns with the 'traffic noise' cues. The visual summary, scene_type, objects, and actions all describe the same highway driving scenario. The searchable_text accurately integrates information from all these modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (red Jeep Grand Cherokee, grey SUV, black SUV, white cars, trees, guardrail, road markings) and actions (merging, following, driving on highway) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'New York license plate' and specific vehicle models add to the specificity.\"\n    }\n  ]\n}\n```"
+}

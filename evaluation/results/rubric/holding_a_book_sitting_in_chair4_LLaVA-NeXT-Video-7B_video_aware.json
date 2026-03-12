@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair4",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades'. The scene depicted is clearly indoors and involves actions consistent with a charades game."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 2,
+      "reasoning": "The visual description is inaccurate. There is no woman present in the video. The man is wearing a t-shirt and patterned shorts, not just underwear. The objects he interacts with are laundry detergent bottles and a book, not a variety of household items as described. The scene type is also incorrectly identified as 'Living room'; it appears to be a laundry area or kitchen."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 2,
+      "reasoning": "The description is incomplete and inaccurate. It fails to mention the presence of laundry detergent bottles and a book, which are key objects. The absence of the woman and the incorrect description of the man's attire significantly detract from completeness. The audio cues are also not fully representative of the visual content."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The temporal granularity is extremely poor. All actions are assigned the same timestamp '0:0:999', making the temporal ordering and progression of events impossible to discern. The timestamps are not sequential or accurate to the video's progression."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The output mostly adheres to the schema, but there are issues. The 'modalities.audio.summary' and 'modalities.visual.summary' are identical and contain inaccuracies. The 'objects' list is missing key items and incorrectly describes the man's attire. The 'actions' list has incorrect timestamps and descriptions. The 'scene_type' is also incorrect."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text is not very useful for retrieval due to its inaccuracies. It incorrectly states a woman is present and mischaracterizes the man's clothing and the setting. While it mentions charades and household items, the overall lack of precision makes it a poor descriptor for embedding-based retrieval."
+    }
+  ],
+  "average_score": 2.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades'. The scene depicted is clearly indoors and involves actions consistent with a charades game.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 2,\n      \"reasoning\": \"The visual description is inaccurate. There is no woman present in the video. The man is wearing a t-shirt and patterned shorts, not just underwear. The objects he interacts with are laundry detergent bottles and a book, not a variety of household items as described. The scene type is also incorrectly identified as 'Living room'; it appears to be a laundry area or kitchen.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 2,\n      \"reasoning\": \"The description is incomplete and inaccurate. It fails to mention the presence of laundry detergent bottles and a book, which are key objects. The absence of the woman and the incorrect description of the man's attire significantly detract from completeness. The audio cues are also not fully representative of the visual content.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The temporal granularity is extremely poor. All actions are assigned the same timestamp '0:0:999', making the temporal ordering and progression of events impossible to discern. The timestamps are not sequential or accurate to the video's progression.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The output mostly adheres to the schema, but there are issues. The 'modalities.audio.summary' and 'modalities.visual.summary' are identical and contain inaccuracies. The 'objects' list is missing key items and incorrectly describes the man's attire. The 'actions' list has incorrect timestamps and descriptions. The 'scene_type' is also incorrect.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text is not very useful for retrieval due to its inaccuracies. It incorrectly states a woman is present and mischaracterizes the man's clothing and the setting. While it mentions charades and household items, the overall lack of precision makes it a poor descriptor for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

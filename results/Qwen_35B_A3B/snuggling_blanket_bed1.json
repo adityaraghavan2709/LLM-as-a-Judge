@@ -1,0 +1,94 @@
+{
+    "video_filename": "snuggling_blanket_bed1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a pink shirt wakes up in bed, puts on glasses, opens a laptop, and then walks out of the room.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "white sheets",
+                            "striped blanket"
+                        ]
+                    },
+                    {
+                        "name": "pillow",
+                        "attributes": [
+                            "grey"
+                        ]
+                    },
+                    {
+                        "name": "glasses",
+                        "attributes": [
+                            "blue frames"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "silver",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "nightstand",
+                        "attributes": [
+                            "black",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "wooden",
+                            "open"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is lying in bed under a striped blanket, appearing to be asleep or just waking up."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man sits up in bed and throws the blanket off himself."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "He puts on a pair of blue-framed glasses."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "He reaches for a laptop on the bed and opens it."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "He stands up from the bed and moves towards the door."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "He walks out of the bedroom through the open door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a man waking up in a bedroom. He is initially lying under a striped blanket. He sits up, removes the covers, and puts on blue-framed glasses. He then grabs a laptop from the bed, opens it, and briefly looks at it. Afterward, he gets out of bed, walks past a nightstand, and exits the room through a wooden door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.68,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

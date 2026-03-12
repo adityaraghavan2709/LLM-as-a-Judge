@@ -1,0 +1,79 @@
+{
+    "video_filename": "snuggling_blanket_bed5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A woman is playing a game of charades in a room with a friend, with a focus on her actions and the reactions of the other person."
+            },
+            "visual": {
+                "summary": "A woman is playing a game of charades in a room with a friend, with a focus on her actions and the reactions of the other person.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "playing charades",
+                            "wearing green shirt"
+                        ]
+                    },
+                    {
+                        "name": "friend",
+                        "attributes": [
+                            "watching",
+                            "wearing red shirt"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The woman starts playing charades."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "The friend watches the woman play."
+                    },
+                    {
+                        "timestamp": "0:15",
+                        "description": "The woman makes a gesture."
+                    },
+                    {
+                        "timestamp": "0:20",
+                        "description": "The friend reacts to the gesture."
+                    },
+                    {
+                        "timestamp": "0:30",
+                        "description": "The woman makes another gesture."
+                    },
+                    {
+                        "timestamp": "0:35",
+                        "description": "The friend reacts to the second gesture."
+                    },
+                    {
+                        "timestamp": "0:45",
+                        "description": "The woman makes a third gesture."
+                    },
+                    {
+                        "timestamp": "0:50",
+                        "description": "The friend reacts to the third gesture."
+                    }
+                ]
+            },
+            "searchable_text": "A woman playing charades with a friend in an indoor setting, focusing on her actions and the friend's reactions."
+        },
+        "searchable_text": "A woman playing charades with a friend in an indoor setting, focusing on her actions and the friend's reactions."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 28.36,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.81
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "video_filename": "fridge_drink_water5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "A woman is in a kitchen, opening a box, and a man is standing nearby."
+            },
+            "visual": {
+                "summary": "A woman is in a kitchen, opening a box, and a man is standing nearby.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "dressed in a green dress",
+                            "standing in a kitchen"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "standing in a kitchen"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "opening"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "A woman opens a box."
+                    }
+                ]
+            },
+            "searchable_text": "A woman in a green dress is opening a box in a kitchen, and a man is standing nearby."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 766.62,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.12
+    }
+}

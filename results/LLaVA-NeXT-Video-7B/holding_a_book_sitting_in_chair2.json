@@ -1,0 +1,51 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "string",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laptop keyboard sounds"
+                ],
+                "summary": "A man is working on a laptop while drinking a beverage."
+            },
+            "visual": {
+                "summary": "A man is sitting at a desk in an indoor setting, working on a laptop.",
+                "scene_type": "Office",
+                "objects": [
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "opened",
+                            "on",
+                            "black color"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "held",
+                            "beverage"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "A man picks up a cup and takes a drink."
+                    }
+                ]
+            },
+            "searchable_text": "A man working on a laptop in an office, drinking a beverage."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 398.77,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.11
+    }
+}

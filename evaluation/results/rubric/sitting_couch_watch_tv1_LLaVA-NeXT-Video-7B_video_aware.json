@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sitting_couch_watch_tv1",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is incorrect. The video clearly shows a person playing a video game indoors, not playing charades. The scene type 'Living room' is accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The description of a 'woman' is incorrect; there is only one person visible in the frames. The description of the man wearing a 'red shirt' is accurate. The TV is on and displaying content. The remote control is visible. The presence of a 'cup' is not clearly discernible in all frames, and the man is not consistently holding one. The actions described are partially accurate but include inaccuracies regarding the woman and the cup."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The output misses the fact that the person is playing a video game. The audio cues are reasonable, but the summary of the audio is not fully supported by the visual content (no clear indication of a friend or a relaxed atmosphere beyond the gaming itself). The visual summary is inaccurate due to the inclusion of a woman."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps are not accurate as they are all '0:0:0' or very close, and the actions described do not align with a progression of time. The temporal ordering is not plausible."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is somewhat descriptive but contains inaccuracies (mentioning a woman). It could be more comprehensive by including details about the gaming activity and the environment."
+    }
+  ],
+  "average_score": 3.3333333333333335,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is incorrect. The video clearly shows a person playing a video game indoors, not playing charades. The scene type 'Living room' is accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The description of a 'woman' is incorrect; there is only one person visible in the frames. The description of the man wearing a 'red shirt' is accurate. The TV is on and displaying content. The remote control is visible. The presence of a 'cup' is not clearly discernible in all frames, and the man is not consistently holding one. The actions described are partially accurate but include inaccuracies regarding the woman and the cup.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The output misses the fact that the person is playing a video game. The audio cues are reasonable, but the summary of the audio is not fully supported by the visual content (no clear indication of a friend or a relaxed atmosphere beyond the gaming itself). The visual summary is inaccurate due to the inclusion of a woman.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps are not accurate as they are all '0:0:0' or very close, and the actions described do not align with a progression of time. The temporal ordering is not plausible.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres to the specified JSON schema, including the top-level keys and nested structures for modalities.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is somewhat descriptive but contains inaccuracies (mentioning a woman). It could be more comprehensive by including details about the gaming activity and the environment.\"\n    }\n  ]\n}\n```"
+}

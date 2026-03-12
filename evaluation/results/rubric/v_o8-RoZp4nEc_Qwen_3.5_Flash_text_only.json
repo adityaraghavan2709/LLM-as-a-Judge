@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_o8-RoZp4nEc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the scene, vehicles, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object attributes mentioned in the 'objects' list."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary aligns with the objects and actions described. The scene type 'urban street near construction site' matches the presence of buildings, a crane, and a stop sign. The searchable text accurately reflects the visual summary and object list. Minor inconsistencies include the 'construction crane' having 'red' as an attribute, but the summary only mentions a 'construction site', and the 'stop sign' attributes are listed but not explicitly mentioned in the summary or actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of various vehicles (pickup truck, SUV, sedan, utility vehicle), road elements (stop sign), and a construction site are all typical elements one would expect to see in dashcam footage from an urban street."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the scene, vehicles, and actions, making it suitable for embedding-based retrieval. It could be slightly improved by incorporating more specific object attributes mentioned in the 'objects' list.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary aligns with the objects and actions described. The scene type 'urban street near construction site' matches the presence of buildings, a crane, and a stop sign. The searchable text accurately reflects the visual summary and object list. Minor inconsistencies include the 'construction crane' having 'red' as an attribute, but the summary only mentions a 'construction site', and the 'stop sign' attributes are listed but not explicitly mentioned in the summary or actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects, actions, and scene details are highly plausible for an 'outdoor_dashcam' domain. The presence of various vehicles (pickup truck, SUV, sedan, utility vehicle), road elements (stop sign), and a construction site are all typical elements one would expect to see in dashcam footage from an urban street.\"\n    }\n  ]\n}\n```"
+}

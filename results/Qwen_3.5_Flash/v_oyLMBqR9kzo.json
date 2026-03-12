@@ -1,0 +1,120 @@
+{
+    "video_filename": "v_oyLMBqR9kzo.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "wind noise",
+                    "engine hum",
+                    "tire roar"
+                ],
+                "summary": "Ambient sounds of driving on a highway, likely including engine noise and wind, consistent with the visual of a car moving at speed."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving along a multi-lane highway under an overcast sky, passing through a construction zone and under several overpasses.",
+                "scene_type": "highway with construction",
+                "objects": [
+                    {
+                        "name": "green highway sign",
+                        "attributes": [
+                            "Exit 17",
+                            "Bermuda St",
+                            "3/4 Mile"
+                        ]
+                    },
+                    {
+                        "name": "blue jeep",
+                        "attributes": [
+                            "SUV",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "concrete barriers",
+                        "attributes": [
+                            "gray",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "radio tower",
+                        "attributes": [
+                            "tall",
+                            "metal lattice",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "white minivan",
+                        "attributes": [
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "construction vehicles",
+                        "attributes": [
+                            "trucks",
+                            "excavator",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "ahead"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle drives under a green highway sign indicating Exit 17 for Bermuda St."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle passes a blue Jeep in the adjacent right lane."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Vehicle passes a white minivan in the right lane."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Vehicle drives under a concrete overpass."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Vehicle passes construction equipment and vehicles on the left side."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "Vehicle approaches and drives under an overpass with signs for I-96 and I-275."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving on a highway under cloudy skies. The car passes a sign for Exit 17 Bermuda St. There is construction on the left side with concrete barriers and piles of dirt. A tall radio tower is visible on the right. The car passes a blue Jeep, a white minivan, and a black SUV. The vehicle drives under multiple overpasses, including one with signs for Manistee St, I-96, I-275, and State Police Exit 14. Traffic is moderate."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 22.82,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

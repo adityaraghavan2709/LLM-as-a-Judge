@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly identified as 'outdoor_dashcam'. The scene type is also appropriate for a dashcam recording."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 1,
+      "reasoning": "The visual description is completely inaccurate. The video shows a rural road during the day, not a busy street at night. There is no collision, no pedestrians, and the described actions do not occur in the video."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 1,
+      "reasoning": "The description is entirely incomplete and inaccurate, failing to capture any of the actual visual content of the video. The audio summary is also irrelevant as there is no audio described or present."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided are all '000:00:00', which is not meaningful. The described actions are also not present in the video, making temporal ordering irrelevant and incorrect."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The output generally follows the schema structure, but the 'audio_cues' field is a placeholder and not a list of actual cues. The 'scene_type' is present. However, the content within the schema is highly inaccurate."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The searchable text is completely inaccurate and does not reflect the content of the video. It describes a collision on a busy street at night, which is not depicted."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly identified as 'outdoor_dashcam'. The scene type is also appropriate for a dashcam recording.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 1,\n      \"reasoning\": \"The visual description is completely inaccurate. The video shows a rural road during the day, not a busy street at night. There is no collision, no pedestrians, and the described actions do not occur in the video.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 1,\n      \"reasoning\": \"The description is entirely incomplete and inaccurate, failing to capture any of the actual visual content of the video. The audio summary is also irrelevant as there is no audio described or present.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided are all '000:00:00', which is not meaningful. The described actions are also not present in the video, making temporal ordering irrelevant and incorrect.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The output generally follows the schema structure, but the 'audio_cues' field is a placeholder and not a list of actual cues. The 'scene_type' is present. However, the content within the schema is highly inaccurate.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The searchable text is completely inaccurate and does not reflect the content of the video. It describes a collision on a busy street at night, which is not depicted.\"\n    }\n  ]\n}\n```"
+}

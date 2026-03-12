@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair0",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the scene depicts two individuals indoors, and the actions suggest a game or activity. The scene type is also correctly identified as 'Indoor'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The description of 'girls' and 'box' is accurate. However, the object described as a 'cup' is actually a mobile phone. The action of 'drinking' is not depicted. The description of the game as 'charades' is an assumption, as the visual evidence doesn't confirm this specific game."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The main actions of the girls and the box are captured. However, the presence of other objects like weights, a stool, and furniture is not mentioned. The audio cues are very generic and don't add much value. The summary could be more detailed."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The timestamps provided are '0:0:0' and '0:0:1', which are not precise enough to accurately reflect the actions within the video. The actions described are very brief and could have more specific timestamps if the video were longer or the actions more distinct."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text provides a basic summary of the scene. However, it could be more descriptive by including details about the environment (e.g., basement, gym equipment) and the specific actions (e.g., opening a cardboard box, one person looking at a phone). The assumption of 'charades' also reduces its accuracy."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the scene depicts two individuals indoors, and the actions suggest a game or activity. The scene type is also correctly identified as 'Indoor'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The description of 'girls' and 'box' is accurate. However, the object described as a 'cup' is actually a mobile phone. The action of 'drinking' is not depicted. The description of the game as 'charades' is an assumption, as the visual evidence doesn't confirm this specific game.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The main actions of the girls and the box are captured. However, the presence of other objects like weights, a stool, and furniture is not mentioned. The audio cues are very generic and don't add much value. The summary could be more detailed.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The timestamps provided are '0:0:0' and '0:0:1', which are not precise enough to accurately reflect the actions within the video. The actions described are very brief and could have more specific timestamps if the video were longer or the actions more distinct.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text provides a basic summary of the scene. However, it could be more descriptive by including details about the environment (e.g., basement, gym equipment) and the specific actions (e.g., opening a cardboard box, one person looking at a phone). The assumption of 'charades' also reduces its accuracy.\"\n    }\n  ]\n}\n```"
+}

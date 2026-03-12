@@ -1,0 +1,95 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A young man sits on a stool in a kitchen, reading a book.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white pages",
+                            "hardcover"
+                        ]
+                    },
+                    {
+                        "name": "stool",
+                        "attributes": [
+                            "wooden",
+                            "small"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "stainless steel",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "light brown"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "black",
+                            "oven"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "curtained"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person is holding a closed book in their lap."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "The person opens the book."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The person is reading the open book."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person continues to read the book."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The person is still reading the book."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The person closes the book."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A young man wearing a maroon striped long-sleeve shirt and dark pants sits on a small wooden stool in a kitchen. The kitchen features light wood cabinets, a stainless steel refrigerator, and a black stove. To the left, there is a wooden shelf with books. The man holds a book, opens it around the 2-second mark, reads through it for the majority of the video, and closes it at the end."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.13,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

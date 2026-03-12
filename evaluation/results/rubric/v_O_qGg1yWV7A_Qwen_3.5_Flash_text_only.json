@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_O_qGg1yWV7A",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and auditory elements. It includes details about the scene, objects, actions, and even speed fluctuations, making it highly useful for retrieval. It could be slightly improved by explicitly mentioning the 'highway traffic noise' from the audio cues."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene_type, objects, and actions described. The searchable_text accurately reflects the visual summary and the actions, and the audio summary complements the driving context."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. The objects (various vehicles, road signs, barriers, trees, buildings), scene type (highway during the day), and actions (driving, passing, slowing down, approaching signs) are all typical and specific to this context. The mention of specific route numbers and vehicle types adds to the plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and auditory elements. It includes details about the scene, objects, actions, and even speed fluctuations, making it highly useful for retrieval. It could be slightly improved by explicitly mentioning the 'highway traffic noise' from the audio cues.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene_type, objects, and actions described. The searchable_text accurately reflects the visual summary and the actions, and the audio summary complements the driving context.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. The objects (various vehicles, road signs, barriers, trees, buildings), scene type (highway during the day), and actions (driving, passing, slowing down, approaching signs) are all typical and specific to this context. The mention of specific route numbers and vehicle types adds to the plausibility.\"\n    }\n  ]\n}\n```"
+}

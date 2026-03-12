@@ -1,0 +1,86 @@
+{
+    "video_filename": "v_rKErgZpOzgs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or speech present."
+            },
+            "visual": {
+                "summary": "A suburban residential street with parked cars, a delivery van, and a person interacting with the van. The scene includes greenery, houses, and clear daylight conditions.",
+                "scene_type": "Suburban residential area",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "red",
+                            "white",
+                            "silver",
+                            "blue"
+                        ]
+                    },
+                    {
+                        "name": "delivery van",
+                        "attributes": [
+                            "white",
+                            "blue logo",
+                            "contact details"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "brick",
+                            "varied styles"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "large",
+                            "leafy"
+                        ]
+                    },
+                    {
+                        "name": "street signs",
+                        "attributes": [
+                            "blue circular",
+                            "yellow bollards"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "blue shirt",
+                            "dark shorts",
+                            "beard"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "12:05:18",
+                        "description": "Person opens delivery van door."
+                    },
+                    {
+                        "timestamp": "12:05:22",
+                        "description": "Person steps out of delivery van."
+                    },
+                    {
+                        "timestamp": "12:05:25",
+                        "description": "Person closes delivery van door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A delivery van is parked on a suburban street lined with houses and trees. A person in a blue shirt and dark shorts opens the van's door, steps out, and closes it. The scene includes parked cars, street signs, and a clear blue sky. The footage is captured from a dashcam perspective, showing a quiet residential area with minimal traffic."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 18.93,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

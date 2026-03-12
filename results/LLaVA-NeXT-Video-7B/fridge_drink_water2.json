@@ -1,0 +1,10 @@
+{
+    "video_filename": "fridge_drink_water2.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise\", \"kitchen sounds\"],\n      \"summary\": \"A man is cooking in a kitchen, with a microwave and oven visible.\"\n    },\n    \"visual\": {\n      \"summary\": \"A man is standing in a kitchen, wearing a grey hoodie and holding a cup. He is cooking and interacting with the microwave and oven.\",\n      \"scene_type\": \"Kitchen\",\n      \"objects\": [\n        {\n          \"name\": \"man\",\n          \"attributes\": [\"wearing a grey hoodie\", \"holding a cup\"]\n        },\n        {\n          \"name\": \"microwave\",\n          \"attributes\": [\"visible in the background\"]\n        },\n        {\n          \"name\": \"oven\",\n          \"attributes\": [\"visible in the background\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"The man is standing in the kitchen.\"\n        }\n    ]\n  },\n  \"searchable_text\": \"A man in a grey hoodie is cooking in a kitchen, with a microwave and oven visible. He is holding a cup and interacting with the appliances.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 847.41,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.14
+    }
+}

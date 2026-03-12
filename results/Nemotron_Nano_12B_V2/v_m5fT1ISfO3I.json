@@ -1,0 +1,115 @@
+{
+    "video_filename": "v_m5fT1ISfO3I.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A vehicle travels on a multi-lane highway surrounded by trees and power lines, with other cars and trucks visible in adjacent lanes.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black",
+                            "white",
+                            "silver",
+                            "dark blue"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "white pickup truck"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green with white text"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "black"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Cars move forward in their respective lanes."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A white pickup truck merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A dark blue car changes lanes to the left."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Traffic slows slightly due to congestion."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "A white truck exits the highway via an off-ramp."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Cars continue moving at a steady pace."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "A silver sedan merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Traffic maintains a consistent flow."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "A black SUV exits the highway via an off-ramp."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "Cars maintain safe distances while driving."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "A white truck merges into the left lane."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "Vehicles maintain steady movement with no abrupt changes."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Traffic remains steady with no visible incidents."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A vehicle travels on a multi-lane highway during the day, surrounded by tall green trees and power lines. Other cars and trucks are visible in adjacent lanes, with some merging, exiting, and maintaining steady traffic flow. The sky is clear and blue, and the road is dry with no visible weather disruptions."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.21,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

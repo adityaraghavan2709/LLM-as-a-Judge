@@ -1,0 +1,90 @@
+{
+    "video_filename": "v_Mz-Grd8JQJM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "wind noise",
+                    "distant traffic",
+                    "rain"
+                ],
+                "summary": "Environmental sounds of wind and distant traffic"
+            },
+            "visual": {
+                "summary": "A damaged white car on a highway with people nearby, overcast weather, and roadside barriers.",
+                "scene_type": "highway during daylight with overcast weather",
+                "objects": [
+                    {
+                        "name": "damaged car",
+                        "attributes": [
+                            "white",
+                            "front-end collision",
+                            "hood crumpled",
+                            "bumper hanging"
+                        ]
+                    },
+                    {
+                        "name": "people",
+                        "attributes": [
+                            "wearing casual clothing",
+                            "approaching car",
+                            "standing near vehicle"
+                        ]
+                    },
+                    {
+                        "name": "highway barriers",
+                        "attributes": [
+                            "metal guardrails",
+                            "concrete dividers"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall poles",
+                            "overhead lighting"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "roadside vegetation"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "08:03:22",
+                        "description": "White car stops abruptly on the right lane"
+                    },
+                    {
+                        "timestamp": "08:03:27",
+                        "description": "People begin walking toward the damaged vehicle"
+                    },
+                    {
+                        "timestamp": "08:03:35",
+                        "description": "Individuals inspect the car's front end"
+                    },
+                    {
+                        "timestamp": "08:03:45",
+                        "description": "Group moves to the passenger side of the car"
+                    },
+                    {
+                        "timestamp": "08:03:52",
+                        "description": "People walk away from the scene toward the roadside"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A white car with front-end damage is stopped on a highway during overcast weather. Several people approach the vehicle, inspect the damage, and then walk away from the scene toward the roadside barriers. The highway has metal guardrails and concrete dividers, with streetlights visible along the road."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 11.82,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

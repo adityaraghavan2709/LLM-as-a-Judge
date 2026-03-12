@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_jF4l9OtrqgY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, providing a good narrative of the scene. It includes specific details like the date, time, weather, road conditions, construction zone elements, signage, and other vehicles. It's well-suited for embedding-based retrieval. It could be slightly improved by explicitly mentioning the actions described in the visual section, such as passing under signs or brake lights illuminating."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio cues and summary accurately reflect a 'heavy rainstorm' and 'road noise'. The visual summary, scene type, objects, and actions all align perfectly with the 'outdoor_dashcam' domain and the described scenario of driving in rain through a construction zone. The searchable text also accurately summarizes and expands upon the visual and audio elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain, specifically a highway during a rainstorm. The presence of orange construction barrels, overhead highway signs with specific city names (Michigan City, La Porte), semi-trucks, SUVs, and the visual/audio cues of heavy rain and road noise are all very realistic and specific to this context."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, providing a good narrative of the scene. It includes specific details like the date, time, weather, road conditions, construction zone elements, signage, and other vehicles. It's well-suited for embedding-based retrieval. It could be slightly improved by explicitly mentioning the actions described in the visual section, such as passing under signs or brake lights illuminating.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio cues and summary accurately reflect a 'heavy rainstorm' and 'road noise'. The visual summary, scene type, objects, and actions all align perfectly with the 'outdoor_dashcam' domain and the described scenario of driving in rain through a construction zone. The searchable text also accurately summarizes and expands upon the visual and audio elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain, specifically a highway during a rainstorm. The presence of orange construction barrels, overhead highway signs with specific city names (Michigan City, La Porte), semi-trucks, SUVs, and the visual/audio cues of heavy rain and road noise are all very realistic and specific to this context.\"\n    }\n  ]\n}\n```"
+}

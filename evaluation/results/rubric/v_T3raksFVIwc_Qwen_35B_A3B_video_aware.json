@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway exit ramp and intersection' accurately reflects the content of the video frames."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "Most objects and attributes are accurately described. However, the 'silver hatchback' is described as 'possibly damaged' and 'stopped in intersection', which is not clearly evident from the frames. The frames show it stopped at a red light, but not necessarily damaged or blocking traffic in a way that suggests an incident. The 'white SUV' is described as 'crossing traffic', which is accurate, but it's a Ford Bronco, not a generic white SUV. The 'black SUV' is identified as a Nissan Rogue, which is correct. The 'blue SUV' is identified as a Chevrolet Equinox, which is correct. The 'silver pickup truck' is also correctly identified."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The description covers the main objects and actions. The audio cues are plausible for a dashcam recording. However, the summary of the visual aspect mentions a 'silver car appears to be stopped or involved in an incident', which is an interpretation not fully supported by the visual evidence. The presence of traffic lights and highway signs are well-captured."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 5,
+      "reasoning": "The actions are described with timestamps, and the temporal ordering of events (approaching exit, merging, approaching intersection, stopping at red light) is logical and consistent with the video progression."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides good context about the scene, including the highway signs and the general progression of the drive. However, the mention of a 'minor collision or breakdown' for the silver hatchback is speculative and not directly observable, which slightly reduces its accuracy and usefulness for embedding-based retrieval if the user is looking for factual descriptions."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway exit ramp and intersection' accurately reflects the content of the video frames.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"Most objects and attributes are accurately described. However, the 'silver hatchback' is described as 'possibly damaged' and 'stopped in intersection', which is not clearly evident from the frames. The frames show it stopped at a red light, but not necessarily damaged or blocking traffic in a way that suggests an incident. The 'white SUV' is described as 'crossing traffic', which is accurate, but it's a Ford Bronco, not a generic white SUV. The 'black SUV' is identified as a Nissan Rogue, which is correct. The 'blue SUV' is identified as a Chevrolet Equinox, which is correct. The 'silver pickup truck' is also correctly identified.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The description covers the main objects and actions. The audio cues are plausible for a dashcam recording. However, the summary of the visual aspect mentions a 'silver car appears to be stopped or involved in an incident', which is an interpretation not fully supported by the visual evidence. The presence of traffic lights and highway signs are well-captured.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 5,\n      \"reasoning\": \"The actions are described with timestamps, and the temporal ordering of events (approaching exit, merging, approaching intersection, stopping at red light) is logical and consistent with the video progression.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides good context about the scene, including the highway signs and the general progression of the drive. However, the mention of a 'minor collision or breakdown' for the silver hatchback is speculative and not directly observable, which slightly reduces its accuracy and usefulness for embedding-based retrieval if the user is looking for factual descriptions.\"\n    }\n  ]\n}\n```"
+}

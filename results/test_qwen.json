@@ -1,0 +1,94 @@
+{
+    "video_filename": "fixing_light6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "indoor ambient noise",
+                    "possible tool sounds"
+                ],
+                "summary": "The video likely contains ambient indoor sounds, possibly the man speaking or making noises while working, and the person on the floor might be talking or taking a photo."
+            },
+            "visual": {
+                "summary": "A man stands on a step ladder in a hallway, reaching up to work on a ceiling fixture, while another person stands on the floor watching and possibly taking a picture.",
+                "scene_type": "hallway",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing black t-shirt",
+                            "wearing grey shorts",
+                            "standing on ladder"
+                        ]
+                    },
+                    {
+                        "name": "ladder",
+                        "attributes": [
+                            "white",
+                            "step ladder"
+                        ]
+                    },
+                    {
+                        "name": "ceiling fixture",
+                        "attributes": [
+                            "rectangular",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "person watching",
+                        "attributes": [
+                            "standing on floor",
+                            "wearing black top",
+                            "wearing blue shorts"
+                        ]
+                    },
+                    {
+                        "name": "framed pictures",
+                        "attributes": [
+                            "on wall",
+                            "black frames"
+                        ]
+                    },
+                    {
+                        "name": "doors",
+                        "attributes": [
+                            "wooden",
+                            "brown"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands on a white step ladder in a hallway, holding a rectangular object against the ceiling."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man continues to hold the object to the ceiling, appearing to install or remove it."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person standing on the floor raises their hands to their face, possibly holding a camera or phone."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man remains on the ladder, adjusting the object on the ceiling."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The person on the floor continues to watch and hold their hands up near their face."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a black t-shirt stands on a white step ladder in a residential hallway, reaching up to install or remove a rectangular fixture from the ceiling. A second person stands on the floor nearby, observing the activity and eventually raising their hands as if taking a photo or video."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 20.16,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

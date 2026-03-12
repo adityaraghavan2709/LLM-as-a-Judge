@@ -1,0 +1,94 @@
+{
+    "video_filename": "v_ZFYnIZ6q53w.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A dashcam view from a stationary vehicle on a cloudy day, showing a red sedan slowly approaching from the front while other vehicles are parked along the street.",
+                "scene_type": "city street",
+                "objects": [
+                    {
+                        "name": "red sedan",
+                        "attributes": [
+                            "approaching",
+                            "in front",
+                            "Toyota"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "parked",
+                            "left side",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "U-Haul truck",
+                        "attributes": [
+                            "parked",
+                            "right side",
+                            "rear door open"
+                        ]
+                    },
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "parked",
+                            "right side",
+                            "Jeep"
+                        ]
+                    },
+                    {
+                        "name": "row houses",
+                        "attributes": [
+                            "residential",
+                            "brick",
+                            "multi-story"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "leafy",
+                            "lining street"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "15:53:28",
+                        "description": "The camera car is stationary (0 MPH) behind a red sedan on a city street."
+                    },
+                    {
+                        "timestamp": "15:53:30",
+                        "description": "The red sedan begins to move slowly forward towards the camera car."
+                    },
+                    {
+                        "timestamp": "15:53:35",
+                        "description": "The red sedan continues to approach, getting closer to the front bumper of the camera car."
+                    },
+                    {
+                        "timestamp": "15:53:38",
+                        "description": "The red sedan is now very close to the camera car, filling the center of the view."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a stationary vehicle on a cloudy day on a city street lined with brick row houses and trees. A red Toyota sedan is directly in front, slowly driving forward towards the camera car. To the left, a black Hyundai SUV is parked facing the camera. To the right, a white U-Haul truck is parked with its rear door open, and a white Jeep SUV is parked behind it. The speedometer reads 0 MPH throughout the clip."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 22.78,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

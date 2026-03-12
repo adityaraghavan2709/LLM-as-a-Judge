@@ -1,0 +1,99 @@
+{
+    "video_filename": "groceries_fridge9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening/closing",
+                    "bottle cork popping",
+                    "liquid pouring/drinking"
+                ],
+                "summary": "The audio likely contains the sounds of a refrigerator door opening and closing, a bottle being opened, and the person drinking."
+            },
+            "visual": {
+                "summary": "A man in a plaid shirt is in a kitchen, opening a refrigerator to retrieve a yellow bag and a bottle of wine, which he then opens and drinks from.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "plaid shirt",
+                            "long hair"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "stainless steel",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "light brown"
+                        ]
+                    },
+                    {
+                        "name": "yellow bag",
+                        "attributes": [
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "dark glass",
+                            "wine bottle"
+                        ]
+                    },
+                    {
+                        "name": "sink",
+                        "attributes": [
+                            "stainless steel"
+                        ]
+                    },
+                    {
+                        "name": "dishes",
+                        "attributes": [
+                            "green bowl",
+                            "blue sponge"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man opens the stainless steel refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man is holding a yellow plastic bag."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The man is holding a dark glass bottle."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The man is opening the bottle."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man drinks directly from the bottle."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a yellow and blue plaid shirt stands in a kitchen with wooden cabinets. He opens a large stainless steel refrigerator. He retrieves a yellow plastic bag and then later a dark glass bottle. He is seen opening the bottle and drinking from it directly."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.19,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

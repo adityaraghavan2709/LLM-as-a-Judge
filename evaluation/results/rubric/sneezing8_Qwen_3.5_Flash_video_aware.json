@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sneezing8",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type as 'bedroom'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (bed, wardrobe, plate, food, cross, curtains, rug) and actions (sitting, eating, standing, wiping mouth, looking in mirror) accurately reflect the visual content of the frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary captures the main actions and objects. However, it could be more comprehensive by mentioning the fan visible in some frames and the specific details of the food if discernible. Audio cues are correctly noted as unavailable."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "The actions are described with timestamps, but the timestamps are not precise and are given in increments of 5 seconds, which is not ideal. The temporal ordering is plausible, but more granular timestamps would improve this score."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is comprehensive, descriptive, and provides a good overview of the scene, including details about the man's attire, the room's decor, and the sequence of actions. This would be very useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type as 'bedroom'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (bed, wardrobe, plate, food, cross, curtains, rug) and actions (sitting, eating, standing, wiping mouth, looking in mirror) accurately reflect the visual content of the frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary captures the main actions and objects. However, it could be more comprehensive by mentioning the fan visible in some frames and the specific details of the food if discernible. Audio cues are correctly noted as unavailable.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"The actions are described with timestamps, but the timestamps are not precise and are given in increments of 5 seconds, which is not ideal. The temporal ordering is plausible, but more granular timestamps would improve this score.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is comprehensive, descriptive, and provides a good overview of the scene, including details about the man's attire, the room's decor, and the sequence of actions. This would be very useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

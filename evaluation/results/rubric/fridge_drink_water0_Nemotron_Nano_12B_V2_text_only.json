@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and covers the main elements of the visual summary and objects. It could be slightly more detailed by including the actions described, but it's good for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible for the described kitchen scene and actions. The visual summary aligns well with the objects and actions. The audio cues (clinking, pouring) are consistent with preparing a drink. The searchable text reflects the visual summary and objects. However, the action 'Person closes the refrigerator door' at 00:35 is not reflected in the audio cues or the searchable text, and the audio summary mentions 'ambient kitchen sounds' which is generic. The transcript being 'None' is also a slight inconsistency if charades implies some vocalization, though it's not strictly required."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene and actions (preparing a drink, sitting, drinking) are plausible for an 'indoor_charades' domain, especially if the charade involves miming these actions. The objects are typical for a kitchen. The actions are specific enough to be mimed. The only slight detraction is the generic nature of the audio summary and the 'None' transcript, which could be more specific to the charades context if applicable."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and covers the main elements of the visual summary and objects. It could be slightly more detailed by including the actions described, but it's good for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for the described kitchen scene and actions. The visual summary aligns well with the objects and actions. The audio cues (clinking, pouring) are consistent with preparing a drink. The searchable text reflects the visual summary and objects. However, the action 'Person closes the refrigerator door' at 00:35 is not reflected in the audio cues or the searchable text, and the audio summary mentions 'ambient kitchen sounds' which is generic. The transcript being 'None' is also a slight inconsistency if charades implies some vocalization, though it's not strictly required.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene and actions (preparing a drink, sitting, drinking) are plausible for an 'indoor_charades' domain, especially if the charade involves miming these actions. The objects are typical for a kitchen. The actions are specific enough to be mimed. The only slight detraction is the generic nature of the audio summary and the 'None' transcript, which could be more specific to the charades context if applicable.\"\n    }\n  ]\n}\n```"
+}

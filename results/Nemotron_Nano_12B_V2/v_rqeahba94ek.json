@@ -1,0 +1,76 @@
+{
+    "video_filename": "v_rqeahba94ek.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "ambient traffic noise",
+                    "distant sirens"
+                ],
+                "summary": "No clear audio dialogue detected"
+            },
+            "visual": {
+                "summary": "Nighttime intersection scene with traffic lights, multiple vehicles, and a person exiting a car. The sequence shows a person standing outside a vehicle while another individual approaches.",
+                "scene_type": "urban intersection at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "black sedan",
+                            "red taillights",
+                            "Texas license plate NCH-3601"
+                        ]
+                    },
+                    {
+                        "name": "traffic light",
+                        "attributes": [
+                            "red signal",
+                            "green signal"
+                        ]
+                    },
+                    {
+                        "name": "street sign",
+                        "attributes": [
+                            "ONE WAY",
+                            "ONLY"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing black shirt and jeans",
+                            "standing outside vehicle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "06:27:25",
+                        "description": "Person exits vehicle and stands outside"
+                    },
+                    {
+                        "timestamp": "06:27:36",
+                        "description": "Person adjusts position near car"
+                    },
+                    {
+                        "timestamp": "06:29:30",
+                        "description": "Second individual approaches and interacts with person outside car"
+                    },
+                    {
+                        "timestamp": "06:30:04",
+                        "description": "Person exits vehicle and walks away"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Nighttime dashcam footage shows a black sedan stopped at a red light on a busy urban intersection. A person wearing a black shirt exits the vehicle and stands outside while another individual approaches. The scene includes visible traffic lights, street signs, and multiple vehicles in motion. The person outside the car appears to be interacting with the approaching individual before walking away from the scene."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.89,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

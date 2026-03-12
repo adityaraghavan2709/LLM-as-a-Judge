@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_yGTcu7Y9bLE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway/Urban road junction under overpass' accurately describes the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "Most objects and their attributes are accurately described. However, the 'pedestrian' is not clearly visible in any of the provided frames, and the 'traffic lights' are not clearly depicted as green or red in the frames where they are mentioned. The description of the 'grey BMW' as 'stationary' is not always true as it is seen moving in some frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The output captures most of the significant vehicles and the overall traffic situation. The audio cues are appropriate for a dashcam recording. However, the presence of a 'pedestrian' is questionable based on the frames, and the specific actions related to the 'hit and run' are inferred from text overlays rather than directly observed events."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "Timestamps are provided for some actions, which is good. However, the timestamps are not always precise (e.g., '15:46' instead of '15:46:xx'), and some actions are described without specific timestamps. The temporal ordering of events is generally plausible."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text' fields."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the video content, including key vehicles, the traffic situation, and the text overlays. It is descriptive and useful for retrieval. However, it could be slightly more detailed about the sequence of events leading up to the 'hit and run' mention, if discernible from the frames."
+    }
+  ],
+  "average_score": 4.333333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway/Urban road junction under overpass' accurately describes the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"Most objects and their attributes are accurately described. However, the 'pedestrian' is not clearly visible in any of the provided frames, and the 'traffic lights' are not clearly depicted as green or red in the frames where they are mentioned. The description of the 'grey BMW' as 'stationary' is not always true as it is seen moving in some frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The output captures most of the significant vehicles and the overall traffic situation. The audio cues are appropriate for a dashcam recording. However, the presence of a 'pedestrian' is questionable based on the frames, and the specific actions related to the 'hit and run' are inferred from text overlays rather than directly observed events.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"Timestamps are provided for some actions, which is good. However, the timestamps are not always precise (e.g., '15:46' instead of '15:46:xx'), and some actions are described without specific timestamps. The temporal ordering of events is generally plausible.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text' fields.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the video content, including key vehicles, the traffic situation, and the text overlays. It is descriptive and useful for retrieval. However, it could be slightly more detailed about the sequence of events leading up to the 'hit and run' mention, if discernible from the frames.\"\n    }\n  ]\n}\n```"
+}

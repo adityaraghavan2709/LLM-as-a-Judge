@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly identified as 'outdoor_dashcam' and the scene type as 'rural two-lane road'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "Most objects and attributes are accurately described. However, the model incorrectly identifies a 'police car' and 'police officer' in the still images. The text overlay 'EVERYONE IS FINE, NO ONE WAS INJURE' is also not present in the provided frames. The description of the white sedan's damage is accurate."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary captures the main elements of the video, including the drive, the road conditions, and the accident aftermath. However, it misses the specific text overlays present in the first frame and the second still image, and it incorrectly adds elements not present (police car/officer)."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "Timestamps are provided for actions, but they are not accurate to the actual video progression (e.g., '00:00' for the first action, which is a black screen, and then '00:03' for the road scene, which is plausible but not precise). The temporal ordering of events is generally correct, but the timestamps are not derived from the video's actual playback time."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and covers the key visual elements and the narrative of the video. It accurately mentions the date from the dashcam footage (February 4, 2010) and the general scene. However, it incorrectly includes the presence of a police officer and car, and it omits the specific text overlays from the video frames."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly identified as 'outdoor_dashcam' and the scene type as 'rural two-lane road'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"Most objects and attributes are accurately described. However, the model incorrectly identifies a 'police car' and 'police officer' in the still images. The text overlay 'EVERYONE IS FINE, NO ONE WAS INJURE' is also not present in the provided frames. The description of the white sedan's damage is accurate.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary captures the main elements of the video, including the drive, the road conditions, and the accident aftermath. However, it misses the specific text overlays present in the first frame and the second still image, and it incorrectly adds elements not present (police car/officer).\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"Timestamps are provided for actions, but they are not accurate to the actual video progression (e.g., '00:00' for the first action, which is a black screen, and then '00:03' for the road scene, which is plausible but not precise). The temporal ordering of events is generally correct, but the timestamps are not derived from the video's actual playback time.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and covers the key visual elements and the narrative of the video. It accurately mentions the date from the dashcam footage (February 4, 2010) and the general scene. However, it incorrectly includes the presence of a police officer and car, and it omits the specific text overlays from the video frames.\"\n    }\n  ]\n}\n```"
+}

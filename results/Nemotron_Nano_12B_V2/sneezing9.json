@@ -1,0 +1,67 @@
+{
+    "video_filename": "sneezing9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No significant audio cues detected"
+            },
+            "visual": {
+                "summary": "A man sits on a white staircase in a living room, interacting with a window.",
+                "scene_type": "living room with staircase",
+                "objects": [
+                    {
+                        "name": "staircase",
+                        "attributes": [
+                            "white steps",
+                            "metal railing"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "white curtains",
+                            "metal bars"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "red checkered shirt",
+                            "black pants"
+                        ]
+                    },
+                    {
+                        "name": "furniture",
+                        "attributes": [
+                            "dark wooden chairs"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man sits on the staircase steps"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Man holds a red cup in his hand"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Man reaches up to adjust the window curtain"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a red checkered shirt and black pants sits barefoot on a white staircase inside a living room. He holds a red cup while occasionally reaching up to adjust the white curtains tied with orange ribbons on a window with metal bars. Dark wooden chairs are visible near the staircase, and the walls are painted light purple."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 9.77,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

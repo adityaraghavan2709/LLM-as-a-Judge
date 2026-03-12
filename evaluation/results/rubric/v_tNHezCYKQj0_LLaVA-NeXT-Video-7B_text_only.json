@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_tNHezCYKQj0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'modalities.audio' is also a placeholder string 'string'. The timestamp format in actions is inconsistent ('000:00:00' vs '000:0:0:0.1')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is somewhat descriptive but could be more comprehensive. It mentions 'a car drives past a truck' which is good, but the detail about 'a silver car in the background' is less specific than the visual summary which identifies it as 'car_on_right'. It lacks the detail of passing on the right."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are inconsistencies. The visual summary mentions 'passing a car on the right', but the searchable text only mentions 'a silver car in the background'. The objects list includes 'car_on_right' with specific attributes, but the actions only describe generic 'Car driving on highway' and 'Car on right driving on highway' without linking them to the specific car object. The audio summary and cues are placeholders and cannot be evaluated for consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the scene type 'Highway at daytime' is plausible. The objects (car, truck) and actions (driving on highway, passing) are highly plausible for this domain. The specific attributes for the cars and truck (make, model, year) add good detail, though the 'car_on_right' naming is a bit unusual for an object attribute."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'modalities.audio' is also a placeholder string 'string'. The timestamp format in actions is inconsistent ('000:00:00' vs '000:0:0:0.1').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is somewhat descriptive but could be more comprehensive. It mentions 'a car drives past a truck' which is good, but the detail about 'a silver car in the background' is less specific than the visual summary which identifies it as 'car_on_right'. It lacks the detail of passing on the right.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are inconsistencies. The visual summary mentions 'passing a car on the right', but the searchable text only mentions 'a silver car in the background'. The objects list includes 'car_on_right' with specific attributes, but the actions only describe generic 'Car driving on highway' and 'Car on right driving on highway' without linking them to the specific car object. The audio summary and cues are placeholders and cannot be evaluated for consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the scene type 'Highway at daytime' is plausible. The objects (car, truck) and actions (driving on highway, passing) are highly plausible for this domain. The specific attributes for the cars and truck (make, model, year) add good detail, though the 'car_on_right' naming is a bit unusual for an object attribute.\"\n    }\n  ]\n}"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_n2DYBVK-c5c",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is somewhat descriptive but lacks specificity. It mentions 'cars and traffic sounds' which is generic. It could be improved by including more details from the visual and audio summaries, such as 'nighttime highway' and 'multiple vehicles'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the visual scene type 'Highway at night' and the audio cues. The visual summary and transcript summary are consistent. The action description 'A car driving down the highway' is consistent with the object 'car' and the scene. However, the object attributes 'color', 'make', 'model' are listed but not specified in the summary or action, which is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway at night, multiple vehicles, car horns, engine sounds, tire noise) are highly plausible for an 'outdoor_dashcam' domain. The scene and audio cues are specific and relevant to this context."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is somewhat descriptive but lacks specificity. It mentions 'cars and traffic sounds' which is generic. It could be improved by including more details from the visual and audio summaries, such as 'nighttime highway' and 'multiple vehicles'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the visual scene type 'Highway at night' and the audio cues. The visual summary and transcript summary are consistent. The action description 'A car driving down the highway' is consistent with the object 'car' and the scene. However, the object attributes 'color', 'make', 'model' are listed but not specified in the summary or action, which is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway at night, multiple vehicles, car horns, engine sounds, tire noise) are highly plausible for an 'outdoor_dashcam' domain. The scene and audio cues are specific and relevant to this context.\"\n    }\n  ]\n}\n```"
+}

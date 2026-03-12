@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "groceries_fridge9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It provides good context for embedding-based retrieval, though it could be slightly more detailed about the specific actions or objects for maximum utility."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary and cues align with the visual summary and actions. The objects described are present in the actions, and the searchable_text accurately reflects the content of all other fields. The domain 'indoor_charades' is plausible given the described actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The actions described (opening a fridge, retrieving a bottle, drinking) are highly plausible within the 'indoor_charades' domain. The specific details like the 'plaid shirt', 'stainless steel refrigerator', and 'green bottle' add to the specificity and plausibility of the scene."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It provides good context for embedding-based retrieval, though it could be slightly more detailed about the specific actions or objects for maximum utility.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary and cues align with the visual summary and actions. The objects described are present in the actions, and the searchable_text accurately reflects the content of all other fields. The domain 'indoor_charades' is plausible given the described actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The actions described (opening a fridge, retrieving a bottle, drinking) are highly plausible within the 'indoor_charades' domain. The specific details like the 'plaid shirt', 'stainless steel refrigerator', and 'green bottle' add to the specificity and plausibility of the scene.\"\n    }\n  ]\n}\n```"
+}

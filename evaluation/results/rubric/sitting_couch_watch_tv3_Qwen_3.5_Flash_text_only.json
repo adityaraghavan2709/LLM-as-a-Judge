@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sitting_couch_watch_tv3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It provides good context for embedding-based retrieval. It could be slightly more detailed by mentioning the specific items on the coffee table if they were more prominent."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The visual summary, objects, actions, and searchable text are all highly consistent. The actions described align with the visual summary, and the objects mentioned are present in the scene description and actions. The domain 'indoor_charades' is plausible given the actions of picking up a book and covering oneself with a blanket, which could be part of a charades game."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible. The actions described (picking up a book, covering oneself with a blanket) are common charades actions. The objects and scene details (living room, couch, coffee table, book, blanket) are typical for an indoor setting. The specific mention of a 'Snoopy pattern' blanket adds a nice touch of specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It provides good context for embedding-based retrieval. It could be slightly more detailed by mentioning the specific items on the coffee table if they were more prominent.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are all highly consistent. The actions described align with the visual summary, and the objects mentioned are present in the scene description and actions. The domain 'indoor_charades' is plausible given the actions of picking up a book and covering oneself with a blanket, which could be part of a charades game.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible. The actions described (picking up a book, covering oneself with a blanket) are common charades actions. The objects and scene details (living room, couch, coffee table, book, blanket) are typical for an indoor setting. The specific mention of a 'Snoopy pattern' blanket adds a nice touch of specificity.\"\n    }\n  ]\n}\n```"
+}

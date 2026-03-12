@@ -1,0 +1,50 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "keyboard typing"
+                ],
+                "summary": "A man is sitting at a desk with two computer monitors, working on a computer."
+            },
+            "visual": {
+                "summary": "A man is sitting at a desk with two computer monitors, working on a computer.",
+                "scene_type": "Office",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "using computer"
+                        ]
+                    },
+                    {
+                        "name": "monitors",
+                        "attributes": [
+                            "on",
+                            "displaying content"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "The man starts working on the computer."
+                    }
+                ]
+            },
+            "searchable_text": "A man working on a computer in an office setting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 395.05,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.11
+    }
+}

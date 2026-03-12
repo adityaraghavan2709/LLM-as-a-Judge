@@ -1,0 +1,94 @@
+{
+    "video_filename": "v_o8-RoZp4nEc.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio present"
+            },
+            "visual": {
+                "summary": "A city street scene with vehicles, buildings, and construction activity under clear daylight conditions.",
+                "scene_type": "city street during daylight",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "black roof",
+                            "tinted windows",
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "red pickup truck",
+                        "attributes": [
+                            "silver bed",
+                            "moving forward"
+                        ]
+                    },
+                    {
+                        "name": "stop sign",
+                        "attributes": [
+                            "red octagonal",
+                            "white text"
+                        ]
+                    },
+                    {
+                        "name": "construction crane",
+                        "attributes": [
+                            "tall",
+                            "red metal structure"
+                        ]
+                    },
+                    {
+                        "name": "multi-story building",
+                        "attributes": [
+                            "beige facade",
+                            "parking garage design"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "dense canopy"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "multiple cables"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Red pickup truck begins moving forward from a stop position"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "White SUV remains stationary in the right lane"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Golf cart enters the frame from the left, turning left at the intersection"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Red pickup truck passes the stop sign and continues down the street"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a city street scene with a red pickup truck moving forward after stopping at a red stop sign. A white SUV remains stationary in the right lane while a golf cart enters the frame from the left, turning left at the intersection. The background features a multi-story beige building with a parking garage design, a tall red construction crane, and lush green trees lining the street. Overhead power lines stretch across the clear blue sky, and the scene is illuminated by bright daylight."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 28.62,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

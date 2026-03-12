@@ -1,0 +1,133 @@
+{
+    "video_filename": "v_rKErgZpOzgs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "wind",
+                    "engine hum",
+                    "car door closing"
+                ],
+                "summary": "Ambient street sounds, vehicle engine noise, and the sound of a car door opening/closing."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving up a sunny residential street, passing parked cars and a delivery truck, before navigating a mini-roundabout.",
+                "scene_type": "Residential street and mini-roundabout",
+                "objects": [
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "green hood",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "silver Ford Focus",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "red VW Beetle",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "white hatchback",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "blue SUV",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "white delivery truck",
+                        "attributes": [
+                            "Store 2 Door",
+                            "parked",
+                            "facing camera"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "blue shirt",
+                            "shorts",
+                            "opening truck door"
+                        ]
+                    },
+                    {
+                        "name": "roundabout",
+                        "attributes": [
+                            "mini-roundabout",
+                            "blue sign"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle drives up a residential street on a sunny day."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle passes a line of parked cars on the right side of the road."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle approaches a white delivery truck parked on the right."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "A man opens the side door of the delivery truck."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Vehicle slows down and stops near the open truck door."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "Vehicle passes the truck and approaches a mini-roundabout."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle turns right at the mini-roundabout."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a drive on a sunny day in a residential area. The vehicle travels up a hill, passing parked cars on the right including a silver Ford Focus, a red VW Beetle, a red SUV, a white hatchback, a blue SUV, and a white Mercedes sedan. It approaches a white 'Store 2 Door' delivery truck parked on the opposite side of the road. A man opens the side door of the truck as the vehicle passes slowly and stops briefly. The vehicle then proceeds to a mini-roundabout and turns right."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 50.53,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

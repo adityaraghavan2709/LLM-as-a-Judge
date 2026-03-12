@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' and the scene type as 'home office'."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (computer monitors, office chair, footrest, headphones, book, model airplane, corkboard) and actions (sitting, resting feet, putting on headphones, reaching for book, reading) accurately reflect the visual content of the frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 5,
+      "reasoning": "All major objects and actions are captured. The audio is correctly noted as 'None' since there is no discernible audio in the provided frames."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "Actions are described with timestamps, and the temporal ordering is plausible. However, the timestamps are very broad and could be more precise to better reflect the subtle changes in the video."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable text is comprehensive, descriptive, and effectively summarizes the key elements of the video, making it highly useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 4.833333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' and the scene type as 'home office'.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (computer monitors, office chair, footrest, headphones, book, model airplane, corkboard) and actions (sitting, resting feet, putting on headphones, reaching for book, reading) accurately reflect the visual content of the frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 5,\n      \"reasoning\": \"All major objects and actions are captured. The audio is correctly noted as 'None' since there is no discernible audio in the provided frames.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"Actions are described with timestamps, and the temporal ordering is plausible. However, the timestamps are very broad and could be more precise to better reflect the subtle changes in the video.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable text is comprehensive, descriptive, and effectively summarizes the key elements of the video, making it highly useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

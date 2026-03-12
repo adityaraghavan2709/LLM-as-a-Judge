@@ -1,0 +1,57 @@
+{
+    "video_filename": "v_y9ZtUF-Rv6E.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "A mix of engine sounds, tire noise, and occasional horns."
+            },
+            "visual": {
+                "summary": "A highway scene with multiple cars and trucks, including a red car in the right lane.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: red",
+                            "speed: moderate"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: black",
+                            "size: large"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00",
+                        "description": "A car in the right lane accelerates to pass a truck."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A car in the left lane slows down to change lanes."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A car in the right lane slows down to change lanes."
+                    }
+                ]
+            },
+            "searchable_text": "A nighttime highway scene with vehicles and traffic."
+        },
+        "index": 0
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 25.65,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "snuggling_blanket_bed3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the narrative of the video. It could be slightly improved by incorporating more specific details from the objects list, like the 'patterned' attribute of the blanket, but it's already very good."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio cues (rustling, shuffling, door opening) align with the visual actions (waking up, moving, leaving through door). The visual summary accurately reflects the sequence of actions and the objects described. The searchable text incorporates details from both the visual summary and the objects list."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (man waking up, getting ready, leaving a room) and the objects (sofa, blanket, phone, sneakers, laptop, coffee table, door) are entirely plausible for an indoor setting and could easily be part of a charades game. The actions are specific and fit the context."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the narrative of the video. It could be slightly improved by incorporating more specific details from the objects list, like the 'patterned' attribute of the blanket, but it's already very good.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio cues (rustling, shuffling, door opening) align with the visual actions (waking up, moving, leaving through door). The visual summary accurately reflects the sequence of actions and the objects described. The searchable text incorporates details from both the visual summary and the objects list.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (man waking up, getting ready, leaving a room) and the objects (sofa, blanket, phone, sneakers, laptop, coffee table, door) are entirely plausible for an indoor setting and could easily be part of a charades game. The actions are specific and fit the context.\"\n    }\n  ]\n}\n```"
+}

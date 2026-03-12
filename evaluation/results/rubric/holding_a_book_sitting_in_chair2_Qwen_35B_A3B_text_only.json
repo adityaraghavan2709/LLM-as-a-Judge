@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "holding_a_book_sitting_in_chair2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields: domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is a direct copy of the visual summary. While it describes the core actions, it lacks the detail present in the visual summary and audio cues, making it less comprehensive for embedding-based retrieval. It could benefit from incorporating more descriptive elements from the objects and actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is somewhat loosely connected to the described scene, which appears to be a person performing everyday actions rather than a charades game. However, the audio cues (rustling of bag, turning pages) and visual elements (objects, actions) are consistent with each other and the visual summary. The searchable text accurately reflects the visual summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 2,
+      "reasoning": "The domain 'indoor_charades' is not well-supported by the content. The described actions (drinking from a bottle, reading a book) are mundane and do not inherently suggest a charades game. The objects and scene type are plausible for a general indoor setting, but not specifically for charades. The audio cues are also generic and don't strongly indicate charades."
+    }
+  ],
+  "average_score": 3.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields: domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is a direct copy of the visual summary. While it describes the core actions, it lacks the detail present in the visual summary and audio cues, making it less comprehensive for embedding-based retrieval. It could benefit from incorporating more descriptive elements from the objects and actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is somewhat loosely connected to the described scene, which appears to be a person performing everyday actions rather than a charades game. However, the audio cues (rustling of bag, turning pages) and visual elements (objects, actions) are consistent with each other and the visual summary. The searchable text accurately reflects the visual summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 2,\n      \"reasoning\": \"The domain 'indoor_charades' is not well-supported by the content. The described actions (drinking from a bottle, reading a book) are mundane and do not inherently suggest a charades game. The objects and scene type are plausible for a general indoor setting, but not specifically for charades. The audio cues are also generic and don't strongly indicate charades.\"\n    }\n  ]\n}\n```"
+}

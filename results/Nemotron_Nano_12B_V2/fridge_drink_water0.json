@@ -1,0 +1,101 @@
+{
+    "video_filename": "fridge_drink_water0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "clinking of cup",
+                    "pouring liquid",
+                    "door closing"
+                ],
+                "summary": "Ambient kitchen sounds with occasional clinking and pouring noises."
+            },
+            "visual": {
+                "summary": "A person in a green dress and red shoes prepares a drink in a kitchen, interacts with objects, and sits to consume it.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "green dress",
+                        "attributes": [
+                            "long-sleeved",
+                            "knee-length"
+                        ]
+                    },
+                    {
+                        "name": "red shoes",
+                        "attributes": [
+                            "athletic",
+                            "brightly colored"
+                        ]
+                    },
+                    {
+                        "name": "kitchen cabinets",
+                        "attributes": [
+                            "wooden",
+                            "upper and lower units"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "standard size"
+                        ]
+                    },
+                    {
+                        "name": "wooden table",
+                        "attributes": [
+                            "small",
+                            "with chair"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden",
+                            "with cushion"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "brown",
+                            "closed"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person holds a cup near a table."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person opens a bottle and pours liquid into the cup."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person sets down the bottle and sits on a chair."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person drinks from the cup while seated."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Person closes the refrigerator door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a green dress and red shoes is in a kitchen preparing a drink. They hold a cup, open a bottle, pour liquid into the cup, then sit at a table to drink. The kitchen has wooden cabinets, a refrigerator, and a door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 12.86,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

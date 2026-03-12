@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_hPcOJCDQedI",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like car models, license plate, and environmental features, making it highly suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'opposing lane' for all relevant vehicles."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible highway driving scenario. The searchable text accurately reflects the described objects and actions. A minor inconsistency is that the 'White Nissan Altima' is described as 'on shoulder' in objects but then 'driving towards camera in the opposite lane' in actions and searchable text, which is contradictory. Also, the 'White Lexus' is described as 'driving towards camera, opposing lane' in objects, but the action only states 'drives towards the camera in the opposite lane', which is consistent. The 'Dark Sedan' is described as 'driving towards camera, opposing lane' in objects, and the action states 'approaches in the distance in the opposite lane', which is consistent. The 'White Nissan Altima' is listed as an object with attributes 'on shoulder, kicking up dust, driving towards camera' and then an action at 00:13 states 'A white Nissan Altima drives towards the camera in the opposite lane.' This is a direct contradiction. The action at 00:07 mentions 'a white car drives on the dirt shoulder, kicking up a large cloud of dust' which is likely the Nissan Altima, but then it's also listed as driving in the opposite lane. This needs clarification."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario, objects (specific car models, road features, environmental elements), and audio cues are highly plausible for an 'outdoor_dashcam' domain. The details like license plates, specific car makes/models, and road conditions (multi-lane highway, shoulder, double yellow lines) add to the realism and specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like car models, license plate, and environmental features, making it highly suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'opposing lane' for all relevant vehicles.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The audio summary aligns with the dashcam domain. The visual summary, scene type, objects, and actions all describe a plausible highway driving scenario. The searchable text accurately reflects the described objects and actions. A minor inconsistency is that the 'White Nissan Altima' is described as 'on shoulder' in objects but then 'driving towards camera in the opposite lane' in actions and searchable text, which is contradictory. Also, the 'White Lexus' is described as 'driving towards camera, opposing lane' in objects, but the action only states 'drives towards the camera in the opposite lane', which is consistent. The 'Dark Sedan' is described as 'driving towards camera, opposing lane' in objects, and the action states 'approaches in the distance in the opposite lane', which is consistent. The 'White Nissan Altima' is listed as an object with attributes 'on shoulder, kicking up dust, driving towards camera' and then an action at 00:13 states 'A white Nissan Altima drives towards the camera in the opposite lane.' This is a direct contradiction. The action at 00:07 mentions 'a white car drives on the dirt shoulder, kicking up a large cloud of dust' which is likely the Nissan Altima, but then it's also listed as driving in the opposite lane. This needs clarification.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario, objects (specific car models, road features, environmental elements), and audio cues are highly plausible for an 'outdoor_dashcam' domain. The details like license plates, specific car makes/models, and road conditions (multi-lane highway, shoulder, double yellow lines) add to the realism and specificity.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,79 @@
+{
+    "video_filename": "groceries_fridge9.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "bottle opening",
+                    "drinking sound"
+                ],
+                "summary": "A person opens a bottle and drinks from it."
+            },
+            "visual": {
+                "summary": "A person in a plaid shirt interacts with a refrigerator in a kitchen, opening it, retrieving a bottle, and drinking from it.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "stainless steel",
+                            "LG logo"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "light brown"
+                        ]
+                    },
+                    {
+                        "name": "sink",
+                        "attributes": [
+                            "stainless steel",
+                            "green dish rack"
+                        ]
+                    },
+                    {
+                        "name": "bottle",
+                        "attributes": [
+                            "green",
+                            "being opened and consumed"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person retrieves a green bottle from the fridge."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person opens the bottle cap."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person drinks from the bottle."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person places the bottle back in the fridge."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a cozy kitchen with wooden cabinets and a stainless steel refrigerator, a person in a plaid shirt opens the fridge, takes out a green bottle, opens it, and drinks from it. The scene includes a sink with a green dish rack and various kitchen items on the countertops."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.46,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

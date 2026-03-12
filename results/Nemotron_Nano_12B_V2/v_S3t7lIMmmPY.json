@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_S3t7lIMmmPY.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audible sounds detected"
+            },
+            "visual": {
+                "summary": "A suburban intersection with traffic lights, moving vehicles, and a cloudy sky. Cars navigate the road while a billboard and auto sales sign are visible on the right.",
+                "scene_type": "suburban intersection",
+                "objects": [
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "yellow"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "red",
+                            "blue"
+                        ]
+                    },
+                    {
+                        "name": "billboard",
+                        "attributes": [
+                            "red",
+                            "text"
+                        ]
+                    },
+                    {
+                        "name": "speed limit sign",
+                        "attributes": [
+                            "30 mph"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "11:19:28",
+                        "description": "White sedan enters the intersection from the left lane"
+                    },
+                    {
+                        "timestamp": "11:19:30",
+                        "description": "White pickup truck accelerates through the intersection"
+                    },
+                    {
+                        "timestamp": "11:19:32",
+                        "description": "Black SUV enters the intersection from the left lane"
+                    },
+                    {
+                        "timestamp": "11:19:35",
+                        "description": "Red sedan enters the intersection from the left lane"
+                    },
+                    {
+                        "timestamp": "11:19:37",
+                        "description": "Traffic light changes from green to yellow"
+                    },
+                    {
+                        "timestamp": "11:19:40",
+                        "description": "Vehicles continue moving through the intersection"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a suburban intersection under a cloudy sky. Traffic lights display green and yellow signals as various vehicles, including white sedans, black SUVs, and red sedans, navigate the road. A red billboard and an auto sales sign are visible on the right side of the road. The scene shows typical traffic flow with cars entering and exiting the intersection."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 9.11,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

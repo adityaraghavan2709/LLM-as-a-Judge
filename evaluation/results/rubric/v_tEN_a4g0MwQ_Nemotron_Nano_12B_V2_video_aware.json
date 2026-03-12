@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_tEN_a4g0MwQ",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'suburban road during daylight' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects like road, trees, sky, power lines, and other vehicles are present. However, the actions described are not entirely accurate. The speed changes are not consistently reflected in the timestamps, and the specific action of 'approaching residential area' is subjective and not directly observable from the frames alone. The speed limit sign is visible, but the description of slowing to 30 MPH is not directly supported by the timestamps provided."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "Most major visual elements are captured. The audio cues are reasonable for a dashcam recording. However, the actions described in the 'actions' section are not fully supported by the provided timestamps and visual evidence, impacting the completeness of the temporal description."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The timestamps provided for the actions are not accurate or well-aligned with the visual progression. For example, the speed changes described do not consistently match the speeds indicated in the video frames at the given timestamps. The action of passing the speed limit sign is mentioned, but the subsequent speed change is not accurately represented. The timestamps are also not granular enough to precisely capture the described actions."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the domain, modalities (audio and visual), and searchable_text fields."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the scene, mentioning key elements like the dashcam, suburban road, trees, sky, power lines, and other vehicles. It also includes a reasonable range of speeds. However, it could be more specific about the time of day (e.g., 'late afternoon' or 'early evening' based on the lighting) and potentially mention the presence of houses more explicitly if that's a significant feature."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'suburban road during daylight' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects like road, trees, sky, power lines, and other vehicles are present. However, the actions described are not entirely accurate. The speed changes are not consistently reflected in the timestamps, and the specific action of 'approaching residential area' is subjective and not directly observable from the frames alone. The speed limit sign is visible, but the description of slowing to 30 MPH is not directly supported by the timestamps provided.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"Most major visual elements are captured. The audio cues are reasonable for a dashcam recording. However, the actions described in the 'actions' section are not fully supported by the provided timestamps and visual evidence, impacting the completeness of the temporal description.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The timestamps provided for the actions are not accurate or well-aligned with the visual progression. For example, the speed changes described do not consistently match the speeds indicated in the video frames at the given timestamps. The action of passing the speed limit sign is mentioned, but the subsequent speed change is not accurately represented. The timestamps are also not granular enough to precisely capture the described actions.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the domain, modalities (audio and visual), and searchable_text fields.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the scene, mentioning key elements like the dashcam, suburban road, trees, sky, power lines, and other vehicles. It also includes a reasonable range of speeds. However, it could be more specific about the time of day (e.g., 'late afternoon' or 'early evening' based on the lighting) and potentially mention the presence of houses more explicitly if that's a significant feature.\"\n    }\n  ]\n}\n```"
+}

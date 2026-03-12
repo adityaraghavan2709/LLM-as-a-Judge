@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "sitting_couch_watch_tv0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the 'beige L-shaped couch' and the 'drinking from a cup' action."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The audio summary aligns with the transcript and audio cues. The visual summary accurately reflects the listed objects and actions. The searchable text incorporates details from both modalities and the visual elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene (cluttered living room with two people, one on a phone, one drinking) and the objects (couch, coffee table, TV, bookshelf, laptop) are plausible for an 'indoor_charades' domain. The actions are also reasonable. While plausible, the actions themselves are not particularly indicative of 'charades' without further context or more dynamic actions."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It's well-suited for embedding-based retrieval. It could be slightly improved by incorporating more specific details from the objects and actions, such as the 'beige L-shaped couch' and the 'drinking from a cup' action.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'indoor_charades' is plausible for the described scene. The audio summary aligns with the transcript and audio cues. The visual summary accurately reflects the listed objects and actions. The searchable text incorporates details from both modalities and the visual elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene (cluttered living room with two people, one on a phone, one drinking) and the objects (couch, coffee table, TV, bookshelf, laptop) are plausible for an 'indoor_charades' domain. The actions are also reasonable. While plausible, the actions themselves are not particularly indicative of 'charades' without further context or more dynamic actions.\"\n    }\n  ]\n}\n```"
+}

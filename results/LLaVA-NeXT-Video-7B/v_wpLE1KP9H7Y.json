@@ -1,0 +1,67 @@
+{
+    "video_filename": "v_wpLE1KP9H7Y.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A busy street with multiple cars and trucks, a few pedestrians, and a clear sky.",
+                "scene_type": "Outdoor urban setting",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color",
+                            "make",
+                            "model",
+                            "license plate"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color",
+                            "make",
+                            "model",
+                            "license plate"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing",
+                            "direction"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car turning left onto the street."
+                    },
+                    {
+                        "timestamp": "000:0:1",
+                        "description": "A truck driving down the street."
+                    },
+                    {
+                        "timestamp": "000:0:2",
+                        "description": "A pedestrian crossing the street."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A bustling city street with vehicles and pedestrians."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 37.72,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

@@ -1,0 +1,72 @@
+{
+    "video_filename": "open_lp_work_lp7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "treadmill noise",
+                    "ambient chatter"
+                ],
+                "summary": "Indoor exercise environment with minimal background noise."
+            },
+            "visual": {
+                "summary": "A person exercising on a treadmill while interacting with a laptop in a home gym setting.",
+                "scene_type": "home gym",
+                "objects": [
+                    {
+                        "name": "treadmill",
+                        "attributes": [
+                            "black",
+                            "stationary"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "silver",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "water bottle",
+                        "attributes": [
+                            "clear",
+                            "held in hand"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person holds a water bottle while seated on the treadmill."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person places the water bottle down and begins using the laptop."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person adjusts the treadmill's speed settings."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person types on the laptop keyboard."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person pauses exercise to look at the laptop screen."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman exercises on a treadmill in a home gym while using a laptop. She holds a water bottle initially, then interacts with the laptop, adjusting the treadmill settings and typing. The environment includes gym equipment and minimal background noise."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.1,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

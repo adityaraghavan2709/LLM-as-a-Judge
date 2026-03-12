@@ -1,0 +1,121 @@
+{
+    "video_filename": "snuggling_blanket_bed7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man wakes up on a couch, puts on glasses, pours a cup of coffee, and drinks it while sitting in front of a laptop.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "waking up",
+                            "wearing glasses",
+                            "white t-shirt",
+                            "suspenders"
+                        ]
+                    },
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "red",
+                            "futons"
+                        ]
+                    },
+                    {
+                        "name": "blanket",
+                        "attributes": [
+                            "green",
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "red sticker"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "black",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "mug",
+                        "attributes": [
+                            "white",
+                            "ceramic"
+                        ]
+                    },
+                    {
+                        "name": "coffee pot",
+                        "attributes": [
+                            "metal",
+                            "silver"
+                        ]
+                    },
+                    {
+                        "name": "pillows",
+                        "attributes": [
+                            "patterned",
+                            "grey"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "floor lamp",
+                            "white shade"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man is lying on a couch covered with a blanket."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man sits up and pulls the blanket off."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The man puts on a pair of glasses."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man reaches for a coffee pot on the table."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The man pours coffee into a white mug."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man drinks from the mug."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man continues to drink coffee."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a man waking up on a red couch in a living room. He is initially lying under a green blanket. He sits up, puts on glasses, and reaches for a coffee pot on a black coffee table. He pours coffee into a white mug and takes a drink while looking at a laptop with a red sticker on it. The room has red walls and wooden floors."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 17.39,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

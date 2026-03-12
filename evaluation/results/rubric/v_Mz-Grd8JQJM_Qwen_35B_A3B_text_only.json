@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_Mz-Grd8JQJM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres perfectly to the specified JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, accurately summarizing the visual and audio elements. It uses descriptive language and covers the key events and objects, making it highly suitable for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the lack of speech and presence of road noise. The visual summary, scene type, objects, and actions all describe the same event of a car accident on a highway. The searchable text accurately reflects all these components."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario, objects (white hatchback, sound barrier wall, streetlights, debris, people, ego vehicle), and actions (losing control, spinning, stopping, occupants standing, ego vehicle passing) are highly plausible and specific for an 'outdoor_dashcam' domain, especially a highway accident."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres perfectly to the specified JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, accurately summarizing the visual and audio elements. It uses descriptive language and covers the key events and objects, making it highly suitable for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the lack of speech and presence of road noise. The visual summary, scene type, objects, and actions all describe the same event of a car accident on a highway. The searchable text accurately reflects all these components.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario, objects (white hatchback, sound barrier wall, streetlights, debris, people, ego vehicle), and actions (losing control, spinning, stopping, occupants standing, ego vehicle passing) are highly plausible and specific for an 'outdoor_dashcam' domain, especially a highway accident.\"\n    }\n  ]\n}\n```"
+}

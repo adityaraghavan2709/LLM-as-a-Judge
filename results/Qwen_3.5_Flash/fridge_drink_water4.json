@@ -1,0 +1,104 @@
+{
+    "video_filename": "fridge_drink_water4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A person enters a kitchen, opens the refrigerator to get a pitcher, pours water into a cup, drinks it, and sets the cup down.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "magnets",
+                            "papers"
+                        ]
+                    },
+                    {
+                        "name": "dishwasher",
+                        "attributes": [
+                            "white",
+                            "under counter"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "upper"
+                        ]
+                    },
+                    {
+                        "name": "pitcher",
+                        "attributes": [
+                            "white",
+                            "blue lid"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "orange",
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing blue shirt",
+                            "wearing shorts"
+                        ]
+                    },
+                    {
+                        "name": "paper towels",
+                        "attributes": [
+                            "white",
+                            "standing upright"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:05",
+                        "description": "A person walks into the frame in front of the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The person opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The person retrieves a water pitcher from inside the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person pours water from the pitcher into an orange cup."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person drinks from the cup."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person places the cup on the counter near the dishwasher."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a kitchen. The person walks up to a white refrigerator, opens it, and takes out a water pitcher. They then pour water from the pitcher into an orange cup. After pouring, they drink from the cup and place it on the counter next to a dishwasher. The kitchen has wooden cabinets and various items on the counter like paper towels and a dish rack."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.46,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

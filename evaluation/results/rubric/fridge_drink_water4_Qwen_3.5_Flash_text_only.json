@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "fridge_drink_water4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by mentioning the specific actions like pouring and drinking more explicitly, though they are implied."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for a kitchen scene. The visual summary, objects, actions, and searchable text all align perfectly with the described sequence of events in the kitchen. The objects mentioned in the 'objects' list are also referenced or implied in the actions and searchable text."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene and actions are highly plausible for an 'indoor_charades' domain, specifically a charade involving getting a drink. The objects and their attributes (e.g., white refrigerator, wooden cabinets, orange cup) are specific and realistic for a kitchen environment. The actions are also very specific and detailed."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by mentioning the specific actions like pouring and drinking more explicitly, though they are implied.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for a kitchen scene. The visual summary, objects, actions, and searchable text all align perfectly with the described sequence of events in the kitchen. The objects mentioned in the 'objects' list are also referenced or implied in the actions and searchable text.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene and actions are highly plausible for an 'indoor_charades' domain, specifically a charade involving getting a drink. The objects and their attributes (e.g., white refrigerator, wooden cabinets, orange cup) are specific and realistic for a kitchen environment. The actions are also very specific and detailed.\"\n    }\n  ]\n}\n```"
+}

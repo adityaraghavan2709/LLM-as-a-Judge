@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the visual and audio summaries and lacks detail. It's too generic and doesn't provide enough descriptive information for effective embedding-based retrieval. It could benefit from including object details and more specific actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, and searchable_text are consistent. The objects (couch, man) are present in the scene and the actions described align with the man's attributes and the overall summary. However, the timestamps for all actions are identical ('0:0:0'), which is not internally consistent for distinct actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades'. While a man sitting on a couch reading a paper is plausible in an indoor setting, it's not particularly specific or indicative of a charades game. The description is quite generic and doesn't strongly suggest the intended domain activity. The audio cues 'background noise', 'conversation', 'music' are also very general."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the visual and audio summaries and lacks detail. It's too generic and doesn't provide enough descriptive information for effective embedding-based retrieval. It could benefit from including object details and more specific actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, and searchable_text are consistent. The objects (couch, man) are present in the scene and the actions described align with the man's attributes and the overall summary. However, the timestamps for all actions are identical ('0:0:0'), which is not internally consistent for distinct actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades'. While a man sitting on a couch reading a paper is plausible in an indoor setting, it's not particularly specific or indicative of a charades game. The description is quite generic and doesn't strongly suggest the intended domain activity. The audio cues 'background noise', 'conversation', 'music' are also very general.\"\n    }\n  ]\n}\n```"
+}

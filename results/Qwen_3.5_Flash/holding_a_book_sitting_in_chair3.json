@@ -1,0 +1,110 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "A person in leopard print pajamas sits in a kitchen reading a book and eating a snack before standing up to sweep the floor with a broom.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing leopard print pajamas",
+                            "wearing glasses"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "open",
+                            "being read"
+                        ]
+                    },
+                    {
+                        "name": "stool",
+                        "attributes": [
+                            "wooden seat",
+                            "metal legs"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "wooden",
+                            "light colored"
+                        ]
+                    },
+                    {
+                        "name": "broom",
+                        "attributes": [
+                            "red handle",
+                            "black bristles"
+                        ]
+                    },
+                    {
+                        "name": "snack",
+                        "attributes": [
+                            "on yellow napkin"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "kitchen appliance"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "kitchen appliance"
+                        ]
+                    },
+                    {
+                        "name": "shoe organizer",
+                        "attributes": [
+                            "hanging on door",
+                            "clear pockets"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sitting on a stool reading a book."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "Person eating a snack from the table while reading."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person continues reading the book."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "Person stands up and grabs a broom."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person sweeps the floor with the broom."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing leopard print pajamas and glasses is sitting on a stool in a kitchen. They are reading a book and occasionally eating a small snack from a yellow napkin on the table next to them. After reading for a while, they stand up, pick up a red-handled broom, and begin sweeping the tiled floor."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 92.16,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

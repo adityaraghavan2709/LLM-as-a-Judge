@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fixing_light7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures the main elements of the visual summary and actions. It's good for retrieval, though it could be slightly more detailed by incorporating specific object attributes mentioned in the visual section (e.g., 'yellow plastic bag')."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are generally consistent. The searchable text reflects the visual summary. The domain 'indoor_charades' is plausible given the actions described. However, the scene_type 'kitchen/hallway' is a bit generic and doesn't perfectly align with the specific objects like a calendar and curtain, which could be in various indoor settings. The actions described are plausible for charades."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is well-supported by the described actions (reaching, holding objects, looking up, placing objects). The objects and their attributes (yellow bag, book, checkered curtain, calendar with lion image) are specific enough to be plausible for a charades game. The scene_type 'kitchen/hallway' is a bit broad, but the overall context of the objects and actions fits the domain."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures the main elements of the visual summary and actions. It's good for retrieval, though it could be slightly more detailed by incorporating specific object attributes mentioned in the visual section (e.g., 'yellow plastic bag').\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent. The searchable text reflects the visual summary. The domain 'indoor_charades' is plausible given the actions described. However, the scene_type 'kitchen/hallway' is a bit generic and doesn't perfectly align with the specific objects like a calendar and curtain, which could be in various indoor settings. The actions described are plausible for charades.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is well-supported by the described actions (reaching, holding objects, looking up, placing objects). The objects and their attributes (yellow bag, book, checkered curtain, calendar with lion image) are specific enough to be plausible for a charades game. The scene_type 'kitchen/hallway' is a bit broad, but the overall context of the objects and actions fits the domain.\"\n    }\n  ]\n}\n```"
+}

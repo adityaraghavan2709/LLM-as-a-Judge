@@ -1,0 +1,76 @@
+{
+    "video_filename": "lying_on_floor2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person enters a hallway, bends down near the stairs, lies on the floor, and reads a book.",
+                "scene_type": "Hallway / Entryway",
+                "objects": [
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "white",
+                            "glass panels"
+                        ]
+                    },
+                    {
+                        "name": "stairs",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "rug",
+                        "attributes": [
+                            "dark",
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing black"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white pages"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:02",
+                        "description": "A person walks into the hallway from the left."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person bends down near the bottom of the stairs."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The person lies down on the floor."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person holds a book and reads it while lying on the floor."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a person in a black outfit entering a home hallway. The person walks towards the front door, bends down near the bottom of the wooden stairs on the right, and then lies down on the floor. They prop themselves up slightly against the stairs and begin reading a book or paper."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.45,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

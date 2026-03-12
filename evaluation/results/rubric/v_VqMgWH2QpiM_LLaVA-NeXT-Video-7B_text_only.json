@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_VqMgWH2QpiM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'actions' array is cut off, and the 'searchable_text' field is missing entirely. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and not actual content."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is missing, making it impossible to evaluate its quality. If it were present but empty or generic, it would also receive a low score."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "There are inconsistencies. The 'scene_type' is 'Highway at night', but the 'visual.summary' describes a 'busy street scene'. Palm trees are listed as objects, which might be plausible on a highway in some regions, but the overall scene description is vague. The timestamps for all actions are '000:0', which is not a valid or useful timestamp and indicates a lack of temporal information. The audio summary is also a placeholder."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam'. The objects listed (car, traffic light) are plausible. However, the scene type 'Highway at night' conflicts with the 'busy street scene' summary. Palm trees are plausible in some outdoor dashcam scenarios, but their inclusion without further context makes it slightly less specific. The actions described (turning left/right at an intersection) are plausible for a dashcam, but the lack of specific timestamps and the repetitive nature of the actions make them less useful."
+    }
+  ],
+  "average_score": 2.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'actions' array is cut off, and the 'searchable_text' field is missing entirely. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders and not actual content.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is missing, making it impossible to evaluate its quality. If it were present but empty or generic, it would also receive a low score.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"There are inconsistencies. The 'scene_type' is 'Highway at night', but the 'visual.summary' describes a 'busy street scene'. Palm trees are listed as objects, which might be plausible on a highway in some regions, but the overall scene description is vague. The timestamps for all actions are '000:0', which is not a valid or useful timestamp and indicates a lack of temporal information. The audio summary is also a placeholder.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. The objects listed (car, traffic light) are plausible. However, the scene type 'Highway at night' conflicts with the 'busy street scene' summary. Palm trees are plausible in some outdoor dashcam scenarios, but their inclusion without further context makes it slightly less specific. The actions described (turning left/right at an intersection) are plausible for a dashcam, but the lack of specific timestamps and the repetitive nature of the actions make them less useful.\"\n    }\n  ]\n}\n```"
+}

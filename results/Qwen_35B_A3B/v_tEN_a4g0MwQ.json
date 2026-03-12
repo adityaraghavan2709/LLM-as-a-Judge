@@ -1,0 +1,104 @@
+{
+    "video_filename": "v_tEN_a4g0MwQ.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient driving sounds consistent with a vehicle moving at moderate speeds on a paved road."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving down a multi-lane suburban road during a cloudy late afternoon, passing utility poles, trees, and road signs while speed fluctuates.",
+                "scene_type": "suburban road",
+                "objects": [
+                    {
+                        "name": "vehicle",
+                        "attributes": [
+                            "moving",
+                            "dashboard visible"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "paved",
+                            "multi-lane",
+                            "asphalt"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "leafy",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "wooden",
+                            "power lines"
+                        ]
+                    },
+                    {
+                        "name": "speed limit sign",
+                        "attributes": [
+                            "white",
+                            "black text",
+                            "35 mph"
+                        ]
+                    },
+                    {
+                        "name": "street sign",
+                        "attributes": [
+                            "green",
+                            "Rathway Dr"
+                        ]
+                    },
+                    {
+                        "name": "sky",
+                        "attributes": [
+                            "cloudy",
+                            "bright sun"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving at 40 MPH on a straight road with sun glare."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Vehicle passes a 'Speed Limit 35' sign on the right side."
+                    },
+                    {
+                        "timestamp": "00:23",
+                        "description": "Vehicle slows down significantly, dropping to 35 MPH."
+                    },
+                    {
+                        "timestamp": "00:29",
+                        "description": "Vehicle reaches minimum speed of 28 MPH."
+                    },
+                    {
+                        "timestamp": "00:34",
+                        "description": "Vehicle passes a street sign for 'Rathway Dr' and accelerates to 35 MPH."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving down a suburban road on July 6, 2025, around 6:55 PM. The weather is cloudy with bright sunlight causing glare. The vehicle travels at speeds ranging from 28 to 46 MPH. Visible objects include trees, utility poles, a speed limit sign of 35 mph, and a street sign for Rathway Dr. The road is a multi-lane asphalt surface with white lane markings."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.58,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

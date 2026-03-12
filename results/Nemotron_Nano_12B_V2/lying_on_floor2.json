@@ -1,0 +1,77 @@
+{
+    "video_filename": "lying_on_floor2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues present."
+            },
+            "visual": {
+                "summary": "A person enters a hallway, bends down to pick up a phone, sits on the floor, and lies down while holding the phone.",
+                "scene_type": "Hallway with a door and staircase",
+                "objects": [
+                    {
+                        "name": "Door",
+                        "attributes": [
+                            "white",
+                            "glass panels",
+                            "metal handle"
+                        ]
+                    },
+                    {
+                        "name": "Staircase",
+                        "attributes": [
+                            "wooden railing",
+                            "light-colored steps"
+                        ]
+                    },
+                    {
+                        "name": "Rug",
+                        "attributes": [
+                            "black and white patterned",
+                            "textured"
+                        ]
+                    },
+                    {
+                        "name": "Phone",
+                        "attributes": [
+                            "held in hand",
+                            "small screen"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person enters the hallway and walks toward the door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person bends down to pick up an object from the floor."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person stands up holding the object (phone)."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person sits on the floor while holding the phone."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person lies down on the floor, leaning against the wall, while holding the phone."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person enters a hallway, bends down to pick up a phone, sits on the floor, and lies down while holding the phone. The scene includes a white door with glass panels, a wooden staircase, and a black-and-white patterned rug."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.07,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

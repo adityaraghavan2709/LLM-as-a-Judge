@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_S3t7lIMmmPY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 1,
+      "reasoning": "The provided JSON is not a valid output. It contains explanatory text and repeated schema definitions instead of actual annotated data. It also incorrectly states that the schema is incomplete and then provides a corrected version, but the actual output is just the schema itself, not an instance of it."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is a placeholder string and contains no actual descriptive content. Therefore, it cannot be evaluated for quality or usefulness for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 1,
+      "reasoning": "The output is not a valid annotation instance. It consists of schema definitions and explanatory text, not data that can be checked for internal consistency between fields like domain, visual summary, objects, and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 1,
+      "reasoning": "No actual data or annotations are provided, only schema definitions and placeholder text. Therefore, it's impossible to assess the plausibility of any described objects, actions, or scene details within a given domain."
+    }
+  ],
+  "average_score": 1.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 1,\n      \"reasoning\": \"The provided JSON is not a valid output. It contains explanatory text and repeated schema definitions instead of actual annotated data. It also incorrectly states that the schema is incomplete and then provides a corrected version, but the actual output is just the schema itself, not an instance of it.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is a placeholder string and contains no actual descriptive content. Therefore, it cannot be evaluated for quality or usefulness for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 1,\n      \"reasoning\": \"The output is not a valid annotation instance. It consists of schema definitions and explanatory text, not data that can be checked for internal consistency between fields like domain, visual summary, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 1,\n      \"reasoning\": \"No actual data or annotations are provided, only schema definitions and placeholder text. Therefore, it's impossible to assess the plausibility of any described objects, actions, or scene details within a given domain.\"\n    }\n  ]\n}\n```"
+}

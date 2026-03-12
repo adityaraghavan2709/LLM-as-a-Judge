@@ -1,0 +1,92 @@
+{
+    "video_filename": "v_G65G-cHkjFM.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car horns",
+                    "engine sounds",
+                    "wind noise"
+                ],
+                "summary": "Ambient traffic and environmental sounds"
+            },
+            "visual": {
+                "summary": "A multi-lane highway with vehicles moving under a cloudy sky. Raindrops on the windshield indicate recent or ongoing rain. Traffic signs, billboards, and road markings are visible.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black SUV",
+                            "white sedan",
+                            "red SUV",
+                            "silver sedan",
+                            "purple semi-truck",
+                            "red tanker truck"
+                        ]
+                    },
+                    {
+                        "name": "traffic_signs",
+                        "attributes": [
+                            "Utility Work Ahead",
+                            "speed limit 65",
+                            "left turn only"
+                        ]
+                    },
+                    {
+                        "name": "billboards",
+                        "attributes": [
+                            "advertisements",
+                            "large digital screens"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "roadside vegetation"
+                        ]
+                    },
+                    {
+                        "name": "power_lines",
+                        "attributes": [
+                            "overhead cables",
+                            "utility poles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "03:52:20PM",
+                        "description": "A black SUV turns left at an intersection."
+                    },
+                    {
+                        "timestamp": "03:52:21PM",
+                        "description": "A white car passes a red SUV in the adjacent lane."
+                    },
+                    {
+                        "timestamp": "03:52:25PM",
+                        "description": "A purple semi-truck enters the frame from the left."
+                    },
+                    {
+                        "timestamp": "03:52:28PM",
+                        "description": "A white pickup truck exits the highway via a right turn."
+                    },
+                    {
+                        "timestamp": "03:52:30PM",
+                        "description": "A red SUV accelerates in the right lane."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a busy highway with multiple lanes of traffic under a cloudy, rain-soaked sky. Vehicles including SUVs, sedans, and semi-trucks navigate the road, passing billboards, traffic signs, and roadside trees. Raindrops on the windshield suggest recent rainfall, while drivers maneuver through turns and lane changes."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 22.01,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

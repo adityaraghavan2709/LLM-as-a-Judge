@@ -1,0 +1,93 @@
+{
+    "video_filename": "v_zQz4q3-W7Z4.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine hum",
+                    "wind noise"
+                ],
+                "summary": "Ambient traffic sounds typical of a highway drive, including engine noise and distant traffic."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle driving on a highway on a sunny day, approaching and following a red Jeep that merges from the left shoulder.",
+                "scene_type": "highway on a sunny day",
+                "objects": [
+                    {
+                        "name": "red Jeep Grand Cherokee",
+                        "attributes": [
+                            "merging",
+                            "New York license plate",
+                            "SUV"
+                        ]
+                    },
+                    {
+                        "name": "grey SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "Nissan Rogue"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "Jeep Grand Cherokee"
+                        ]
+                    },
+                    {
+                        "name": "white cars",
+                        "attributes": [
+                            "driving in distance"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "guardrail",
+                        "attributes": [
+                            "metal",
+                            "on the right"
+                        ]
+                    },
+                    {
+                        "name": "road markings",
+                        "attributes": [
+                            "white line",
+                            "yellow line"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Camera car driving on highway."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Red Jeep merges from left shoulder."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Camera car follows red Jeep."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a vehicle driving on a multi-lane highway on a sunny day. The camera car is traveling in the right lane. Ahead, a grey SUV is driving in the same lane. To the left, a red Jeep Grand Cherokee merges from the shoulder or a merge lane into the driving lane. The camera car follows the red Jeep as it drives in the lane. Other vehicles, including a black SUV and several white cars, are visible in the distance and on parallel lanes. The road is lined with trees and a guardrail is visible on the right."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 74.0,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

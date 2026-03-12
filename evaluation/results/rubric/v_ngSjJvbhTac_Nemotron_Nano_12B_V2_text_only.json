@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_ngSjJvbhTac",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It also includes a plausible time range, enhancing its utility for retrieval. It could be slightly improved by incorporating more specific details from the objects and actions if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during overcast weather' scene type. The objects (cars, trees, road signs, road) and actions (vehicles entering/changing lanes) are all plausible within this context. The searchable_text accurately reflects the visual summary and the described actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. A two-lane highway, overcast skies, green trees, various vehicles, road signs, and road conditions like cracks and lane markings are all typical and specific observations for this type of recording."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all mandatory fields like domain, modalities.audio (transcript, audio_cues, summary), modalities.visual (summary, scene_type, objects with name/attributes, actions with timestamp/description), and searchable_text.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It also includes a plausible time range, enhancing its utility for retrieval. It could be slightly improved by incorporating more specific details from the objects and actions if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during overcast weather' scene type. The objects (cars, trees, road signs, road) and actions (vehicles entering/changing lanes) are all plausible within this context. The searchable_text accurately reflects the visual summary and the described actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. A two-lane highway, overcast skies, green trees, various vehicles, road signs, and road conditions like cracks and lane markings are all typical and specific observations for this type of recording.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,136 @@
+{
+    "video_filename": "sitting_couch_watch_tv1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "game sounds",
+                    "ambient room noise"
+                ],
+                "summary": "Audio likely consists of video game sounds and general ambient noise from the room."
+            },
+            "visual": {
+                "summary": "A man in a red shirt is in a cluttered living room, interacting with a television and playing a video game.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "black",
+                            "flat screen",
+                            "on"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "dark wood",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "tall",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "white door",
+                        "attributes": [
+                            "six-panel"
+                        ]
+                    },
+                    {
+                        "name": "sliding glass door",
+                        "attributes": [
+                            "leading to balcony"
+                        ]
+                    },
+                    {
+                        "name": "blinds",
+                        "attributes": [
+                            "white",
+                            "closed"
+                        ]
+                    },
+                    {
+                        "name": "fire extinguisher",
+                        "attributes": [
+                            "red",
+                            "on floor"
+                        ]
+                    },
+                    {
+                        "name": "broom",
+                        "attributes": [
+                            "green handle",
+                            "leaning against wall"
+                        ]
+                    },
+                    {
+                        "name": "controller",
+                        "attributes": [
+                            "black",
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red shirt",
+                            "wearing grey sweatpants"
+                        ]
+                    },
+                    {
+                        "name": "bottles",
+                        "attributes": [
+                            "on table"
+                        ]
+                    },
+                    {
+                        "name": "plates",
+                        "attributes": [
+                            "on table"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Static shot of a white door and living room area."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "A man in a red shirt is seen holding a small object, possibly a wrapper."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The television screen displays a white logo on a black background."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man crouches down in front of the television."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man stands up holding a controller and looks at the TV."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man plays the video game shown on the screen."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a cluttered living room with a white door and a sliding glass door leading to a balcony. A man wearing a red t-shirt and grey sweatpants enters the scene. He moves around the room, eventually standing in front of a television. The television screen displays a game loading logo and then gameplay footage. The man is holding a game controller and appears to be playing a video game. The room contains a coffee table with various items like bottles and food containers, a bookshelf filled with books, a fire extinguisher on the floor, and a broom leaning against the wall."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.21,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

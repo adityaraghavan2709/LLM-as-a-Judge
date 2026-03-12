@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_KuEmsbCgepM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key events and elements from the visual and audio modalities. It effectively captures the essence of the dashcam footage, making it suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the street name 'Burbank Blvd' as it's a specific detail."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the 'traffic noise' and 'engine idling' cues. The visual summary accurately reflects the objects and actions described. The actions chronologically follow the visual summary and the objects mentioned in the 'objects' list are referenced or implied in the actions and searchable text. The domain 'outdoor_dashcam' is consistent with the scene type and described elements."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (urban street intersection, overpass, traffic lights, various vehicles, parked cars, street sign for Burbank Blvd) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'Burbank Blvd' and the sequence of traffic light changes add to the realism and specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key events and elements from the visual and audio modalities. It effectively captures the essence of the dashcam footage, making it suitable for embedding-based retrieval. It could be slightly improved by explicitly mentioning the street name 'Burbank Blvd' as it's a specific detail.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the 'traffic noise' and 'engine idling' cues. The visual summary accurately reflects the objects and actions described. The actions chronologically follow the visual summary and the objects mentioned in the 'objects' list are referenced or implied in the actions and searchable text. The domain 'outdoor_dashcam' is consistent with the scene type and described elements.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (urban street intersection, overpass, traffic lights, various vehicles, parked cars, street sign for Burbank Blvd) are highly plausible for an 'outdoor_dashcam' domain. The specific details like 'Burbank Blvd' and the sequence of traffic light changes add to the realism and specificity.\"\n    }\n  ]\n}\n```"
+}

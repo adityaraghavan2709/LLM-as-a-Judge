@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_cup_watching_tv9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is too generic and lacks detail. It only mentions 'a man drinking water in a cluttered indoor room,' which is not very descriptive for embedding-based retrieval. It could benefit from including details about the objects and the specific action."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary and audio summary are consistent. The objects described (man, water bottle, desk) are present in the action and the summaries. The scene type 'Indoor' aligns with the domain. However, the searchable_text is less consistent with the detailed visual information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a man drinking water in a cluttered room is plausible for this domain. The objects and actions are specific enough to be recognizable in a charades game. However, the 'charades' aspect isn't explicitly represented in the annotations beyond the general scene."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is too generic and lacks detail. It only mentions 'a man drinking water in a cluttered indoor room,' which is not very descriptive for embedding-based retrieval. It could benefit from including details about the objects and the specific action.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary and audio summary are consistent. The objects described (man, water bottle, desk) are present in the action and the summaries. The scene type 'Indoor' aligns with the domain. However, the searchable_text is less consistent with the detailed visual information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a man drinking water in a cluttered room is plausible for this domain. The objects and actions are specific enough to be recognizable in a charades game. However, the 'charades' aspect isn't explicitly represented in the annotations beyond the general scene.\"\n    }\n  ]\n}\n```"
+}

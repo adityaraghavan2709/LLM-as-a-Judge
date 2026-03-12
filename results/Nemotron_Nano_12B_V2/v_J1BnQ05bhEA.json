@@ -1,0 +1,84 @@
+{
+    "video_filename": "v_J1BnQ05bhEA.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rain",
+                    "traffic noise",
+                    "streetlights humming"
+                ],
+                "summary": "Ambient nighttime sounds with no clear speech or distinct audio events."
+            },
+            "visual": {
+                "summary": "A nighttime highway scene with wet roads, illuminated by streetlights and vehicle headlights. A white van and red pickup truck are visible, with reflections on the wet pavement.",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "parked",
+                            "headlights on",
+                            "reflective markings"
+                        ]
+                    },
+                    {
+                        "name": "red pickup truck",
+                        "attributes": [
+                            "parked",
+                            "taillights glowing",
+                            "dark tinted windows"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "bright",
+                            "linear arrangement",
+                            "reflecting on wet road"
+                        ]
+                    },
+                    {
+                        "name": "convenience store",
+                        "attributes": [
+                            "white building",
+                            "neon signage",
+                            "glass doors"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "09:45:32",
+                        "description": "Vehicle begins moving forward on wet highway, headlights illuminating the road."
+                    },
+                    {
+                        "timestamp": "09:45:37",
+                        "description": "Red pickup truck accelerates, taillights glowing brighter as it merges into traffic."
+                    },
+                    {
+                        "timestamp": "09:45:43",
+                        "description": "White van exits parking lot, headlights sweeping across the road."
+                    },
+                    {
+                        "timestamp": "09:45:50",
+                        "description": "Raindrops visible on windshield, reflecting streetlights and vehicle lights."
+                    },
+                    {
+                        "timestamp": "09:45:53",
+                        "description": "Car approaches convenience store, brake lights activating as it slows."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a nighttime highway scene with wet roads reflecting streetlights and vehicle headlights. A white van and red pickup truck are parked near a convenience store with neon signage. The car approaches the store, slowing down as brake lights activate. Raindrops on the windshield create glares from the lights, while ambient traffic noise and rain sounds are audible."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.55,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

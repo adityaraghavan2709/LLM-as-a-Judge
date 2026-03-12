@@ -1,0 +1,89 @@
+{
+    "video_filename": "v_tNHezCYKQj0.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "wind",
+                    "road vibrations"
+                ],
+                "summary": "Ambient traffic sounds including engine noise and wind."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a highway during daylight shows multiple lanes with cars and trucks moving. The road is surrounded by green grass and trees under a partly cloudy sky. Vehicles maintain steady traffic flow with occasional overtaking maneuvers.",
+                "scene_type": "highway during daylight",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color",
+                            "model",
+                            "position"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "size",
+                            "color",
+                            "position"
+                        ]
+                    },
+                    {
+                        "name": "tree",
+                        "attributes": [
+                            "density",
+                            "type"
+                        ]
+                    },
+                    {
+                        "name": "grass",
+                        "attributes": [
+                            "color",
+                            "height"
+                        ]
+                    },
+                    {
+                        "name": "road markings",
+                        "attributes": [
+                            "color",
+                            "type"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A dark-colored sedan drives in the right lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "A white semi-truck overtakes the sedan in the left lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A red pickup truck enters the highway from the right."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The sedan changes lanes to the left."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "A white sedan passes the camera vehicle."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording of a highway during daylight shows multiple lanes with cars and trucks moving. The road is surrounded by green grass and trees under a partly cloudy sky. Vehicles maintain steady traffic flow with occasional overtaking maneuvers."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.63,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

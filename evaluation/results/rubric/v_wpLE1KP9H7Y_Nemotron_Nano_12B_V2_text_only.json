@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_wpLE1KP9H7Y",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the scene, traffic flow, and specific vehicle actions. It could be slightly improved by incorporating more specific object attributes mentioned in the 'objects' field, but it's very good for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The searchable_text aligns well with the visual summary and the actions described. The domain 'outdoor_dashcam' is consistent with the scene type and actions. The objects listed are present in the actions. The only minor inconsistency is that 'highway' is mentioned in actions but not explicitly in the visual summary or scene_type, though it's plausible in a suburban road context."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (cars, houses, trees, road signs, power lines), and actions (stopping at lights, lane changes, turns, acceleration, exits) are highly plausible and specific for an 'outdoor_dashcam' domain in a suburban setting. The variety of car colors and house attributes adds to the specificity."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the scene, traffic flow, and specific vehicle actions. It could be slightly improved by incorporating more specific object attributes mentioned in the 'objects' field, but it's very good for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text aligns well with the visual summary and the actions described. The domain 'outdoor_dashcam' is consistent with the scene type and actions. The objects listed are present in the actions. The only minor inconsistency is that 'highway' is mentioned in actions but not explicitly in the visual summary or scene_type, though it's plausible in a suburban road context.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (cars, houses, trees, road signs, power lines), and actions (stopping at lights, lane changes, turns, acceleration, exits) are highly plausible and specific for an 'outdoor_dashcam' domain in a suburban setting. The variety of car colors and house attributes adds to the specificity.\"\n    }\n  ]\n}\n```"
+}

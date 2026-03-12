@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "snuggling_blanket_bed3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, incorporating details from the visual summary and objects. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the audio cues if they were relevant to the actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the visual summary and actions. Objects mentioned in the visual section are implicitly or explicitly part of the actions and searchable text. The scene type is consistent with the described actions and objects."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. The described actions (waking up, interacting with objects, using a laptop, walking to a kitchen) and objects (couch, laptop, shoes, blanket, kitchen door) are entirely plausible within this domain. The level of detail is specific enough to be useful."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, incorporating details from the visual summary and objects. It provides good context for embedding-based retrieval. It could be slightly improved by mentioning the audio cues if they were relevant to the actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the visual summary and actions. Objects mentioned in the visual section are implicitly or explicitly part of the actions and searchable text. The scene type is consistent with the described actions and objects.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described actions (waking up, interacting with objects, using a laptop, walking to a kitchen) and objects (couch, laptop, shoes, blanket, kitchen door) are entirely plausible within this domain. The level of detail is specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

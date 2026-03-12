@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "snuggling_blanket_bed0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'actions' array is truncated, missing the closing bracket and the 'searchable_text' field is entirely absent. This prevents a perfect score."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is missing entirely. If it were present, it would need to be comprehensive and descriptive to score higher."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary and objects are generally consistent. However, the audio summary mentions 'quiet conversation or silence' which contradicts the visual description of a man actively drinking from a cup and using a laptop. The actions are also highly repetitive and lack detail, making it difficult to assess consistency with the overall scene."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the scene described (bedroom, people, objects) is plausible for an indoor setting, the actions are extremely repetitive and lack the dynamic or gestural nature typically associated with charades. The repeated drinking action is not a strong charade clue. The presence of a shawl and a cup is plausible, but the overall activity described doesn't strongly align with the 'charades' aspect of the domain."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'actions' array is truncated, missing the closing bracket and the 'searchable_text' field is entirely absent. This prevents a perfect score.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is missing entirely. If it were present, it would need to be comprehensive and descriptive to score higher.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary and objects are generally consistent. However, the audio summary mentions 'quiet conversation or silence' which contradicts the visual description of a man actively drinking from a cup and using a laptop. The actions are also highly repetitive and lack detail, making it difficult to assess consistency with the overall scene.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene described (bedroom, people, objects) is plausible for an indoor setting, the actions are extremely repetitive and lack the dynamic or gestural nature typically associated with charades. The repeated drinking action is not a strong charade clue. The presence of a shawl and a cup is plausible, but the overall activity described doesn't strongly align with the 'charades' aspect of the domain.\"\n    }\n  ]\n}\n```"
+}

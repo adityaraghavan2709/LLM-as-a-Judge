@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_Bob0FFbyw5c",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'modalities.audio' is also a placeholder 'string'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is identical to the visual summary and lacks detail. It does not incorporate information about specific vehicles or actions, making it less effective for embedding-based retrieval. It should ideally include details from the objects and actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The action description mentions a 'black Honda Civic' and a 'white Ford F-150 truck', which are present in the 'objects' list. However, the 'searchable_text' is too generic and does not reflect these specific details. The timestamp format in 'actions' is also unusual ('YYYY-MM:DD') and not a standard time format."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the scene described (highway, vehicles, daytime, sunny weather) is highly plausible. The specific vehicle details (make, model, license plate) add to the plausibility, although the license plate format is generic ('California')."
+    }
+  ],
+  "average_score": 3.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. The 'summary' field under 'modalities.audio' is also a placeholder 'string'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is identical to the visual summary and lacks detail. It does not incorporate information about specific vehicles or actions, making it less effective for embedding-based retrieval. It should ideally include details from the objects and actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The action description mentions a 'black Honda Civic' and a 'white Ford F-150 truck', which are present in the 'objects' list. However, the 'searchable_text' is too generic and does not reflect these specific details. The timestamp format in 'actions' is also unusual ('YYYY-MM:DD') and not a standard time format.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the scene described (highway, vehicles, daytime, sunny weather) is highly plausible. The specific vehicle details (make, model, license plate) add to the plausibility, although the license plate format is generic ('California').\"\n    }\n  ]\n}\n```"
+}

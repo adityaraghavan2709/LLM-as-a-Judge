@@ -1,0 +1,88 @@
+{
+    "video_filename": "v_dFSw8flHnII.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or speech present in the video."
+            },
+            "visual": {
+                "summary": "A nighttime urban intersection with traffic lights, vehicles, and streetlights. The scene transitions through different phases of traffic flow and lighting conditions.",
+                "scene_type": "urban intersection at night",
+                "objects": [
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "red",
+                            "mounted on poles"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "red",
+                            "moving",
+                            "stopped"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "bright",
+                            "overhead",
+                            "illuminating the road"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "commercial",
+                            "lit",
+                            "visible in the background"
+                        ]
+                    },
+                    {
+                        "name": "gas station",
+                        "attributes": [
+                            "brightly lit",
+                            "with multiple fuel pumps"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "02:08:40",
+                        "description": "Vehicle approaches the intersection with green traffic lights."
+                    },
+                    {
+                        "timestamp": "02:08:45",
+                        "description": "Car enters a tunnel under an overpass."
+                    },
+                    {
+                        "timestamp": "02:08:50",
+                        "description": "Traffic lights change to red, and vehicles halt."
+                    },
+                    {
+                        "timestamp": "02:08:55",
+                        "description": "Car accelerates after the light turns green."
+                    },
+                    {
+                        "timestamp": "02:09:14",
+                        "description": "Vehicle approaches a brightly lit gas station on the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a nighttime urban intersection with green and red traffic lights, vehicles moving and stopping, and streetlights illuminating the road. The scene includes a gas station on the right side, and the vehicle progresses through the intersection, entering a tunnel and exiting onto another road."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 23.19,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

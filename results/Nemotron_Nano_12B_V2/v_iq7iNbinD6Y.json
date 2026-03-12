@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_iq7iNbinD6Y.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A sunny day on a city street with a large black truck labeled 'SCOFFLAW ATLANTA, GA' driving forward, surrounded by parked cars and brick buildings.",
+                "scene_type": "city street during daylight",
+                "objects": [
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "black",
+                            "large",
+                            "white text 'SCOFFLAW ATLANTA, GA'",
+                            "red taillights"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "parked",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "brick",
+                            "commercial",
+                            "multi-story"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall",
+                            "metal poles",
+                            "hanging lights"
+                        ]
+                    },
+                    {
+                        "name": "vegetation",
+                        "attributes": [
+                            "dry grass",
+                            "green shrubs"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Truck begins moving forward"
+                    },
+                    {
+                        "timestamp": "00:01",
+                        "description": "Cars remain stationary or move slowly"
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "Truck continues driving past parked vehicles"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a sunny day on a city street with a large black truck labeled 'SCOFFLAW ATLANTA, GA' driving forward. The truck is surrounded by parked cars, including a white SUV and a black Jeep, while brick buildings line the road. Streetlights and dry grass are visible along the sidewalk, with a clear blue sky dotted with white clouds. The scene shows calm traffic with no visible pedestrians or accidents."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.71,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,75 @@
+{
+    "video_filename": "snuggling_blanket_bed2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "laughter",
+                    "playful movement"
+                ],
+                "summary": "Playful interaction with sounds of movement and laughter."
+            },
+            "visual": {
+                "summary": "Two individuals engage in a playful struggle on a bed in a dimly lit bedroom. One person jumps on the bed, interacts with the other, and sits down while holding a cup.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "metal frame",
+                            "striped blanket",
+                            "patterned sheets",
+                            "pillows"
+                        ]
+                    },
+                    {
+                        "name": "window",
+                        "attributes": [
+                            "curtains",
+                            "string lights"
+                        ]
+                    },
+                    {
+                        "name": "coffee maker",
+                        "attributes": [
+                            "on nightstand"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person lies on bed covered with a blanket."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Second person enters and playfully interacts with the first person."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "First person sits up and reacts to the interaction."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Second person sits on the bed and drinks from a cup."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a dimly lit bedroom, two individuals engage in a playful struggle on a bed with striped blankets and patterned sheets. One person jumps on the bed, interacts with the other, and sits down while holding a cup. The room features a window with curtains, string lights, a coffee maker on a nightstand, and a wooden chair."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.69,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

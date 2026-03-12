@@ -1,0 +1,39 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fridge_drink_water0",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person performing actions. The scene type 'kitchen' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects and actions are generally accurate. The person is wearing a green dress and red shoes, and is in a kitchen environment. The actions of preparing a drink, sitting, and drinking are depicted. However, the timestamp for closing the refrigerator door (00:35) seems to occur after the person is already seated and drinking, which might be slightly out of order or the action is not clearly visible at that specific time."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "Most major objects and actions are captured. The audio cues are relevant and add context. The summary provides a good overview. However, some finer details or the exact sequence of opening the refrigerator might be missed due to the video quality or framing."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "Timestamps are provided for actions, but they are quite broad (e.g., 00:00, 00:05, 00:15). The actions described are sequential, but the granularity could be finer to better pinpoint specific moments. The ordering of the refrigerator closing action seems questionable based on the timestamps."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields like 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and accurately summarizes the visual content. It includes key details about the person's attire, the environment, and the main actions. It would be useful for embedding-based retrieval, though it could potentially be more detailed about the specific items being handled or the nuances of the actions."
+    }
+  ],
+  "average_score": 4.166666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person performing actions. The scene type 'kitchen' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects and actions are generally accurate. The person is wearing a green dress and red shoes, and is in a kitchen environment. The actions of preparing a drink, sitting, and drinking are depicted. However, the timestamp for closing the refrigerator door (00:35) seems to occur after the person is already seated and drinking, which might be slightly out of order or the action is not clearly visible at that specific time.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"Most major objects and actions are captured. The audio cues are relevant and add context. The summary provides a good overview. However, some finer details or the exact sequence of opening the refrigerator might be missed due to the video quality or framing.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"Timestamps are provided for actions, but they are quite broad (e.g., 00:00, 00:05, 00:15). The actions described are sequential, but the granularity could be finer to better pinpoint specific moments. The ordering of the refrigerator closing action seems questionable based on the timestamps.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields like 'domain', 'modalities.audio', 'modalities.visual', and 'searchable_text'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and accurately summarizes the visual content. It includes key details about the person's attire, the environment, and the main actions. It would be useful for embedding-based retrieval, though it could potentially be more detailed about the specific items being handled or the nuances of the actions.\"\n    }\n  ]\n}\n```"
+}

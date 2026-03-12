@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_V8azl8uLewU.webm",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"string\"\n    },\n    \"visual\": {\n      \"summary\": \"A busy highway with multiple lanes and cars, a few pedestrians, and a clear sky.\",\n      \"scene_type\": \"Highway at daytime\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"color\", \"make\", \"model\", \"license plate\"]\n        },\n        {\n          \"name\": \"pedestrian\",\n          \"attributes\": [\"clothing\", \"direction\", \"action\"]\n        },\n        {\n          \"name\": \"sky\",\n          \"attributes\": [\"clear\", \"brightness\"]\n        }\n    ],\n    \"actions\": [\n      \"timestamp\": \"MM:SS\",\n      \"description\": \"Cars driving on a highway, pedestrians walking, and a clear sky.\"\n    ]\n  },\n  \"searchable_text\": \"A bustling highway scene with vehicles and pedestrians, under a bright sky.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 49.17,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "video_filename": "lying_on_floor0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues present"
+            },
+            "visual": {
+                "summary": "A person organizes a cluttered closet filled with clothes and shoes, eventually sitting on the floor to search further.",
+                "scene_type": "Bedroom closet",
+                "objects": [
+                    {
+                        "name": "Closet",
+                        "attributes": [
+                            "wooden frame",
+                            "metal shelving",
+                            "hanging rods",
+                            "cluttered with clothes/shoes"
+                        ]
+                    },
+                    {
+                        "name": "Dresser",
+                        "attributes": [
+                            "dark wood",
+                            "multiple drawers",
+                            "clothes piled on top"
+                        ]
+                    },
+                    {
+                        "name": "Door",
+                        "attributes": [
+                            "wooden",
+                            "silver knob"
+                        ]
+                    },
+                    {
+                        "name": "Clothing",
+                        "attributes": [
+                            "plaid shirt",
+                            "green shirt",
+                            "jeans",
+                            "shoes"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person opens closet door and steps inside"
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Bends down to examine lower shelves"
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Sits on floor to access items near closet base"
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Looks around closet while sitting"
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Remains seated, continuing search"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a gray shirt and blue jeans enters a cluttered bedroom closet filled with clothes and shoes. He bends down to examine items on lower shelves, then sits on the floor to search further. The closet has metal shelving and hanging rods, while a wooden dresser with clothes on top is visible to the right. The scene takes place in a dimly lit room with beige walls and carpeted flooring."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.46,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

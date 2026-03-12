@@ -1,0 +1,83 @@
+{
+    "video_filename": "fridge_drink_water3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening",
+                    "pouring liquid",
+                    "stove burner ignition"
+                ],
+                "summary": "Ambient kitchen sounds with possible interactions involving liquids and appliances"
+            },
+            "visual": {
+                "summary": "A person in a kitchen interacting with a refrigerator and a bottle, performing sequential actions involving opening, pouring, and drinking",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "magnets",
+                            "photos",
+                            "cluttered top"
+                        ]
+                    },
+                    {
+                        "name": "stove",
+                        "attributes": [
+                            "white",
+                            "burner",
+                            "pot"
+                        ]
+                    },
+                    {
+                        "name": "red chair",
+                        "attributes": [
+                            "wooden",
+                            "visible in foreground"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "white",
+                            "upper kitchen storage"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person opens refrigerator door"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Takes out a bottle from the fridge"
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Pours liquid from bottle into a glass"
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "Drinks from the glass"
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "Places the bottle back on the fridge"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a cluttered kitchen opens a white refrigerator adorned with magnets and photos, retrieves a bottle, pours its contents into a glass, drinks from it, and returns the bottle to the fridge. The scene includes a white stove with a pot, white cabinets, and a red wooden chair in the foreground."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.7,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

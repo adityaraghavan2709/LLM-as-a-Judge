@@ -1,0 +1,79 @@
+{
+    "video_filename": "v_ZFYnIZ6q53w.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car engines",
+                    "wind",
+                    "distant traffic noise"
+                ],
+                "summary": "Ambient traffic and environmental sounds"
+            },
+            "visual": {
+                "summary": "A red sedan moves forward on a residential street with parked cars, including a black SUV and white delivery truck, under a cloudy sky.",
+                "scene_type": "urban residential street",
+                "objects": [
+                    {
+                        "name": "red sedan",
+                        "attributes": [
+                            "visible license plate",
+                            "moving forward"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "parked",
+                            "left turn at 15:53:31"
+                        ]
+                    },
+                    {
+                        "name": "white delivery truck",
+                        "attributes": [
+                            "red logo",
+                            "stationary"
+                        ]
+                    },
+                    {
+                        "name": "brick buildings",
+                        "attributes": [
+                            "multi-story",
+                            "commercial storefronts"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "leafy",
+                            "line the street"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "15:53:28",
+                        "description": "Red sedan accelerates from stationary position"
+                    },
+                    {
+                        "timestamp": "15:53:31",
+                        "description": "Black SUV initiates left turn"
+                    },
+                    {
+                        "timestamp": "15:53:35",
+                        "description": "Red sedan passes black SUV"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "On September 21, 2024 at 15:53:28, a red sedan accelerates from a stationary position on a tree-lined urban residential street. The scene includes a black SUV making a left turn at 15:53:31 and a white delivery truck with a red logo parked nearby. The cloudy sky and parked cars create a typical suburban traffic scenario with visible license plates and commercial storefronts in the background."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 14.39,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

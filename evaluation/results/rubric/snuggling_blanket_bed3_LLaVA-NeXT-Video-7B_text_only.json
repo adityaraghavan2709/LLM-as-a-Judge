@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "snuggling_blanket_bed3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only appear once within 'modalities'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is decent but could be more descriptive. It mentions a 'red shirt' which is not present in the visual summary or objects, indicating a potential inconsistency or missing detail. It also lacks detail about the video game itself."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The audio summary and visual summary are identical, which is good. However, the searchable text mentions a 'red shirt' which is not described in the visual objects or attributes. The 'wooden' attribute for the couch is also not reflected in the visual summary or objects. The timestamps for actions are very close together (0:0:0 to 0:0:3), which might be too granular or indicate a very short clip."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While playing a video game and drinking a beverage are plausible activities, they are not inherently charades-related actions. The description of the man 'playing game' and 'drinking beverage' as attributes of the 'man' object is a bit unusual; these are typically actions. The 'couch' being described as 'wooden' is a plausible attribute, but 'comfortable' is subjective and less useful for annotation."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'searchable_text' field is duplicated at the top level and within the 'modalities' object. It should only appear once within 'modalities'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is decent but could be more descriptive. It mentions a 'red shirt' which is not present in the visual summary or objects, indicating a potential inconsistency or missing detail. It also lacks detail about the video game itself.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The audio summary and visual summary are identical, which is good. However, the searchable text mentions a 'red shirt' which is not described in the visual objects or attributes. The 'wooden' attribute for the couch is also not reflected in the visual summary or objects. The timestamps for actions are very close together (0:0:0 to 0:0:3), which might be too granular or indicate a very short clip.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While playing a video game and drinking a beverage are plausible activities, they are not inherently charades-related actions. The description of the man 'playing game' and 'drinking beverage' as attributes of the 'man' object is a bit unusual; these are typically actions. The 'couch' being described as 'wooden' is a plausible attribute, but 'comfortable' is subjective and less useful for annotation.\"\n    }\n  ]\n}\n```"
+}

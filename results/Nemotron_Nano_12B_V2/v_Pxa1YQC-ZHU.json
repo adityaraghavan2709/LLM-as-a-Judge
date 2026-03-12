@@ -1,0 +1,81 @@
+{
+    "video_filename": "v_Pxa1YQC-ZHU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine rumble",
+                    "wind noise",
+                    "distant traffic sounds"
+                ],
+                "summary": "Ambient highway sounds with no clear speech or distinct audio events."
+            },
+            "visual": {
+                "summary": "Nighttime highway scene with multiple vehicles, streetlights, and a stationary dashcam vehicle. Traffic flows in both directions with visible brake lights and passing cars.",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "headlights on",
+                            "brake lights active",
+                            "various models"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "bright illumination",
+                            "overhead positioning"
+                        ]
+                    },
+                    {
+                        "name": "road markings",
+                        "attributes": [
+                            "white lane dividers",
+                            "speed limit signs"
+                        ]
+                    },
+                    {
+                        "name": "dashcam vehicle",
+                        "attributes": [
+                            "mounted camera",
+                            "red taillights"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "02:55:59",
+                        "description": "Car with license plate 'BPT-P' accelerates past the dashcam vehicle."
+                    },
+                    {
+                        "timestamp": "02:56:07",
+                        "description": "Oncoming vehicle with bright headlights passes the dashcam."
+                    },
+                    {
+                        "timestamp": "02:56:15",
+                        "description": "Dashcam vehicle remains stationary as traffic continues."
+                    },
+                    {
+                        "timestamp": "02:56:23",
+                        "description": "Red brake lights activate on a car ahead of the dashcam."
+                    },
+                    {
+                        "timestamp": "02:56:31",
+                        "description": "A truck with illuminated taillights moves past the dashcam."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A nighttime dashcam recording captures a busy highway with multiple vehicles. The scene includes cars with headlights and brake lights, streetlights illuminating the road, and a stationary dashcam vehicle. Traffic flows in both directions, with some cars passing by and others slowing down. The timestamp indicates the footage was taken on December 3, 2023, at 2:55 AM, with coordinates N39\u00b046'30\" W104\u00b051'24\" and a speed of 69.5 mph initially, decreasing to 0 mph as the dashcam vehicle stops."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 9.86,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

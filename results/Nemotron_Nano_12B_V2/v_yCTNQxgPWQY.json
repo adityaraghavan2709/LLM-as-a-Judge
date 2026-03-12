@@ -1,0 +1,80 @@
+{
+    "video_filename": "v_yCTNQxgPWQY.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audible sounds detected in the video."
+            },
+            "visual": {
+                "summary": "A gas station parking lot with vehicles moving in and out, surrounded by trees and a clear sky. A flower bed with colorful blooms is visible near the entrance.",
+                "scene_type": "gas station parking lot",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "black SUV",
+                            "gray sedan",
+                            "silver sedan",
+                            "red SUV",
+                            "blue sedan"
+                        ]
+                    },
+                    {
+                        "name": "gas pumps",
+                        "attributes": [
+                            "tall",
+                            "black",
+                            "metallic"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "leafy"
+                        ]
+                    },
+                    {
+                        "name": "flower bed",
+                        "attributes": [
+                            "colorful",
+                            "flowering"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "03:58:40",
+                        "description": "A black SUV enters the parking lot from the left."
+                    },
+                    {
+                        "timestamp": "03:58:45",
+                        "description": "A gray sedan exits the parking lot toward the right."
+                    },
+                    {
+                        "timestamp": "03:58:50",
+                        "description": "A silver sedan parks near the gas pumps."
+                    },
+                    {
+                        "timestamp": "03:59:00",
+                        "description": "A red SUV drives past the flower bed."
+                    },
+                    {
+                        "timestamp": "03:59:10",
+                        "description": "A blue sedan enters the parking lot from the far left."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A gas station parking lot captured by a dashcam on August 5, 2025, at 3:58 PM. Vehicles, including a black SUV, gray sedan, silver sedan, red SUV, and blue sedan, are seen entering, exiting, and parking. The scene includes gas pumps, a flower bed with colorful blooms, and trees in the background under a clear sky."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 9.4,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,91 @@
+{
+    "video_filename": "snuggling_blanket_bed6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "phone notification",
+                    "cup clinking"
+                ],
+                "summary": "No discernible audio cues"
+            },
+            "visual": {
+                "summary": "A person sits on a bed in a cluttered bedroom, interacting with a phone and a cup.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "blue headboard",
+                            "white sheets",
+                            "pillows"
+                        ]
+                    },
+                    {
+                        "name": "mirror",
+                        "attributes": [
+                            "rectangular",
+                            "wall-mounted"
+                        ]
+                    },
+                    {
+                        "name": "lamp",
+                        "attributes": [
+                            "bedside",
+                            "beige shade"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "black",
+                            "held in hand"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white",
+                            "held and set down"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person sits up on the bed"
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person picks up a phone"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person looks at the phone"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person picks up a cup"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person drinks from the cup"
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person sets the cup down"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a bedroom sits on a bed with a blue headboard and white sheets. They pick up a black phone, look at it, then grab a white cup, drink from it, and place it back down. The room has a mirror, a bedside lamp, and scattered pillows."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.57,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

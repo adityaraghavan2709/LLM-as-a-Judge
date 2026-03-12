@@ -1,0 +1,98 @@
+{
+    "video_filename": "sitting_couch_watch_tv3.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio provided."
+            },
+            "visual": {
+                "summary": "A young man in a grey t-shirt stands by a cluttered coffee table, picks up a book, sits on the couch, and covers himself with a blanket.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "fabric"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "dark wood",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white cover"
+                        ]
+                    },
+                    {
+                        "name": "blanket",
+                        "attributes": [
+                            "Snoopy pattern",
+                            "colorful"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "open",
+                            "screen on"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "tall",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "bottles",
+                        "attributes": [
+                            "plastic",
+                            "various colors"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands by a coffee table looking down at items on it."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man picks up a book from the table."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man sits down on the beige couch."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man grabs a colorful blanket from the couch."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The man lies back on the couch, pulling the blanket over himself."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A young man in a grey t-shirt is in a cluttered living room. He stands by a coffee table covered in various items like bottles and boxes. He picks up a book, then sits down on a beige couch. He grabs a colorful blanket with a Snoopy design and pulls it over himself as he lies back on the couch, appearing to relax or prepare to read."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.2,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

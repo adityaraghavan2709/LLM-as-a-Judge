@@ -1,0 +1,49 @@
+{
+    "video_filename": "fixing_light8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "Two women in a room, one holding a baby, the other drinking water, having a conversation."
+            },
+            "visual": {
+                "summary": "Two women in a room, one holding a baby, the other drinking water, having a conversation.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "holding baby",
+                            "drinking water"
+                        ]
+                    },
+                    {
+                        "name": "baby",
+                        "attributes": [
+                            "being held"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Woman holding baby, drinking water"
+                    }
+                ]
+            },
+            "searchable_text": "Two women in a room, one holding a baby, the other drinking water, having a conversation."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 408.2,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.12
+    }
+}

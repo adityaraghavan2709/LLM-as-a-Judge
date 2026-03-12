@@ -1,0 +1,87 @@
+{
+    "video_filename": "v_o8-RoZp4nEc.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A busy street scene with multiple vehicles and pedestrians, including a large crane in the background.",
+                "scene_type": "City street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: white",
+                            "make: Toyota",
+                            "model: Camry"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: black",
+                            "make: Ford",
+                            "model: F-150"
+                        ]
+                    },
+                    {
+                        "name": "crane",
+                        "attributes": [
+                            "color: yellow",
+                            "type: construction"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing: casual"
+                        ]
+                    },
+                    {
+                        "name": "building",
+                        "attributes": [
+                            "color: gray",
+                            "type: commercial"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00",
+                        "description": "A white Toyota Camry is driving down the street."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A black Ford F-150 truck is parked on the side of the road."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A large yellow crane is in the background."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A pedestrian is walking on the sidewalk."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A gray commercial building is in the background."
+                    }
+                ]
+            },
+            "searchable_text": "A bustling city street scene with vehicles and pedestrians, including a large crane in the background."
+        },
+        "searchable_text": "A busy city street with multiple vehicles and pedestrians, including a large crane in the background."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 49.02,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.72
+    }
+}

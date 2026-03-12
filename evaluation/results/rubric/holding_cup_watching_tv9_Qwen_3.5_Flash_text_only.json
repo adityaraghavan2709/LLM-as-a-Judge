@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "holding_cup_watching_tv9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, covering the main actions and objects. It includes details not explicitly in the visual summary but present in the objects and actions lists, enhancing its utility for retrieval. It could be slightly improved by explicitly mentioning the 'red shirt' and 'bearded' attributes from the objects list."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. The actions describe the sequence of events mentioned in the summary. The searchable text incorporates details from the objects list. However, the searchable text mentions 'clothes hanging on the wall' which is not explicitly listed in the objects, and the visual summary mentions 'wipes a dresser with a towel' which is present in actions but not explicitly in the visual summary itself."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "Given the 'indoor_charades' domain, the described scene, objects (man, glass, towel, dresser, TV, computer, chair, lamp, water bottle), and actions (sitting, drinking, wiping, placing) are highly plausible and specific. The actions are typical of charades or everyday activities that could be mimed."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, covering the main actions and objects. It includes details not explicitly in the visual summary but present in the objects and actions lists, enhancing its utility for retrieval. It could be slightly improved by explicitly mentioning the 'red shirt' and 'bearded' attributes from the objects list.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. The actions describe the sequence of events mentioned in the summary. The searchable text incorporates details from the objects list. However, the searchable text mentions 'clothes hanging on the wall' which is not explicitly listed in the objects, and the visual summary mentions 'wipes a dresser with a towel' which is present in actions but not explicitly in the visual summary itself.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"Given the 'indoor_charades' domain, the described scene, objects (man, glass, towel, dresser, TV, computer, chair, lamp, water bottle), and actions (sitting, drinking, wiping, placing) are highly plausible and specific. The actions are typical of charades or everyday activities that could be mimed.\"\n    }\n  ]\n}\n```"
+}

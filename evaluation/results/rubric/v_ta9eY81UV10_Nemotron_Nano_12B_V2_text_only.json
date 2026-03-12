@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_ta9eY81UV10",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant, but the 'actions' array is truncated at the end, making the JSON invalid. All required fields are present."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is good, combining the summary, scene type, and object descriptions. However, it could be enhanced by incorporating more details from the actions, especially the specific maneuvers and interactions with other vehicles."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain, scene type, objects, and actions are generally consistent. The audio summary aligns with the visual description. The actions describe plausible events for a motorcyclist on a highway. However, the repeated actions (e.g., 'Approaches a curve with a black sedan in the adjacent lane' followed by 'Maintains steady speed through a straight stretch of road') suggest a lack of fine-grained temporal distinction or a potential issue with the generation process, slightly impacting consistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (motorcycle, cars, road, vegetation, sky, signs) and actions (accelerating, overtaking, navigating curves, passing) are highly plausible for an 'outdoor_dashcam' domain, specifically a motorcycle dashcam on a highway. The details provided for the motorcycle and cars are specific and realistic."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant, but the 'actions' array is truncated at the end, making the JSON invalid. All required fields are present.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is good, combining the summary, scene type, and object descriptions. However, it could be enhanced by incorporating more details from the actions, especially the specific maneuvers and interactions with other vehicles.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain, scene type, objects, and actions are generally consistent. The audio summary aligns with the visual description. The actions describe plausible events for a motorcyclist on a highway. However, the repeated actions (e.g., 'Approaches a curve with a black sedan in the adjacent lane' followed by 'Maintains steady speed through a straight stretch of road') suggest a lack of fine-grained temporal distinction or a potential issue with the generation process, slightly impacting consistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (motorcycle, cars, road, vegetation, sky, signs) and actions (accelerating, overtaking, navigating curves, passing) are highly plausible for an 'outdoor_dashcam' domain, specifically a motorcycle dashcam on a highway. The details provided for the motorcycle and cars are specific and realistic.\"\n    }\n  ]\n}\n```"
+}

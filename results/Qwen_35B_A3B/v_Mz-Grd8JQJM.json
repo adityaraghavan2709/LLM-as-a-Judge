@@ -1,0 +1,100 @@
+{
+    "video_filename": "v_Mz-Grd8JQJM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "road noise",
+                    "wind noise",
+                    "engine hum"
+                ],
+                "summary": "Ambient sounds of driving on a highway, likely including wind and tire noise, with no distinct speech or specific events audible."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a white hatchback losing control on a highway, spinning across multiple lanes, and coming to a stop with front-end damage, followed by the ego vehicle passing the scene where occupants are standing.",
+                "scene_type": "Highway on an overcast day",
+                "objects": [
+                    {
+                        "name": "white hatchback",
+                        "attributes": [
+                            "damaged",
+                            "spinning",
+                            "stationary"
+                        ]
+                    },
+                    {
+                        "name": "sound barrier wall",
+                        "attributes": [
+                            "grey",
+                            "metal",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "tall",
+                            "metal poles"
+                        ]
+                    },
+                    {
+                        "name": "debris",
+                        "attributes": [
+                            "white bumper",
+                            "scattered on shoulder"
+                        ]
+                    },
+                    {
+                        "name": "people",
+                        "attributes": [
+                            "standing near car",
+                            "exiting vehicle"
+                        ]
+                    },
+                    {
+                        "name": "ego vehicle",
+                        "attributes": [
+                            "white hood",
+                            "driving"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle is driving straight on a multi-lane highway under an overcast sky."
+                    },
+                    {
+                        "timestamp": "00:27",
+                        "description": "A white car is seen crossing the lanes from right to left, appearing to lose control."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The white car spins out across the lanes, sliding sideways."
+                    },
+                    {
+                        "timestamp": "00:39",
+                        "description": "The white car comes to a rest in the middle of the road with visible front-end damage."
+                    },
+                    {
+                        "timestamp": "00:41",
+                        "description": "Several people are seen standing outside the white car near the driver's side door."
+                    },
+                    {
+                        "timestamp": "00:46",
+                        "description": "The ego vehicle slows down and continues driving past the stationary white car and the people."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video taken from a vehicle driving on a highway on a cloudy day. The footage shows normal driving initially until a white hatchback car enters the frame from the right, crossing lanes and losing control. The white car spins out across the highway lanes, sliding on the asphalt. It eventually comes to a stop facing somewhat perpendicular to the traffic flow, with visible damage to its front end. Debris, including a white bumper, is scattered on the left shoulder near a sound barrier wall. Several people are seen standing around the crashed vehicle. The ego vehicle slows down and carefully drives past the accident scene."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.9,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

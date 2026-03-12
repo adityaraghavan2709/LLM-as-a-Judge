@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "open_lp_work_lp6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides good context, including details about clothing and the environment. It effectively summarizes the visual and audio elements, making it suitable for retrieval. It could be slightly improved by incorporating the specific audio cues more directly."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary matches the actions and objects described visually. The searchable text accurately reflects the visual summary, objects, and actions. The domain 'indoor_charades' is plausible given the described scene and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The actions of typing, eating an apple, and the presence of a laptop and apple are plausible for a charades game played indoors. The scene details are specific and not overly generic."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides good context, including details about clothing and the environment. It effectively summarizes the visual and audio elements, making it suitable for retrieval. It could be slightly improved by incorporating the specific audio cues more directly.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary matches the actions and objects described visually. The searchable text accurately reflects the visual summary, objects, and actions. The domain 'indoor_charades' is plausible given the described scene and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The actions of typing, eating an apple, and the presence of a laptop and apple are plausible for a charades game played indoors. The scene details are specific and not overly generic.\"\n    }\n  ]\n}\n```"
+}

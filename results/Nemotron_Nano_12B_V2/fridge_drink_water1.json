@@ -1,0 +1,89 @@
+{
+    "video_filename": "fridge_drink_water1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "fridge door opening",
+                    "glass clinking",
+                    "ambient kitchen sounds"
+                ],
+                "summary": "A person interacts with a refrigerator and drinks from a glass."
+            },
+            "visual": {
+                "summary": "A person in a kitchen opens a refrigerator, retrieves a glass, drinks from it, and returns it to the fridge.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "magnets",
+                            "calendar"
+                        ]
+                    },
+                    {
+                        "name": "microwave",
+                        "attributes": [
+                            "black",
+                            "on counter"
+                        ]
+                    },
+                    {
+                        "name": "sink",
+                        "attributes": [
+                            "stainless steel",
+                            "dish soap",
+                            "sponge"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "beige",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "clear",
+                            "held in hand"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person takes a glass from the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Person drinks from the glass."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Person places the glass back into the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "Person closes the refrigerator door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a kitchen with beige cabinets and a white refrigerator, a person opens the fridge, takes a glass, drinks from it, and returns it to the fridge. The scene includes a microwave, sink, and various kitchen items."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.22,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,106 @@
+{
+    "video_filename": "v_V8azl8uLewU.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues or speech present in the video."
+            },
+            "visual": {
+                "summary": "A highway scene with multiple lanes of traffic, a grassy area adjacent to the road, and people interacting near a silver car parked off-road.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "sedan",
+                            "SUV",
+                            "various colors"
+                        ]
+                    },
+                    {
+                        "name": "traffic signs",
+                        "attributes": [
+                            "orange diamond-shaped",
+                            "yellow warning"
+                        ]
+                    },
+                    {
+                        "name": "grassy area",
+                        "attributes": [
+                            "lawn",
+                            "trees",
+                            "Welcome Home sign"
+                        ]
+                    },
+                    {
+                        "name": "people",
+                        "attributes": [
+                            "adults",
+                            "children",
+                            "casual clothing"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "tall towers",
+                            "overhead cables"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "13:39",
+                        "description": "A silver sedan pulls over onto the grassy area."
+                    },
+                    {
+                        "timestamp": "13:43",
+                        "description": "A person exits the silver car and walks toward the grassy area."
+                    },
+                    {
+                        "timestamp": "13:46",
+                        "description": "A child in an orange shirt runs across the grassy area."
+                    },
+                    {
+                        "timestamp": "13:53",
+                        "description": "A person in a gray shirt and khaki pants walks along the roadside."
+                    },
+                    {
+                        "timestamp": "14:00",
+                        "description": "A silver SUV passes by the grassy area."
+                    },
+                    {
+                        "timestamp": "14:03",
+                        "description": "A red car drives past the grassy area."
+                    },
+                    {
+                        "timestamp": "14:06",
+                        "description": "A white van passes by the grassy area."
+                    },
+                    {
+                        "timestamp": "14:10",
+                        "description": "A black SUV drives past the grassy area."
+                    },
+                    {
+                        "timestamp": "14:13",
+                        "description": "A person in a red shirt walks near the grassy area."
+                    },
+                    {
+                        "timestamp": "14:16",
+                        "description": "A person in a black shirt walks near the grassy area."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video captures a busy highway with multiple lanes of traffic, including sedans, SUVs, and trucks. Adjacent to the road is a grassy area where a silver car is parked off-road. People, including adults and children, are seen exiting the car, walking, and running across the grass. A 'Welcome Home' sign is visible near the parked car. The scene is set under a partly cloudy sky with power lines and traffic signs visible in the background."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 30.15,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "holding_cup_watching_tv8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main events and characters. It could be slightly improved by incorporating more specific details from the visual summary and actions, such as the 'patterned dress' and the 'living area' context."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. However, there's a minor inconsistency: the visual summary mentions a 'patterned dress' while the searchable text mentions a 'patterned nightgown'. The actions also describe a 'patterned sofa' which is not explicitly listed as an object, though it's implied by the woman sitting on it."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The actions described (woman interacting with a pillow, man pouring water) are plausible for charades. The objects and scene details are specific enough. The scene type 'living room / bedroom' is appropriate. The only slight oddity is the woman sitting on a small wooden table, which might be a bit unusual but not impossible for charades."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main events and characters. It could be slightly improved by incorporating more specific details from the visual summary and actions, such as the 'patterned dress' and the 'living area' context.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. However, there's a minor inconsistency: the visual summary mentions a 'patterned dress' while the searchable text mentions a 'patterned nightgown'. The actions also describe a 'patterned sofa' which is not explicitly listed as an object, though it's implied by the woman sitting on it.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The actions described (woman interacting with a pillow, man pouring water) are plausible for charades. The objects and scene details are specific enough. The scene type 'living room / bedroom' is appropriate. The only slight oddity is the woman sitting on a small wooden table, which might be a bit unusual but not impossible for charades.\"\n    }\n  ]\n}\n```"
+}

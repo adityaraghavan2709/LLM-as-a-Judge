@@ -1,0 +1,78 @@
+{
+    "video_filename": "v_jF4l9OtrqgY.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A rainy highway scene with a car driving on the right side of the road, a truck on the left side, and a red car in the middle. The car is passing a construction zone with orange cones.",
+                "scene_type": "Highway at night",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: blue",
+                            "make: Toyota",
+                            "model: Camry",
+                            "year: 2015",
+                            "license_plate: None",
+                            "speed: 60",
+                            "lane: Right"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: white",
+                            "make: Ford",
+                            "model: F-150",
+                            "year: 2010",
+                            "license_plate: None",
+                            "speed: 50",
+                            "lane: Left"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "color: red",
+                            "make: Honda",
+                            "model: Civic",
+                            "year: 2012",
+                            "license_plate: None",
+                            "speed: 50",
+                            "lane: Middle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car driving on the right side of the road"
+                    },
+                    {
+                        "timestamp": "000:0:0",
+                        "description": "A truck on the left side of the road"
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A red car in the middle of the road"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A rainy highway scene with a blue Toyota Camry driving on the right side of the road, a white Ford F-150 on the left side, and a red Honda Civic in the middle. The car is passing a construction zone with orange cones."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 48.13,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.72
+    }
+}

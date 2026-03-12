@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair3",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON is mostly compliant. However, the 'actions' array is missing a closing bracket ']'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a good start, but it's quite generic. It could be more descriptive by including details about the woman's posture, the type of book, or the overall ambiance of the kitchen to improve retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are consistent. The objects listed (woman, book, table, stove, oven) are plausible for a kitchen scene. The action described (woman sitting and reading) aligns with the objects and summaries. However, the audio cue 'list of environmental sounds' is vague and doesn't add specific information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain is 'indoor_charades'. While reading a book in a kitchen is a plausible indoor activity, it's not particularly indicative of charades. However, the described scene itself (woman reading in a kitchen with specific objects) is highly plausible and detailed for an indoor setting."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON is mostly compliant. However, the 'actions' array is missing a closing bracket ']'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a good start, but it's quite generic. It could be more descriptive by including details about the woman's posture, the type of book, or the overall ambiance of the kitchen to improve retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are consistent. The objects listed (woman, book, table, stove, oven) are plausible for a kitchen scene. The action described (woman sitting and reading) aligns with the objects and summaries. However, the audio cue 'list of environmental sounds' is vague and doesn't add specific information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is 'indoor_charades'. While reading a book in a kitchen is a plausible indoor activity, it's not particularly indicative of charades. However, the described scene itself (woman reading in a kitchen with specific objects) is highly plausible and detailed for an indoor setting.\"\n    }\n  ]\n}\n```"
+}

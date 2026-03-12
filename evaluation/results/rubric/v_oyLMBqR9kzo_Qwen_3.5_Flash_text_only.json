@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_oyLMBqR9kzo",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval. It could be slightly improved by including more specific details from the objects and actions, such as the construction vehicles or the specific highway signs mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The different fields are largely consistent. The audio summary aligns with the visual description of driving on a highway. The objects and actions described in the visual section are reflected in the searchable_text. The scene_type 'highway with construction' is well-supported by the objects and actions. Minor inconsistencies include the searchable_text mentioning 'piles of dirt' which isn't explicitly listed as an object, and the highway signs mentioned in the searchable_text ('Manistee St, I-96, I-275, and State Police Exit 14') are more detailed than what's explicitly listed in the 'green highway sign' object or the actions, suggesting some information might be inferred or from a different part of the video not fully detailed in the objects/actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway, construction zone, overpasses, various vehicles, highway signs, radio tower) are highly plausible for an 'outdoor_dashcam' domain. The details provided, such as specific exit numbers and street names on signs, and the types of construction vehicles, add specificity and realism."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing key visual elements and actions. It effectively captures the essence of the dashcam footage for retrieval. It could be slightly improved by including more specific details from the objects and actions, such as the construction vehicles or the specific highway signs mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The different fields are largely consistent. The audio summary aligns with the visual description of driving on a highway. The objects and actions described in the visual section are reflected in the searchable_text. The scene_type 'highway with construction' is well-supported by the objects and actions. Minor inconsistencies include the searchable_text mentioning 'piles of dirt' which isn't explicitly listed as an object, and the highway signs mentioned in the searchable_text ('Manistee St, I-96, I-275, and State Police Exit 14') are more detailed than what's explicitly listed in the 'green highway sign' object or the actions, suggesting some information might be inferred or from a different part of the video not fully detailed in the objects/actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway, construction zone, overpasses, various vehicles, highway signs, radio tower) are highly plausible for an 'outdoor_dashcam' domain. The details provided, such as specific exit numbers and street names on signs, and the types of construction vehicles, add specificity and realism.\"\n    }\n  ]\n}\n```"
+}

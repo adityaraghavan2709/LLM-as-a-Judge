@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the required JSON schema, including all specified top-level keys and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately summarizes the content. It could be slightly improved by including more specific details about the household items used as props, if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, and searchable text are consistent. The objects and actions described are also generally consistent with the scenario. However, the 'man' object has 'holding a bottle' as an attribute, but the actions list 'holds a bottle', 'holds a cup', 'holds a spray bottle', and 'holds a remote control' separately, which is slightly redundant. Also, the timestamps for the last two actions are identical ('0:0:999'), which is an inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The scene type 'Living room' is plausible. The actions of playing charades and using household items as props are highly specific and fitting for the domain. The description of the man being 'shirtless' and in 'underwear' adds a specific, albeit unusual, detail that is plausible within a casual charades game context."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the required JSON schema, including all specified top-level keys and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately summarizes the content. It could be slightly improved by including more specific details about the household items used as props, if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, and searchable text are consistent. The objects and actions described are also generally consistent with the scenario. However, the 'man' object has 'holding a bottle' as an attribute, but the actions list 'holds a bottle', 'holds a cup', 'holds a spray bottle', and 'holds a remote control' separately, which is slightly redundant. Also, the timestamps for the last two actions are identical ('0:0:999'), which is an inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The scene type 'Living room' is plausible. The actions of playing charades and using household items as props are highly specific and fitting for the domain. The description of the man being 'shirtless' and in 'underwear' adds a specific, albeit unusual, detail that is plausible within a casual charades game context.\"\n    }\n  ]\n}\n```"
+}

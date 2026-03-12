@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_Pxa1YQC-ZHU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very basic and simply repeats the summary. It lacks descriptive detail that would be useful for embedding-based retrieval. It could include more specific details about the scene, objects, or potential events."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is consistent with the scene type 'Highway at night' and the described objects and actions. The audio summary and visual summary are identical, and the searchable text also aligns. The timestamp format in the second action is slightly inconsistent ('000:0:10' vs '000:00:00'), but this is a minor formatting issue."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described elements (highway at night, cars, car horns, engine revving) are highly plausible for an 'outdoor_dashcam' domain. The objects are described with basic attributes, and the actions are relevant. However, more specific details about the car's behavior or the environment could enhance plausibility further."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very basic and simply repeats the summary. It lacks descriptive detail that would be useful for embedding-based retrieval. It could include more specific details about the scene, objects, or potential events.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is consistent with the scene type 'Highway at night' and the described objects and actions. The audio summary and visual summary are identical, and the searchable text also aligns. The timestamp format in the second action is slightly inconsistent ('000:0:10' vs '000:00:00'), but this is a minor formatting issue.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described elements (highway at night, cars, car horns, engine revving) are highly plausible for an 'outdoor_dashcam' domain. The objects are described with basic attributes, and the actions are relevant. However, more specific details about the car's behavior or the environment could enhance plausibility further.\"\n    }\n  ]\n}\n```"
+}

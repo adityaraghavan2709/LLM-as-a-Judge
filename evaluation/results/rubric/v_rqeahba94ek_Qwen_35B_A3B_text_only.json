@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_rqeahba94ek",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and effectively summarizes the visual and action elements. It provides rich detail that would be highly beneficial for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene type, objects, and actions described. The searchable_text accurately reflects the visual summary, objects, and actions, and the actions are chronologically ordered and logically sequenced."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (dashcam, night drive, city streets, intersections, traffic lights, specific car models like Chevrolet Impala, overpass, driver exiting, person on the road) are highly plausible and specific for an 'outdoor_dashcam' domain. The details are not generic and contribute to a realistic scenario."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and effectively summarizes the visual and action elements. It provides rich detail that would be highly beneficial for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns with the scene type, objects, and actions described. The searchable_text accurately reflects the visual summary, objects, and actions, and the actions are chronologically ordered and logically sequenced.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (dashcam, night drive, city streets, intersections, traffic lights, specific car models like Chevrolet Impala, overpass, driver exiting, person on the road) are highly plausible and specific for an 'outdoor_dashcam' domain. The details are not generic and contribute to a realistic scenario.\"\n    }\n  ]\n}\n```"
+}

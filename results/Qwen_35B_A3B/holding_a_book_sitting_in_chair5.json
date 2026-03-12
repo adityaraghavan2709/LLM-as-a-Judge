@@ -1,0 +1,107 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man sits in a living room armchair, initially holding a blue book, then picks up and manipulates a beige cloth or bag.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "wearing dark shirt",
+                            "wearing jeans"
+                        ]
+                    },
+                    {
+                        "name": "armchair",
+                        "attributes": [
+                            "dark brown",
+                            "patterned"
+                        ]
+                    },
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "dark brown",
+                            "patterned",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "blue book",
+                        "attributes": [
+                            "held by man"
+                        ]
+                    },
+                    {
+                        "name": "beige cloth",
+                        "attributes": [
+                            "fabric",
+                            "bag-like"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "wooden",
+                            "glass doors",
+                            "displaying items"
+                        ]
+                    },
+                    {
+                        "name": "toys",
+                        "attributes": [
+                            "red car",
+                            "yellow toy"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man sitting in armchair holding a blue book."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Man picks up a beige cloth or bag."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "Man holds the cloth up in the air."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Man holds the cloth up again."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Man reaches towards the sofa."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Man holds the cloth again."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Man folds or manipulates the cloth on his lap."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man sitting in a living room armchair holding a blue book, then picking up and folding a beige cloth or bag while sitting next to a sofa."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.72,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

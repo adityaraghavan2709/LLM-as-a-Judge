@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "sitting_couch_watch_tv0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'actions' array is truncated, missing the closing bracket and the 'searchable_text' field is entirely absent. This prevents a perfect score."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing from the output. Therefore, it cannot be evaluated for quality."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The visual summary and objects are generally consistent. However, the actions described are extremely repetitive (eating and drinking every 5 seconds for over 4 minutes) and lack detail about the other man or the TV content, which is mentioned in the audio cues and visual summary. The domain 'indoor_charades' is also not reflected in the described actions, which are mundane activities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 1,
+      "reasoning": "The domain is specified as 'indoor_charades', but the described actions (eating, drinking, watching TV, looking at a phone) have no relation to charades. The actions are also highly repetitive and lack any element of performance or guessing, which are core to charades. The scene itself (cluttered living room) is plausible for indoor activities, but not specifically for charades."
+    }
+  ],
+  "average_score": 2.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'actions' array is truncated, missing the closing bracket and the 'searchable_text' field is entirely absent. This prevents a perfect score.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing from the output. Therefore, it cannot be evaluated for quality.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary and objects are generally consistent. However, the actions described are extremely repetitive (eating and drinking every 5 seconds for over 4 minutes) and lack detail about the other man or the TV content, which is mentioned in the audio cues and visual summary. The domain 'indoor_charades' is also not reflected in the described actions, which are mundane activities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 1,\n      \"reasoning\": \"The domain is specified as 'indoor_charades', but the described actions (eating, drinking, watching TV, looking at a phone) have no relation to charades. The actions are also highly repetitive and lack any element of performance or guessing, which are core to charades. The scene itself (cluttered living room) is plausible for indoor activities, but not specifically for charades.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,123 @@
+{
+    "video_filename": "fridge_drink_water5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A person wearing a green dress and pink shoes is in a kitchen, appearing to cook at the stove before opening the refrigerator and walking back towards the camera.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing green dress",
+                            "black leggings",
+                            "pink shoes"
+                        ]
+                    },
+                    {
+                        "name": "kitchen cabinets",
+                        "attributes": [
+                            "wooden",
+                            "brown"
+                        ]
+                    },
+                    {
+                        "name": "oven",
+                        "attributes": [
+                            "black",
+                            "stainless steel"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "two-door"
+                        ]
+                    },
+                    {
+                        "name": "trash can",
+                        "attributes": [
+                            "white",
+                            "plastic"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "brown",
+                            "closed"
+                        ]
+                    },
+                    {
+                        "name": "counter",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "pan",
+                        "attributes": [
+                            "black"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The video starts with a close-up of a person's arm and green clothing, likely adjusting the camera."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "The person stands in the kitchen, facing the counter and stove area."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person is standing at the stove, appearing to stir or interact with a pan on the burner."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The person continues to interact with the pan on the stove."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The person turns away from the stove and walks towards the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The person looks inside the open refrigerator."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person stands by the open refrigerator."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The person walks away from the refrigerator towards the camera."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "The video ends with a close-up of the person's clothing as they approach the camera."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person in a green dress and pink shoes is in a kitchen. They start by adjusting the camera, then stand at the stove interacting with a pan. Afterward, they walk over to the white refrigerator, open the door, look inside, and then walk back towards the camera."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.46,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

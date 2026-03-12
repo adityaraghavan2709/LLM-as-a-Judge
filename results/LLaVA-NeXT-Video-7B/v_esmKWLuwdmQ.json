@@ -1,0 +1,70 @@
+{
+    "video_filename": "v_esmKWLuwdmQ.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car horns",
+                    "engine revving",
+                    "tire noise"
+                ],
+                "summary": "A busy street with multiple vehicles and pedestrians."
+            },
+            "visual": {
+                "summary": "A street scene with cars, pedestrians, and palm trees.",
+                "scene_type": "City street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color",
+                            "make",
+                            "model"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing",
+                            "direction"
+                        ]
+                    },
+                    {
+                        "name": "palm tree",
+                        "attributes": [
+                            "height",
+                            "trunk"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car turning left onto the street."
+                    },
+                    {
+                        "timestamp": "000:0:10",
+                        "description": "A car driving down the street."
+                    },
+                    {
+                        "timestamp": "000:0:20",
+                        "description": "Pedestrians crossing the street."
+                    },
+                    {
+                        "timestamp": "000:0:30",
+                        "description": "A car turning right onto the street."
+                    }
+                ]
+            },
+            "searchable_text": "A bustling city street with various vehicles and pedestrians."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 38.72,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

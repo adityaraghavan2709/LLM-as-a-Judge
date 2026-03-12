@@ -1,0 +1,79 @@
+{
+    "video_filename": "sitting_couch_watch_tv0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "TV audio",
+                    "ambient chatter",
+                    "laptop fan noise"
+                ],
+                "summary": "No clear audio dialogue, but background sounds of TV and ambient room noise are present."
+            },
+            "visual": {
+                "summary": "Two individuals in a cluttered living room. One person drinks from a cup while the other uses a phone. A TV displays a program, and a bookshelf filled with books is visible.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "beige",
+                            "L-shaped"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "dark wood",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "on",
+                            "displaying program"
+                        ]
+                    },
+                    {
+                        "name": "bookshelf",
+                        "attributes": [
+                            "dark wood",
+                            "filled with books"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "on",
+                            "white screen"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person on left holds phone while seated on couch"
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Person on right lifts cup to mouth for drinking"
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Person on right places cup back on table"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Two people in a cluttered living room. One sits on a beige L-shaped couch holding a phone, while the other drinks from a cup at a dark wooden coffee table. A TV displays a program, and a bookshelf filled with books is visible in the background. The room contains a laptop on a desk and various items scattered across the table."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.82,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

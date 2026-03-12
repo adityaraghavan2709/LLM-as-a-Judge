@@ -1,0 +1,25 @@
+{
+    "video_filename": "v_O_qGg1yWV7A.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video captures a busy highway with multiple vehicles, including cars and trucks, and a few pedestrians. The weather appears to be cloudy, and the lighting is bright, suggesting it might be daytime. The traffic is heavy, with cars and trucks moving in both directions, and pedestrians crossing the road. The audio includes the sounds of engines, tires, and occasional honking."
+            },
+            "visual": {
+                "summary": "The video shows a busy highway with multiple vehicles, including cars and trucks, and a few pedestrians. The weather appears to be cloudy, and the lighting is bright, suggesting it might be daytime. The traffic is heavy, with cars and trucks moving in both directions, and pedestrians crossing the road. The video captures the movement of vehicles and pedestrians, with a focus on the interaction between the road and the surrounding environment."
+            },
+            "searchable_text": "A busy highway with heavy traffic, including cars and trucks, and pedestrians, on a cloudy day with bright lighting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 21.91,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

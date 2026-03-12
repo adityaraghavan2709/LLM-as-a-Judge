@@ -1,0 +1,130 @@
+{
+    "video_filename": "v_VqMgWH2QpiM.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving on a commercial road, including engine noise and wind."
+            },
+            "visual": {
+                "summary": "Dashcam footage of a vehicle driving down a commercial street on a cloudy day, passing an intersection and slowing down behind a black pickup truck.",
+                "scene_type": "commercial street / road",
+                "objects": [
+                    {
+                        "name": "black pickup truck",
+                        "attributes": [
+                            "Ram 1500",
+                            "moving",
+                            "ahead"
+                        ]
+                    },
+                    {
+                        "name": "white minivan",
+                        "attributes": [
+                            "Honda Odyssey",
+                            "left lane",
+                            "turning"
+                        ]
+                    },
+                    {
+                        "name": "CVS Pharmacy",
+                        "attributes": [
+                            "building",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "Jack in the Box",
+                        "attributes": [
+                            "restaurant",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "KFC",
+                        "attributes": [
+                            "restaurant",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "Walgreens",
+                        "attributes": [
+                            "pharmacy",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "Chevron gas station",
+                        "attributes": [
+                            "gas station",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "hanging",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "palm trees",
+                        "attributes": [
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "work van",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "blue pickup truck",
+                        "attributes": [
+                            "left side",
+                            "waiting"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving down a multi-lane commercial road, passing Jack in the Box and KFC on the right."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Approaching an intersection with traffic lights; CVS pharmacy visible on the left."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Passing through the intersection; a white minivan is in the left turn lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle is now behind a black pickup truck in the adjacent lane."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Vehicle slows down significantly, following the black pickup truck."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video of a car driving on a cloudy day along a commercial road. The car passes a Jack in the Box and KFC on the right and a CVS on the left. It approaches an intersection with green lights, passing a white minivan in the left lane and a black pickup truck in the right lane. After the intersection, the car slows down and follows the black pickup truck past a Walgreens and a Chevron gas station."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 33.26,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

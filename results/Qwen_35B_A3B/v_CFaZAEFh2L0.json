@@ -1,0 +1,108 @@
+{
+    "video_filename": "v_CFaZAEFh2L0.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "wind noise",
+                    "engine hum"
+                ],
+                "summary": "Ambient sounds of driving on a highway with moderate traffic."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle driving on a multi-lane highway on a sunny day, eventually slowing down and merging onto an exit ramp for Central San Rafael.",
+                "scene_type": "Highway / Freeway",
+                "objects": [
+                    {
+                        "name": "white SUV",
+                        "attributes": [
+                            "Toyota RAV4",
+                            "left lane",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "right shoulder",
+                            "stopped or slow"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "center lane",
+                            "moving"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian bridge",
+                        "attributes": [
+                            "overhead",
+                            "metal railing"
+                        ]
+                    },
+                    {
+                        "name": "sound barrier wall",
+                        "attributes": [
+                            "brown slats",
+                            "ivy covered",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "green highway signs",
+                        "attributes": [
+                            "Dominican University",
+                            "Central San Rafael",
+                            "Exit 452"
+                        ]
+                    },
+                    {
+                        "name": "concrete barrier",
+                        "attributes": [
+                            "right side",
+                            "low wall"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving on the highway in the right-most lane."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle passes under a pedestrian bridge."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle begins to slow down significantly as it approaches an exit."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Vehicle merges right onto the exit ramp lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle continues on the exit ramp, passing a grey sedan on the right."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "Vehicle drives along the exit ramp with signs for Central San Rafael visible."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving on a sunny highway, passing a white SUV and a pedestrian bridge. The driver slows down and merges right onto Exit 452 for Dominican University and Central San Rafael. The road is lined with brown sound barriers covered in ivy. A grey sedan is seen on the shoulder of the exit ramp. The car continues on the exit ramp towards San Rafael."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.73,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

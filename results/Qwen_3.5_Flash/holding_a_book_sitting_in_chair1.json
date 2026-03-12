@@ -1,0 +1,100 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A man in a home office setting relaxes in his chair, puts on headphones, and begins reading a book.",
+                "scene_type": "home office",
+                "objects": [
+                    {
+                        "name": "computer monitors",
+                        "attributes": [
+                            "multiple",
+                            "on",
+                            "desk"
+                        ]
+                    },
+                    {
+                        "name": "office chair",
+                        "attributes": [
+                            "black",
+                            "rolling"
+                        ]
+                    },
+                    {
+                        "name": "footrest",
+                        "attributes": [
+                            "black",
+                            "adjustable"
+                        ]
+                    },
+                    {
+                        "name": "headphones",
+                        "attributes": [
+                            "over-ear",
+                            "grey"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "white cover",
+                            "hardcover"
+                        ]
+                    },
+                    {
+                        "name": "model airplane",
+                        "attributes": [
+                            "on shelf",
+                            "box"
+                        ]
+                    },
+                    {
+                        "name": "corkboard",
+                        "attributes": [
+                            "on wall",
+                            "with papers"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man sits at a desk with multiple computer monitors."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man lifts his legs and rests his feet on a footrest."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The man leans back in his chair and puts on headphones."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The man reaches for a book on the desk."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man opens the book and begins to read."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a home office relaxes in his chair with his feet up on a footrest. He puts on headphones and then picks up a book from his desk, opening it to read while leaning back."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.1,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

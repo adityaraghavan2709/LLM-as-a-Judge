@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "snuggling_blanket_bed4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures key elements from the visual summary and actions. It could be slightly improved by mentioning the specific items being held (cup, bottle, box) more explicitly if they were more central to the charades game itself, but it's good for general retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary and audio summary are consistent. The objects described (two people, game of charades) are reflected in the actions. The searchable text aligns well with the visual summary and actions. However, the 'objects' list includes 'game' twice with the same attribute, which is redundant. Also, the actions describe holding a cup and bottle, and opening a box, but these items are not explicitly listed as objects in the 'objects' array, only 'person' and 'game'."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The actions described (starting the game, joining in, holding props like a cup and bottle, opening a box) are highly plausible for a game of charades played indoors. The scene description of a 'messy room' also adds to the realism of an informal game setting."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures key elements from the visual summary and actions. It could be slightly improved by mentioning the specific items being held (cup, bottle, box) more explicitly if they were more central to the charades game itself, but it's good for general retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary and audio summary are consistent. The objects described (two people, game of charades) are reflected in the actions. The searchable text aligns well with the visual summary and actions. However, the 'objects' list includes 'game' twice with the same attribute, which is redundant. Also, the actions describe holding a cup and bottle, and opening a box, but these items are not explicitly listed as objects in the 'objects' array, only 'person' and 'game'.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The actions described (starting the game, joining in, holding props like a cup and bottle, opening a box) are highly plausible for a game of charades played indoors. The scene description of a 'messy room' also adds to the realism of an informal game setting.\"\n    }\n  ]\n}\n```"
+}

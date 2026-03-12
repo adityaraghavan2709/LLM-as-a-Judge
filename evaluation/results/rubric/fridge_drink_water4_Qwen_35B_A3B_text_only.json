@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fridge_drink_water4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately reflects the visual summary and actions. It provides good context for embedding-based retrieval, though it could be slightly more detailed by mentioning the specific actions like pouring and drinking."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described kitchen scene. The objects mentioned in the 'objects' list are present in the 'actions' and reflected in the 'searchable_text' and 'visual.summary'. The timestamps in 'actions' logically follow the described sequence."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (refrigerator, pitcher, cup), and actions (opening fridge, pouring water, drinking) are highly plausible and specific for an 'indoor_charades' domain, especially within a kitchen setting. The attributes provided for objects are also realistic."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately reflects the visual summary and actions. It provides good context for embedding-based retrieval, though it could be slightly more detailed by mentioning the specific actions like pouring and drinking.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described kitchen scene. The objects mentioned in the 'objects' list are present in the 'actions' and reflected in the 'searchable_text' and 'visual.summary'. The timestamps in 'actions' logically follow the described sequence.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (refrigerator, pitcher, cup), and actions (opening fridge, pouring water, drinking) are highly plausible and specific for an 'indoor_charades' domain, especially within a kitchen setting. The attributes provided for objects are also realistic.\"\n    }\n  ]\n}\n```"
+}

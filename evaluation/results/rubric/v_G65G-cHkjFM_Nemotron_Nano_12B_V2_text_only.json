@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_G65G-cHkjFM",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides a good overview of the visual and audio elements. It effectively summarizes the scene, mentioning the highway, traffic, weather conditions, and vehicle types. It could be slightly improved by incorporating more specific details from the actions or objects if they were more unique."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions described. The audio cues and summary also fit the context of a dashcam recording on a highway. The searchable text accurately reflects the content of the visual and audio modalities."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. The presence of cars, trucks, traffic signs, billboards, highway scene, and associated audio cues like car horns and engine sounds are all expected. The specific attributes for objects and actions are also realistic for this domain."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides a good overview of the visual and audio elements. It effectively summarizes the scene, mentioning the highway, traffic, weather conditions, and vehicle types. It could be slightly improved by incorporating more specific details from the actions or objects if they were more unique.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the visual summary, scene type, objects, and actions described. The audio cues and summary also fit the context of a dashcam recording on a highway. The searchable text accurately reflects the content of the visual and audio modalities.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. The presence of cars, trucks, traffic signs, billboards, highway scene, and associated audio cues like car horns and engine sounds are all expected. The specific attributes for objects and actions are also realistic for this domain.\"\n    }\n  ]\n}\n```"
+}

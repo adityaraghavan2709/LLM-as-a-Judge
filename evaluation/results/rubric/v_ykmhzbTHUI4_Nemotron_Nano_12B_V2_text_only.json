@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_ykmhzbTHUI4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, descriptive, and accurately summarizes the visual and audio elements. It uses specific keywords that would be effective for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the audio cues and the overall scene described. The visual summary, scene type, objects, and actions are all coherent and support each other. The searchable text accurately reflects all these components."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (motorcycle, cars, traffic lights, urban street, buildings, pedestrians, specific actions like stopping at a light and gesturing) are highly plausible for an 'outdoor_dashcam' domain. The details provided for objects (e.g., 'handlebars with smartphone mount', 'commercial storefronts', 'brick facades') are specific and realistic."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, descriptive, and accurately summarizes the visual and audio elements. It uses specific keywords that would be effective for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the audio cues and the overall scene described. The visual summary, scene type, objects, and actions are all coherent and support each other. The searchable text accurately reflects all these components.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (motorcycle, cars, traffic lights, urban street, buildings, pedestrians, specific actions like stopping at a light and gesturing) are highly plausible for an 'outdoor_dashcam' domain. The details provided for objects (e.g., 'handlebars with smartphone mount', 'commercial storefronts', 'brick facades') are specific and realistic.\"\n    }\n  ]\n}\n```"
+}

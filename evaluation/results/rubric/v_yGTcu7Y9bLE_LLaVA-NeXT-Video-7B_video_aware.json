@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_yGTcu7Y9bLE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway at daytime' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "The description of the black BMW and the red car is accurate. However, the white truck is misidentified as a Ford Ranger; it appears to be a larger commercial truck. The license plates are also not accurately transcribed in the JSON. The 'hit and run' text overlay in the images is not mentioned in the summary."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "Most of the major vehicles are identified, but the specific type of truck is incorrect. The 'hit and run' text overlay, which is a significant event, is completely missed. The audio section is not utilized, and the summary is basic."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The timestamps provided are all '000:00:00' or '000:0:0', which are not meaningful and do not reflect the actual progression of events in the video. The actions are not temporally ordered or accurately timestamped."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 3,
+      "reasoning": "The output generally follows the schema, but there are issues with the structure of the 'objects' and 'actions' arrays. For example, 'license_plate' is an attribute, but it's not consistently applied. The 'actions' array has incorrect timestamp formats and missing descriptions. The 'audio' section is not fully populated as per the schema."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text provides a basic description of the scene but lacks detail. It does not mention the 'hit and run' text overlay, which is a crucial piece of information for searchability. The identification of vehicles is also not as precise as it could be."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'Highway at daytime' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"The description of the black BMW and the red car is accurate. However, the white truck is misidentified as a Ford Ranger; it appears to be a larger commercial truck. The license plates are also not accurately transcribed in the JSON. The 'hit and run' text overlay in the images is not mentioned in the summary.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"Most of the major vehicles are identified, but the specific type of truck is incorrect. The 'hit and run' text overlay, which is a significant event, is completely missed. The audio section is not utilized, and the summary is basic.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The timestamps provided are all '000:00:00' or '000:0:0', which are not meaningful and do not reflect the actual progression of events in the video. The actions are not temporally ordered or accurately timestamped.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 3,\n      \"reasoning\": \"The output generally follows the schema, but there are issues with the structure of the 'objects' and 'actions' arrays. For example, 'license_plate' is an attribute, but it's not consistently applied. The 'actions' array has incorrect timestamp formats and missing descriptions. The 'audio' section is not fully populated as per the schema.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text provides a basic description of the scene but lacks detail. It does not mention the 'hit and run' text overlay, which is a crucial piece of information for searchability. The identification of vehicles is also not as precise as it could be.\"\n    }\n  ]\n}\n```"
+}

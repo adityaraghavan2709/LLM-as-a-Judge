@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_m5fT1ISfO3I",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the environment, traffic, and road conditions, making it suitable for retrieval. It could be slightly improved by incorporating more specific object details or action nuances if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during the day' scene type, the described objects (cars, trucks, trees, road signs, power lines), and the actions (merging, exiting, lane changes, traffic flow). The searchable_text accurately reflects the visual summary and the actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain on a highway. The presence of various car colors, trucks, trees, road signs, and power lines, along with actions like merging and exiting, are all typical and specific to this environment."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the visual content well. It includes details about the environment, traffic, and road conditions, making it suitable for retrieval. It could be slightly improved by incorporating more specific object details or action nuances if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during the day' scene type, the described objects (cars, trucks, trees, road signs, power lines), and the actions (merging, exiting, lane changes, traffic flow). The searchable_text accurately reflects the visual summary and the actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain on a highway. The presence of various car colors, trucks, trees, road signs, and power lines, along with actions like merging and exiting, are all typical and specific to this environment.\"\n    }\n  ]\n}\n```"
+}

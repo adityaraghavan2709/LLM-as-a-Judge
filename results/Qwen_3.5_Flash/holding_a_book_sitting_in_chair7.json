@@ -1,0 +1,110 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A woman sits at a desk reading a book, then picks up her phone to take a picture or look at it before getting up and leaving the room.",
+                "scene_type": "home office",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "reddish-brown hair",
+                            "dark hoodie"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "red cover"
+                        ]
+                    },
+                    {
+                        "name": "computer monitor",
+                        "attributes": [
+                            "on",
+                            "displaying video"
+                        ]
+                    },
+                    {
+                        "name": "keyboard",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "black"
+                        ]
+                    },
+                    {
+                        "name": "desk",
+                        "attributes": [
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "papers",
+                        "attributes": [
+                            "stack"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A woman is sitting at a desk holding and reading a red book."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The woman smiles while reading the book."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "She places the book down on the desk."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "She picks up a smartphone from the desk."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "She holds the phone up high in the air."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "She puts the phone back down on the desk."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "She touches her hair and face."
+                    },
+                    {
+                        "timestamp": "00:19",
+                        "description": "She stands up and walks out of the frame."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A woman with reddish-brown hair wearing a dark hoodie sits at a wooden desk in a home office setting. She is initially seen holding and reading a book with a red cover, smiling as she reads. On the desk, there is a computer monitor displaying a video, a white keyboard, a stack of papers, and a white cup. After reading for a while, she places the book down and picks up a black smartphone. She holds the phone up high, possibly taking a selfie or looking at the screen, before placing it back on the desk. She briefly touches her hair and then stands up, walking out of the camera's view, leaving the desk and chair empty."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 18.1,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

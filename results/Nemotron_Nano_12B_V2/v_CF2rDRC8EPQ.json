@@ -1,0 +1,78 @@
+{
+    "video_filename": "v_CF2rDRC8EPQ.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rain",
+                    "wind",
+                    "car engines"
+                ],
+                "summary": "No discernible audio, but environmental sounds like rain and traffic are implied."
+            },
+            "visual": {
+                "summary": "A rainy day on a highway with multiple vehicles, including a collision between a silver van and another car.",
+                "scene_type": "Highway during daylight with overcast weather",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "silver van",
+                            "black SUV",
+                            "white sedan",
+                            "red sedan"
+                        ]
+                    },
+                    {
+                        "name": "flag",
+                        "attributes": [
+                            "blue with Union Jack and stars"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "speed limit 75",
+                            "exit sign",
+                            "reduce speed now"
+                        ]
+                    },
+                    {
+                        "name": "weather",
+                        "attributes": [
+                            "rain",
+                            "cloudy sky"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Cars driving on a wet highway with visible raindrops on the camera lens."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A silver van swerves into the opposite lane, colliding with another vehicle."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Smoke rises from the damaged car as it comes to a stop."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Traffic slows down as drivers navigate the aftermath of the collision."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A rainy day on a highway where a silver van collides with another vehicle, causing smoke and traffic slowdown. The scene includes road signs, a blue flag, and overcast skies. Timestamped events show the collision at 14:41:15 and its aftermath."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.2,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

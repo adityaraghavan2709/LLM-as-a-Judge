@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "holding_a_book_sitting_in_chair6",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and captures the main elements of the visual summary and objects. It could be slightly improved by incorporating more specific action details from the 'actions' field, but it is generally comprehensive for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary accurately reflects the objects and actions. The searchable text synthesizes information from the visual summary, objects, and actions. The audio section correctly indicates no relevant audio."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene (person reading in a kitchen) is plausible for an 'indoor_charades' domain, although 'charades' typically implies acting out something. The objects and actions are specific enough (e.g., 'maroon striped sweater', 'wooden chair', 'turning pages') to be useful. The domain itself is a bit unusual for the described activity, but the elements within it are plausible."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and captures the main elements of the visual summary and objects. It could be slightly improved by incorporating more specific action details from the 'actions' field, but it is generally comprehensive for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described scene. The visual summary accurately reflects the objects and actions. The searchable text synthesizes information from the visual summary, objects, and actions. The audio section correctly indicates no relevant audio.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene (person reading in a kitchen) is plausible for an 'indoor_charades' domain, although 'charades' typically implies acting out something. The objects and actions are specific enough (e.g., 'maroon striped sweater', 'wooden chair', 'turning pages') to be useful. The domain itself is a bit unusual for the described activity, but the elements within it are plausible.\"\n    }\n  ]\n}\n```"
+}

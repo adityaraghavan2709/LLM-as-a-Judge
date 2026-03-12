@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair1",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person. The scene type 'Office' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The visual description is mostly accurate. The man is indeed sitting and using a computer with multiple monitors. However, the description of 'keyboard typing' in the audio cues is not directly observable in the provided frames, and the action 'The man starts working on the computer' is very general and could be more specific."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The description captures the main subject (man at computer) but misses several key visual details. For example, the man puts on headphones and picks up a book/device. The audio cues are also limited; while 'background noise' and 'conversation' are plausible, 'keyboard typing' is not directly evident from the frames. The summary is too brief."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The temporal granularity is extremely poor. Only one action is described with a timestamp of '00:00:0', which is not informative. The video shows a sequence of actions (putting on headphones, picking up an object) that are not captured with any temporal information."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable text 'A man working on a computer in an office setting.' is too generic. It does not capture the nuances of the video, such as the man putting on headphones or interacting with a book/device, which would be important for effective retrieval."
+    }
+  ],
+  "average_score": 3.3333333333333335,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person. The scene type 'Office' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The visual description is mostly accurate. The man is indeed sitting and using a computer with multiple monitors. However, the description of 'keyboard typing' in the audio cues is not directly observable in the provided frames, and the action 'The man starts working on the computer' is very general and could be more specific.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The description captures the main subject (man at computer) but misses several key visual details. For example, the man puts on headphones and picks up a book/device. The audio cues are also limited; while 'background noise' and 'conversation' are plausible, 'keyboard typing' is not directly evident from the frames. The summary is too brief.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The temporal granularity is extremely poor. Only one action is described with a timestamp of '00:00:0', which is not informative. The video shows a sequence of actions (putting on headphones, picking up an object) that are not captured with any temporal information.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the top-level keys and nested structures for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable text 'A man working on a computer in an office setting.' is too generic. It does not capture the nuances of the video, such as the man putting on headphones or interacting with a book/device, which would be important for effective retrieval.\"\n    }\n  ]\n}\n```"
+}

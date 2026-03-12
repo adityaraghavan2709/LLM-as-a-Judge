@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fixing_light9",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with human interaction. The scene type 'cluttered garage' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects (man, washing machine, car, boxes, bins, lamp) and their attributes are generally accurate. The actions described (walking, approaching, leaning, holding, interacting) are also consistent with the video. However, the 'purple bottle' is not clearly identifiable as such; it appears to be a small object with a purple base and a blue shade, possibly a lamp or a similar decorative item, being placed on top of the washing machine, not necessarily into the water."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The summary captures the main elements of the video. The objects listed are relevant. The actions are described chronologically. However, the overall clutter of the garage could be more emphasized in the summary, and the specific interaction with the washing machine could be more detailed."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "Timestamps are provided for the actions, which is good. However, the timestamps are very close together and don't reflect the actual duration of the actions. For example, '00:00' for walking in and '00:04' for approaching the washing machine suggests a very rapid sequence that might not be accurate. The actions are also quite general and could be broken down further or described with more precise timing."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects, and the specific keys required."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the video content, mentioning the key elements like the man, the garage, the washing machine, and the car. It also describes the main action. However, the description of the 'purple bottle' being placed 'into the water' is speculative and not clearly supported by the visual evidence. A more neutral description of the interaction would be better."
+    }
+  ],
+  "average_score": 4.166666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with human interaction. The scene type 'cluttered garage' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects (man, washing machine, car, boxes, bins, lamp) and their attributes are generally accurate. The actions described (walking, approaching, leaning, holding, interacting) are also consistent with the video. However, the 'purple bottle' is not clearly identifiable as such; it appears to be a small object with a purple base and a blue shade, possibly a lamp or a similar decorative item, being placed on top of the washing machine, not necessarily into the water.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The summary captures the main elements of the video. The objects listed are relevant. The actions are described chronologically. However, the overall clutter of the garage could be more emphasized in the summary, and the specific interaction with the washing machine could be more detailed.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"Timestamps are provided for the actions, which is good. However, the timestamps are very close together and don't reflect the actual duration of the actions. For example, '00:00' for walking in and '00:04' for approaching the washing machine suggests a very rapid sequence that might not be accurate. The actions are also quite general and could be broken down further or described with more precise timing.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects, and the specific keys required.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the video content, mentioning the key elements like the man, the garage, the washing machine, and the car. It also describes the main action. However, the description of the 'purple bottle' being placed 'into the water' is speculative and not clearly supported by the visual evidence. A more neutral description of the interaction would be better.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_yCTNQxgPWQY",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key elements of the scene and actions. It includes specific details like vehicle types, actions, and environmental features. The addition of a date and time, while not explicitly requested, enhances its searchability. It could be slightly improved by incorporating more of the specific object attributes mentioned in the visual section."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns with the scene type 'gas station parking lot' and the described actions. The objects listed are present in the actions and the visual summary. The searchable_text accurately reflects the visual summary and the actions described."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (cars, gas pumps, trees, flower bed), and actions (entering, exiting, parking) are highly plausible for an 'outdoor_dashcam' domain at a 'gas station parking lot'. The specific attributes for the cars and gas pumps add to the realism and specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key elements of the scene and actions. It includes specific details like vehicle types, actions, and environmental features. The addition of a date and time, while not explicitly requested, enhances its searchability. It could be slightly improved by incorporating more of the specific object attributes mentioned in the visual section.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns with the scene type 'gas station parking lot' and the described actions. The objects listed are present in the actions and the visual summary. The searchable_text accurately reflects the visual summary and the actions described.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (cars, gas pumps, trees, flower bed), and actions (entering, exiting, parking) are highly plausible for an 'outdoor_dashcam' domain at a 'gas station parking lot'. The specific attributes for the cars and gas pumps add to the realism and specificity.\"\n    }\n  ]\n}\n```"
+}

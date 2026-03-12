@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "snuggling_blanket_bed1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, accurately summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by mentioning the man's pink shirt from the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' is plausible for the described bedroom scene. The visual summary aligns perfectly with the detailed actions and objects. The searchable_text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The described scene and actions are plausible for an 'indoor_charades' domain, as it depicts a common indoor activity. The objects and their attributes are specific enough. The only minor point is that 'charades' typically involves acting out words, and while waking up and using a laptop could be part of that, it's not explicitly stated how this relates to charades. However, the description itself is plausible for an indoor setting."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres perfectly to the specified JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, accurately summarizing the visual content and including key objects and actions. It is well-suited for embedding-based retrieval. It could be slightly improved by mentioning the man's pink shirt from the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' is plausible for the described bedroom scene. The visual summary aligns perfectly with the detailed actions and objects. The searchable_text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The described scene and actions are plausible for an 'indoor_charades' domain, as it depicts a common indoor activity. The objects and their attributes are specific enough. The only minor point is that 'charades' typically involves acting out words, and while waking up and using a laptop could be part of that, it's not explicitly stated how this relates to charades. However, the description itself is plausible for an indoor setting.\"\n    }\n  ]\n}\n```"
+}

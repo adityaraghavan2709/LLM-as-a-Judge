@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_rKErgZpOzgs",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'index' field is not part of the defined schema. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders ('list of environmental sounds', 'string') and should ideally contain actual data or be omitted if not applicable. The timestamp format in 'actions' is inconsistent ('000:00:00', '000:0:0', '000:0')."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a decent summary of the visual scene but lacks detail. It mentions 'multiple cars' but doesn't specify the types or colors described in the objects. It could be more descriptive to aid embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are minor inconsistencies. The visual summary mentions 'multiple cars and a truck', and the objects list includes a 'car' and a 'truck', which is consistent. However, the actions describe 'A car is driving' and 'A truck is driving' without referencing the specific car/truck details (e.g., color, make, model). The timestamp format is also inconsistent across actions. The 'house' is listed as an object but its action is just 'visible', which is less descriptive than the driving actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the described scene of a residential street with cars, a truck, and houses is plausible. The specific details like 'red Toyota Camry' and 'white Ford F-150' add to the plausibility and specificity, making it more than just generic descriptions."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'index' field is not part of the defined schema. Additionally, the 'audio_cues' and 'summary' fields within 'modalities.audio' are placeholders ('list of environmental sounds', 'string') and should ideally contain actual data or be omitted if not applicable. The timestamp format in 'actions' is inconsistent ('000:00:00', '000:0:0', '000:0').\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a decent summary of the visual scene but lacks detail. It mentions 'multiple cars' but doesn't specify the types or colors described in the objects. It could be more descriptive to aid embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are minor inconsistencies. The visual summary mentions 'multiple cars and a truck', and the objects list includes a 'car' and a 'truck', which is consistent. However, the actions describe 'A car is driving' and 'A truck is driving' without referencing the specific car/truck details (e.g., color, make, model). The timestamp format is also inconsistent across actions. The 'house' is listed as an object but its action is just 'visible', which is less descriptive than the driving actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the described scene of a residential street with cars, a truck, and houses is plausible. The specific details like 'red Toyota Camry' and 'white Ford F-150' add to the plausibility and specificity, making it more than just generic descriptions.\"\n    }\n  ]\n}\n```"
+}

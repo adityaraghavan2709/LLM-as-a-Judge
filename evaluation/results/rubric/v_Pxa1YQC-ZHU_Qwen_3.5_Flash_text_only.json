@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_Pxa1YQC-ZHU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, accurately summarizing the visual and action elements. It includes key details like the vehicle types, the action of towing, speed changes, and the final stop on the shoulder, making it highly effective for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway at night' scene_type and the described actions. The objects (tow truck, sedan, streetlights, etc.) are relevant to the scene and the actions (speed changes, stopping, flashing lights) are logically sequenced and described. The searchable_text accurately reflects the visual summary and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario is highly plausible for an 'outdoor_dashcam' domain. A tow truck towing a sedan on a highway at night, with speed changes and a stop on the shoulder, is a common and specific event. The details like 'license plate BPI-P', 'towing equipment visible', and 'amber warning lights' add to the specificity and plausibility."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, accurately summarizing the visual and action elements. It includes key details like the vehicle types, the action of towing, speed changes, and the final stop on the shoulder, making it highly effective for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway at night' scene_type and the described actions. The objects (tow truck, sedan, streetlights, etc.) are relevant to the scene and the actions (speed changes, stopping, flashing lights) are logically sequenced and described. The searchable_text accurately reflects the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario is highly plausible for an 'outdoor_dashcam' domain. A tow truck towing a sedan on a highway at night, with speed changes and a stop on the shoulder, is a common and specific event. The details like 'license plate BPI-P', 'towing equipment visible', and 'amber warning lights' add to the specificity and plausibility.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "holding_a_book_sitting_in_chair7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is concise and accurately reflects the core action and setting. It could be slightly more descriptive by including the object 'book' and the action 'opening it' more explicitly, but it's still good for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'indoor_charades' aligns with the scene_type 'Office' and the actions described. The objects mentioned (woman, book, monitor) are present in the visual summary and actions. The searchable_text accurately summarizes the visual and audio information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario of a woman playing charades in an office, interacting with a book, is highly plausible and specific to the 'indoor_charades' domain. The attributes of the objects (blonde hair, red cover, monitor on) add to the specificity."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is concise and accurately reflects the core action and setting. It could be slightly more descriptive by including the object 'book' and the action 'opening it' more explicitly, but it's still good for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'indoor_charades' aligns with the scene_type 'Office' and the actions described. The objects mentioned (woman, book, monitor) are present in the visual summary and actions. The searchable_text accurately summarizes the visual and audio information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario of a woman playing charades in an office, interacting with a book, is highly plausible and specific to the 'indoor_charades' domain. The attributes of the objects (blonde hair, red cover, monitor on) add to the specificity.\"\n    }\n  ]\n}\n```"
+}

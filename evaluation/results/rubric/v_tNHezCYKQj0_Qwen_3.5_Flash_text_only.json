@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_tNHezCYKQj0",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual and action elements. It includes details about the scene, vehicles, and speed changes. It could be slightly improved by mentioning the overtaking truck more explicitly in the initial sentence, but it's very good for retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary matches the driving context. The visual summary accurately reflects the objects and actions described. The objects listed (sedan, truck, guardrails, bridge, trees) are all present in the scene description and actions. The actions are consistent with the visual summary and the domain."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements (highway driving, multi-lane, sedan, semi-truck, guardrails, overpass, sunny day, engine hum, wind noise) are all highly plausible for an 'outdoor_dashcam' domain. The specific details like the speed change and the overtaking maneuver are realistic for this context."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual and action elements. It includes details about the scene, vehicles, and speed changes. It could be slightly improved by mentioning the overtaking truck more explicitly in the initial sentence, but it's very good for retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary matches the driving context. The visual summary accurately reflects the objects and actions described. The objects listed (sedan, truck, guardrails, bridge, trees) are all present in the scene description and actions. The actions are consistent with the visual summary and the domain.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements (highway driving, multi-lane, sedan, semi-truck, guardrails, overpass, sunny day, engine hum, wind noise) are all highly plausible for an 'outdoor_dashcam' domain. The specific details like the speed change and the overtaking maneuver are realistic for this context.\"\n    }\n  ]\n}\n```"
+}

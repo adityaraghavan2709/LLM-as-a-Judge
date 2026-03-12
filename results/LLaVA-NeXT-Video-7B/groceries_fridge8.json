@@ -1,0 +1,61 @@
+{
+    "video_filename": "groceries_fridge8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise, laughter, conversation"
+                ],
+                "summary": "A man and a woman are playing a game of charades in a kitchen, with a refrigerator in the background."
+            },
+            "visual": {
+                "summary": "A man and a woman are playing a game of charades in a kitchen, with a refrigerator in the background.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "wearing red shirt, standing, holding a cup"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "wearing blue dress, sitting, laughing"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "black, with magnets and drawers"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Man enters the kitchen, holding a cup."
+                    },
+                    {
+                        "timestamp": "0:0:1",
+                        "description": "Woman laughs at the man's gesture."
+                    },
+                    {
+                        "timestamp": "0:0:2",
+                        "description": "Man opens the refrigerator."
+                    }
+                ]
+            },
+            "searchable_text": "A man and woman play charades in a kitchen, with a refrigerator in the background, with the man holding a cup and the woman laughing at his gesture."
+        },
+        "searchable_text": "A man and woman play a game of charades in a kitchen, with a refrigerator in the background, with the man holding a cup and the woman laughing at his gesture."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 638.86,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.2
+    }
+}

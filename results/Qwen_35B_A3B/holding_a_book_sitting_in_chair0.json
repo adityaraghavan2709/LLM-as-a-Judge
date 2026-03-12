@@ -1,0 +1,101 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rustling of cardboard",
+                    "ambient indoor noise"
+                ],
+                "summary": "The audio likely consists of the sounds of the child opening the box and general ambient room noise."
+            },
+            "visual": {
+                "summary": "In a dimly lit room filled with exercise equipment, a child sits on a cart and opens a cardboard box while another child stands nearby looking at a phone.",
+                "scene_type": "garage or basement",
+                "objects": [
+                    {
+                        "name": "cardboard box",
+                        "attributes": [
+                            "white",
+                            "openable",
+                            "labeled SFX"
+                        ]
+                    },
+                    {
+                        "name": "mobile phone",
+                        "attributes": [
+                            "black",
+                            "held by standing child"
+                        ]
+                    },
+                    {
+                        "name": "exercise barbell",
+                        "attributes": [
+                            "black",
+                            "standing upright"
+                        ]
+                    },
+                    {
+                        "name": "weights",
+                        "attributes": [
+                            "dumbbells",
+                            "on floor"
+                        ]
+                    },
+                    {
+                        "name": "red stool",
+                        "attributes": [
+                            "small",
+                            "round"
+                        ]
+                    },
+                    {
+                        "name": "cart/wheelbarrow",
+                        "attributes": [
+                            "makeshift bench",
+                            "has a wheel"
+                        ]
+                    },
+                    {
+                        "name": "apron",
+                        "attributes": [
+                            "orange",
+                            "worn by sitting child"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A child sitting on a cart begins to manipulate the flaps of a white cardboard box."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The child fully opens the top flaps of the box."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The child reaches inside the box to retrieve an item."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The child pulls a smaller box or object out of the larger container."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The child examines the item they removed while the standing child continues to look at a phone."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a child in an orange apron sitting on a wheeled cart in a garage-like setting, opening a white cardboard box labeled SFX. Another child in a pink hoodie stands nearby looking at a mobile phone. The room contains exercise equipment like a barbell and dumbbells. The child on the cart opens the box flaps, reaches inside, and pulls out a smaller item to examine it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.27,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

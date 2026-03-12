@@ -1,0 +1,127 @@
+{
+    "video_filename": "v_S3t7lIMmmPY.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle driving through a green light at an intersection on a cloudy day, passing an auto sales lot on the right.",
+                "scene_type": "suburban road intersection",
+                "objects": [
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "turning left",
+                            "crossing traffic"
+                        ]
+                    },
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "turning left",
+                            "following sedan"
+                        ]
+                    },
+                    {
+                        "name": "dark grey SUV",
+                        "attributes": [
+                            "turning left"
+                        ]
+                    },
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "turning right",
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "hanging"
+                        ]
+                    },
+                    {
+                        "name": "auto sales sign",
+                        "attributes": [
+                            "white",
+                            "red text"
+                        ]
+                    },
+                    {
+                        "name": "speed limit sign",
+                        "attributes": [
+                            "30 mph"
+                        ]
+                    },
+                    {
+                        "name": "billboard",
+                        "attributes": [
+                            "red",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "blue pickup truck",
+                        "attributes": [
+                            "parked",
+                            "auto lot"
+                        ]
+                    },
+                    {
+                        "name": "red SUV",
+                        "attributes": [
+                            "parked",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "silver sedan",
+                        "attributes": [
+                            "parked",
+                            "left side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "11:19:28",
+                        "description": "A white sedan is turning left across the intersection in front of the ego vehicle."
+                    },
+                    {
+                        "timestamp": "11:19:32",
+                        "description": "A white pickup truck follows the sedan, turning left."
+                    },
+                    {
+                        "timestamp": "11:19:33",
+                        "description": "A dark grey SUV turns left from the opposite lane."
+                    },
+                    {
+                        "timestamp": "11:19:35",
+                        "description": "A black SUV is seen turning right from a driveway on the right side."
+                    },
+                    {
+                        "timestamp": "11:19:40",
+                        "description": "The ego vehicle passes through the intersection as the light remains green."
+                    },
+                    {
+                        "timestamp": "11:19:43",
+                        "description": "The ego vehicle drives past an 'Auto Sales' lot on the right side."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving down a two-lane road on an overcast day. The vehicle approaches an intersection with a green traffic light. Several vehicles, including a white sedan, a white pickup truck, and a dark grey SUV, are seen turning left from the opposite lane. A black SUV turns right from a side street. The ego vehicle proceeds through the intersection, passing a billboard on the left and an auto sales lot with parked trucks on the right. The speed limit is posted as 30 mph."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 21.63,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

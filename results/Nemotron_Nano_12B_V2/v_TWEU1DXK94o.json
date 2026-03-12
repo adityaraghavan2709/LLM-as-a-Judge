@@ -1,0 +1,114 @@
+{
+    "video_filename": "v_TWEU1DXK94o.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A car travels through a highway intersection with traffic lights, other vehicles, and clear skies.",
+                "scene_type": "highway intersection during the day",
+                "objects": [
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "green",
+                            "red"
+                        ]
+                    },
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white",
+                            "black",
+                            "red",
+                            "blue"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "green",
+                            "yellow",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "palm"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "white",
+                            "gray"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "02:17:37 PM",
+                        "description": "A white car turns left at the intersection."
+                    },
+                    {
+                        "timestamp": "02:17:40 PM",
+                        "description": "A green truck turns right at the intersection."
+                    },
+                    {
+                        "timestamp": "02:17:42 PM",
+                        "description": "A yellow truck turns left at the intersection."
+                    },
+                    {
+                        "timestamp": "02:17:47 PM",
+                        "description": "Traffic light turns green, and the car accelerates to 23 MPH."
+                    },
+                    {
+                        "timestamp": "02:17:50 PM",
+                        "description": "The car continues moving at 23 MPH."
+                    },
+                    {
+                        "timestamp": "02:17:52 PM",
+                        "description": "The car passes a black SUV."
+                    },
+                    {
+                        "timestamp": "02:17:55 PM",
+                        "description": "The car accelerates to 33 MPH."
+                    },
+                    {
+                        "timestamp": "02:17:57 PM",
+                        "description": "The car passes a red truck."
+                    },
+                    {
+                        "timestamp": "02:18:00 PM",
+                        "description": "The car continues at 43 MPH."
+                    },
+                    {
+                        "timestamp": "02:18:02 PM",
+                        "description": "The car passes a white truck."
+                    },
+                    {
+                        "timestamp": "02:18:05 PM",
+                        "description": "The car accelerates to 47 MPH."
+                    },
+                    {
+                        "timestamp": "02:18:10 PM",
+                        "description": "The car continues at 47 MPH."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A car travels through a busy highway intersection under clear skies, passing various vehicles including trucks and SUVs. Traffic lights change from red to green, and the car accelerates to 47 MPH as it moves forward."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 15.99,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

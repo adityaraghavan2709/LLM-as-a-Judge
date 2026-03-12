@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_tMvGV-O7Ao4",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output adheres strictly to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very brief and generic ('A highway scene at night with cars in motion.'). It lacks descriptive detail that would be useful for embedding-based retrieval, failing to incorporate elements from the visual summary or audio cues."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "There are significant inconsistencies. The `scene_type` is 'Highway at night', but the audio `summary` mentions a 'clear sky' and the visual `summary` describes 'cars driving on the road' without mentioning night. The `audio_cues` are a placeholder ('list of environmental sounds') and not specific. The `searchable_text` contradicts the 'night' aspect of the `scene_type` by not mentioning it, and is also too generic compared to the visual summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'outdoor_dashcam'. While a highway scene with cars is plausible, the details are somewhat generic. The contradiction between 'Highway at night' and the lack of any night-specific visual or audio descriptions (e.g., headlights, streetlights, darkness) reduces plausibility. The `audio_cues` being a placeholder also detracts from specificity."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output adheres strictly to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very brief and generic ('A highway scene at night with cars in motion.'). It lacks descriptive detail that would be useful for embedding-based retrieval, failing to incorporate elements from the visual summary or audio cues.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"There are significant inconsistencies. The `scene_type` is 'Highway at night', but the audio `summary` mentions a 'clear sky' and the visual `summary` describes 'cars driving on the road' without mentioning night. The `audio_cues` are a placeholder ('list of environmental sounds') and not specific. The `searchable_text` contradicts the 'night' aspect of the `scene_type` by not mentioning it, and is also too generic compared to the visual summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'outdoor_dashcam'. While a highway scene with cars is plausible, the details are somewhat generic. The contradiction between 'Highway at night' and the lack of any night-specific visual or audio descriptions (e.g., headlights, streetlights, darkness) reduces plausibility. The `audio_cues` being a placeholder also detracts from specificity.\"\n    }\n  ]\n}\n```"
+}

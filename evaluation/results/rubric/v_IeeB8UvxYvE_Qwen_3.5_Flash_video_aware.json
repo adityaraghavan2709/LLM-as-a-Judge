@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly identified as 'outdoor_dashcam'. The scene type 'Rural two-lane road' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 3,
+      "reasoning": "Most objects and actions are accurately described. However, the presence of a 'police officer', 'police car', and the description of a 'collision aftermath' are not supported by the provided frames. The frames show a drive on a road and then a damaged white sedan, but no police presence or clear indication of a collision aftermath beyond the damaged car itself. The 'motorcycle' is also not clearly visible or identifiable as such."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The summary captures the general progression of the video. However, it misses some details like the text overlay in the first frame and the specific nature of the road markings. The description of the damaged car is good, but the absence of police and collision aftermath details reduces completeness."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The timestamps provided are generic ('00:00', '00:05', etc.) and do not correspond to actual timestamps within the video frames. The actions are described sequentially, but without precise temporal information, it's difficult to assess accuracy. The first frame has a timestamp 'ON JUNE, 18TH IN 2025, 08:40 A.M.' which is not incorporated into the action timestamps."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and covers the main visual elements. It accurately describes the road, vegetation, and the damaged car. However, it incorrectly mentions 'police officer' and 'police vehicle' based on the visual evidence. The mention of 'everyone is fine' is also not directly supported by the frames, though it might be inferred from the lack of immediate emergency response shown."
+    }
+  ],
+  "average_score": 3.6666666666666665,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly identified as 'outdoor_dashcam'. The scene type 'Rural two-lane road' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 3,\n      \"reasoning\": \"Most objects and actions are accurately described. However, the presence of a 'police officer', 'police car', and the description of a 'collision aftermath' are not supported by the provided frames. The frames show a drive on a road and then a damaged white sedan, but no police presence or clear indication of a collision aftermath beyond the damaged car itself. The 'motorcycle' is also not clearly visible or identifiable as such.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The summary captures the general progression of the video. However, it misses some details like the text overlay in the first frame and the specific nature of the road markings. The description of the damaged car is good, but the absence of police and collision aftermath details reduces completeness.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The timestamps provided are generic ('00:00', '00:05', etc.) and do not correspond to actual timestamps within the video frames. The actions are described sequentially, but without precise temporal information, it's difficult to assess accuracy. The first frame has a timestamp 'ON JUNE, 18TH IN 2025, 08:40 A.M.' which is not incorporated into the action timestamps.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the nested structure for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and covers the main visual elements. It accurately describes the road, vegetation, and the damaged car. However, it incorrectly mentions 'police officer' and 'police vehicle' based on the visual evidence. The mention of 'everyone is fine' is also not directly supported by the frames, though it might be inferred from the lack of immediate emergency response shown.\"\n    }\n  ]\n}\n```"
+}

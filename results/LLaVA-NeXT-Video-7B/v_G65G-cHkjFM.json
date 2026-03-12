@@ -1,0 +1,25 @@
+{
+    "video_filename": "v_G65G-cHkjFM.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video captures a busy highway with multiple vehicles, including cars and trucks, and a few pedestrians. The weather appears to be cloudy, and the lighting is natural. The vehicles are driving in both directions, and there are no significant audio cues."
+            },
+            "visual": {
+                "summary": "The video shows a busy highway with multiple vehicles, including cars and trucks, and a few pedestrians. The weather appears to be cloudy, and the lighting is natural. The vehicles are driving in both directions, and there are no significant actions captured."
+            },
+            "searchable_text": "A busy highway with multiple vehicles and pedestrians, cloudy weather, and natural lighting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 27.36,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

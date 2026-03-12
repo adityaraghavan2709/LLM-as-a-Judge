@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_T3raksFVIwc",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly identified as 'outdoor_dashcam'. The scene type is also accurately described as a highway."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 5,
+      "reasoning": "The described objects (cars, signs, road markings, trees, sky, clouds) and actions (driving on a highway, approaching an exit) are all accurately represented in the video frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "The output captures the main visual elements and the overall context of driving on a highway. However, it could be more comprehensive by detailing the specific text on all visible signs and potentially mentioning the weather conditions more explicitly."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "The provided JSON schema includes a placeholder for 'actions' with timestamps, but the actual output does not contain any specific actions with timestamps. Therefore, temporal granularity is not demonstrated."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The output attempts to follow the schema but is incomplete. It correctly identifies the 'domain' and provides a placeholder for 'modalities' but fails to populate the 'visual' and 'searchable_text' fields with actual content. The 'audio' section is also not populated. The provided JSON is more of a template than a completed analysis."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely empty. A high-quality searchable text field would provide a descriptive narrative of the video content, making it useful for embedding-based retrieval."
+    }
+  ],
+  "average_score": 3.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly identified as 'outdoor_dashcam'. The scene type is also accurately described as a highway.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (cars, signs, road markings, trees, sky, clouds) and actions (driving on a highway, approaching an exit) are all accurately represented in the video frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"The output captures the main visual elements and the overall context of driving on a highway. However, it could be more comprehensive by detailing the specific text on all visible signs and potentially mentioning the weather conditions more explicitly.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"The provided JSON schema includes a placeholder for 'actions' with timestamps, but the actual output does not contain any specific actions with timestamps. Therefore, temporal granularity is not demonstrated.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The output attempts to follow the schema but is incomplete. It correctly identifies the 'domain' and provides a placeholder for 'modalities' but fails to populate the 'visual' and 'searchable_text' fields with actual content. The 'audio' section is also not populated. The provided JSON is more of a template than a completed analysis.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely empty. A high-quality searchable text field would provide a descriptive narrative of the video content, making it useful for embedding-based retrieval.\"\n    }\n  ]\n}\n```"
+}

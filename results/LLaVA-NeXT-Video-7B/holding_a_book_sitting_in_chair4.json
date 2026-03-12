@@ -1,0 +1,95 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "voices",
+                    "laughter"
+                ],
+                "summary": "A man in his underwear is playing a game of charades with a woman, using household items as props."
+            },
+            "visual": {
+                "summary": "A man in his underwear is playing a game of charades with a woman, using household items as props.",
+                "scene_type": "Living room",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "shirtless",
+                            "playing charades",
+                            "holding a bottle"
+                        ]
+                    },
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "wearing a dress",
+                            "laughing"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The man starts playing charades."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "The woman laughs."
+                    },
+                    {
+                        "timestamp": "0:0:20",
+                        "description": "The man holds a bottle."
+                    },
+                    {
+                        "timestamp": "0:0:30",
+                        "description": "The woman laughs again."
+                    },
+                    {
+                        "timestamp": "0:0:40",
+                        "description": "The man holds a cup."
+                    },
+                    {
+                        "timestamp": "0:0:50",
+                        "description": "The woman laughs."
+                    },
+                    {
+                        "timestamp": "0:0:60",
+                        "description": "The man holds a spray bottle."
+                    },
+                    {
+                        "timestamp": "0:0:70",
+                        "description": "The woman laughs."
+                    },
+                    {
+                        "timestamp": "0:0:80",
+                        "description": "The man holds a remote control."
+                    },
+                    {
+                        "timestamp": "0:0:90",
+                        "description": "The woman laughs."
+                    },
+                    {
+                        "timestamp": "0:0:999",
+                        "description": "The man holds a book."
+                    },
+                    {
+                        "timestamp": "0:0:999",
+                        "description": "The woman laughs."
+                    }
+                ]
+            },
+            "searchable_text": "A man in his underwear plays a game of charades with a woman, using household items as props, in a living room setting."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 823.18,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.3
+    }
+}

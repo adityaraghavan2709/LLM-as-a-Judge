@@ -1,0 +1,66 @@
+{
+    "video_filename": "v_rKErgZpOzgs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "string"
+            },
+            "visual": {
+                "summary": "A busy street with multiple cars and a truck driving down a residential street. The weather is sunny and clear.",
+                "scene_type": "Residential street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: red",
+                            "make: Toyota",
+                            "model: Camry"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: white",
+                            "make: Ford",
+                            "model: F-150"
+                        ]
+                    },
+                    {
+                        "name": "house",
+                        "attributes": [
+                            "color: white",
+                            "type: residential"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A car is driving down the street."
+                    },
+                    {
+                        "timestamp": "000:0:0",
+                        "description": "A truck is driving down the street."
+                    },
+                    {
+                        "timestamp": "000:0",
+                        "description": "A house is visible on the right side of the street."
+                    }
+                ]
+            },
+            "searchable_text": "A busy street with multiple cars and a truck driving down a residential street on a sunny day."
+        },
+        "index": 0
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 41.77,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

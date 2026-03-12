@@ -1,0 +1,106 @@
+{
+    "video_filename": "v_O_qGg1yWV7A.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "engine hum",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving on a highway, including engine noise and tire rumble."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving on a multi-lane highway on a sunny day, passing various vehicles and road signs.",
+                "scene_type": "Highway during the day",
+                "objects": [
+                    {
+                        "name": "White van",
+                        "attributes": [
+                            "driving ahead",
+                            "in right lane"
+                        ]
+                    },
+                    {
+                        "name": "White SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "Chevrolet Tahoe/Suburban"
+                        ]
+                    },
+                    {
+                        "name": "Grey sedan",
+                        "attributes": [
+                            "driving ahead"
+                        ]
+                    },
+                    {
+                        "name": "Road Work Ahead sign",
+                        "attributes": [
+                            "orange diamond",
+                            "on the right shoulder"
+                        ]
+                    },
+                    {
+                        "name": "Overhead highway signs",
+                        "attributes": [
+                            "green",
+                            "indicating routes 255, 565, 72"
+                        ]
+                    },
+                    {
+                        "name": "Concrete barriers",
+                        "attributes": [
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "Trees",
+                        "attributes": [
+                            "green",
+                            "lining the highway"
+                        ]
+                    },
+                    {
+                        "name": "Buildings",
+                        "attributes": [
+                            "apartments",
+                            "on the right side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving past a 'Road Work Ahead' sign at 109 km/h."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Vehicle slows down to 94 km/h while passing a white van."
+                    },
+                    {
+                        "timestamp": "00:18",
+                        "description": "A white SUV enters the frame from the left and moves ahead."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle slows significantly to 84 km/h while following the white SUV."
+                    },
+                    {
+                        "timestamp": "00:39",
+                        "description": "Vehicle approaches overhead signs for South to 255, 565, and 72."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a drive on a sunny day along a multi-lane highway. The vehicle travels at speeds fluctuating between 84 km/h and 114 km/h. Early in the video, an orange 'Road Work Ahead' sign is visible on the right shoulder. The camera vehicle passes a white van and follows a white SUV for a significant duration. Overhead green highway signs indicate directions for South to routes 255, 565, and 72, as well as Old Monrovia Rd. The road is lined with concrete barriers and green trees, with apartment buildings visible on the right side."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 21.43,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

@@ -1,0 +1,105 @@
+{
+    "video_filename": "v_nMme3rrlBao.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "No audio data available."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving through a suburban neighborhood, slowing down and stopping at an intersection as a black SUV pulls out directly in front of it.",
+                "scene_type": "Suburban residential street",
+                "objects": [
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "Jeep",
+                            "moving",
+                            "stopping"
+                        ]
+                    },
+                    {
+                        "name": "white pickup truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "black box truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "walking",
+                            "crossing street"
+                        ]
+                    },
+                    {
+                        "name": "street signs",
+                        "attributes": [
+                            "Bird Creek Dr",
+                            "Sun Creek"
+                        ]
+                    },
+                    {
+                        "name": "houses",
+                        "attributes": [
+                            "brick",
+                            "two-story"
+                        ]
+                    },
+                    {
+                        "name": "red car hood",
+                        "attributes": [
+                            "ego vehicle"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Ego vehicle driving down a residential street at approximately 46 km/h."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle continues driving, passing parked cars on the right side of the road."
+                    },
+                    {
+                        "timestamp": "00:07",
+                        "description": "Approaching an intersection, a black SUV is seen in the middle of the road."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Ego vehicle slows down significantly as the black SUV moves into its path."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "Ego vehicle comes to a near stop (12 km/h) as the black SUV is directly in front."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Ego vehicle is stopped (0 km/h). A pedestrian is visible walking on the left side of the street."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Ego vehicle remains stopped. The pedestrian walks across the street in the background."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a car driving through a quiet suburban neighborhood on a cloudy afternoon. The car travels down a street lined with brick houses and parked vehicles, including a white pickup and a black box truck. As the car approaches an intersection marked by street signs for Bird Creek Dr and Sun Creek, a black SUV pulls out from the side or opposite direction, crossing the path. The ego vehicle slows down and stops directly behind or next to the black SUV. A pedestrian is seen walking across the street in the background while the vehicles are stopped."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 42.44,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

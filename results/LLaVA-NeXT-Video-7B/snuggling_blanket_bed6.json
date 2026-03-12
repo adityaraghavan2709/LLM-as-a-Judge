@@ -1,0 +1,89 @@
+{
+    "video_filename": "snuggling_blanket_bed6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "music"
+                ],
+                "summary": "A person is playing a game of charades in a room with a group of people."
+            },
+            "visual": {
+                "summary": "A person is seen in a room with a group of people, playing a game of charades.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "playing game",
+                            "in room"
+                        ]
+                    },
+                    {
+                        "name": "group",
+                        "attributes": [
+                            "watching game"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person starts playing charades."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "Person makes a gesture."
+                    },
+                    {
+                        "timestamp": "0:0:20",
+                        "description": "Person makes another gesture."
+                    },
+                    {
+                        "timestamp": "0:0:30",
+                        "description": "Person makes a third gesture."
+                    },
+                    {
+                        "timestamp": "0:0:40",
+                        "description": "Person makes a fourth gesture."
+                    },
+                    {
+                        "timestamp": "0:0:50",
+                        "description": "Person makes a fifth gesture."
+                    },
+                    {
+                        "timestamp": "0:0:60",
+                        "description": "Person makes a sixth gesture."
+                    },
+                    {
+                        "timestamp": "0:0:70",
+                        "description": "Person makes a seventh gesture."
+                    },
+                    {
+                        "timestamp": "0:0:80",
+                        "description": "Person makes an eighth gesture."
+                    },
+                    {
+                        "timestamp": "0:0:90",
+                        "description": "Person makes a ninth gesture."
+                    },
+                    {
+                        "timestamp": "0:0:1000",
+                        "description": "Person makes a tenth gesture."
+                    }
+                ]
+            },
+            "searchable_text": "A person playing charades in an indoor setting with a group of people watching."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 28.89,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.81
+    }
+}

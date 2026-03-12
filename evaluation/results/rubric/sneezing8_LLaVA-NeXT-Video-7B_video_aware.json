@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sneezing8",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person performing an action. The scene_type 'Indoor' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The visual summary and object descriptions are generally accurate. The man is indeed sitting on a bed and appears to be eating. However, the description 'food' is vague, and the action 'The man starts eating food' is a bit simplistic given the multiple frames showing him eating."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The visual summary captures the main action. However, the audio cues are speculative ('conversation', 'laughter') as there is no audio provided. The description of the man's actions could be more detailed, as he is seen in various stages of eating and interacting with the food."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 1,
+      "reasoning": "Only one action is described with a timestamp, and it's a very general 'starts eating'. The video shows multiple frames of the man eating, and this temporal aspect is not captured. The timestamp '0:00:0' is also not very informative without more context."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects/actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text provides a basic summary of the video. However, it could be more descriptive by including details about the setting (e.g., 'in a room with a bed and furniture') and the specific actions of the man (e.g., 'eating from a small plate'). The speculative audio cues also detract from its quality."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person performing an action. The scene_type 'Indoor' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary and object descriptions are generally accurate. The man is indeed sitting on a bed and appears to be eating. However, the description 'food' is vague, and the action 'The man starts eating food' is a bit simplistic given the multiple frames showing him eating.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The visual summary captures the main action. However, the audio cues are speculative ('conversation', 'laughter') as there is no audio provided. The description of the man's actions could be more detailed, as he is seen in various stages of eating and interacting with the food.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 1,\n      \"reasoning\": \"Only one action is described with a timestamp, and it's a very general 'starts eating'. The video shows multiple frames of the man eating, and this temporal aspect is not captured. The timestamp '0:00:0' is also not very informative without more context.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the nested structure for modalities and objects/actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text provides a basic summary of the video. However, it could be more descriptive by including details about the setting (e.g., 'in a room with a bed and furniture') and the specific actions of the man (e.g., 'eating from a small plate'). The speculative audio cues also detract from its quality.\"\n    }\n  ]\n}\n```"
+}

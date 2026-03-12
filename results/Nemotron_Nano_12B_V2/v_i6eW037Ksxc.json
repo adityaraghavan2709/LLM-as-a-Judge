@@ -1,0 +1,117 @@
+{
+    "video_filename": "v_i6eW037Ksxc.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio present in the video."
+            },
+            "visual": {
+                "summary": "A busy multi-lane highway during daylight with moderate traffic flow, overcast skies, and urban infrastructure visible in the background.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "various colors",
+                            "sedans",
+                            "SUVs",
+                            "hatchbacks"
+                        ]
+                    },
+                    {
+                        "name": "trucks",
+                        "attributes": [
+                            "large semi-trucks",
+                            "white trailers",
+                            "red Coca-Cola trailer"
+                        ]
+                    },
+                    {
+                        "name": "traffic_signs",
+                        "attributes": [
+                            "green directional signs",
+                            "blue express lane signs",
+                            "yellow diamond-shaped signs"
+                        ]
+                    },
+                    {
+                        "name": "traffic_lights",
+                        "attributes": [
+                            "red",
+                            "yellow",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "road_markings",
+                        "attributes": [
+                            "white lane dividers",
+                            "yellow center divider",
+                            "solid white edge lines"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete structure",
+                            "pedestrian bridge"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "high-rise residential towers",
+                            "commercial structures"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "leafy green canopy"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicles maintain steady traffic flow in all lanes."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "A white van with a logo merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Brake lights activate on multiple vehicles as traffic slows."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "A red truck passes a Coca-Cola trailer in the left lane."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Traffic light turns yellow, prompting vehicles to decelerate."
+                    },
+                    {
+                        "timestamp": "01:15",
+                        "description": "A silver SUV changes lanes to overtake a red sedan."
+                    },
+                    {
+                        "timestamp": "01:30",
+                        "description": "A white van with a ladder on top exits the highway via an off-ramp."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a busy highway scene with cars, trucks, and traffic signs under an overcast sky. Vehicles move at varying speeds, with brake lights and lane changes observed. Urban buildings and greenery line the roadside, while directional signs guide drivers. The footage shows typical traffic patterns, including merging, braking, and lane transitions."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 19.38,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

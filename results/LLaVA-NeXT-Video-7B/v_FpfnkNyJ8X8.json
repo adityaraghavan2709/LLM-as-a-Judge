@@ -1,0 +1,60 @@
+{
+    "video_filename": "v_FpfnkNyJ8X8.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car engine noise",
+                    "honking",
+                    "bird chirping"
+                ],
+                "summary": "A car drives down a street with a few pedestrians and a car passes by."
+            },
+            "visual": {
+                "summary": "A car drives down a street with a few pedestrians and a car passes by.",
+                "scene_type": "Street",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: white",
+                            "make: unknown",
+                            "model: unknown"
+                        ]
+                    },
+                    {
+                        "name": "pedestrian",
+                        "attributes": [
+                            "clothing: casual",
+                            "gender: male"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "Car starts moving"
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Car passes pedestrian"
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Car passes another car"
+                    }
+                ]
+            },
+            "searchable_text": "A car drives down a street with a few pedestrians and a car passes by."
+        },
+        "index": 0
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 30.1,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

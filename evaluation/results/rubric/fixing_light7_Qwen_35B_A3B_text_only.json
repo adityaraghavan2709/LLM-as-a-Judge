@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "fixing_light7",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'hallway' scene type."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The visual summary accurately reflects the objects and actions described. The searchable text integrates information from all visual modalities. The domain 'indoor_charades' is plausible given the described actions and objects, although the actions themselves are not explicitly charades-like, the setting and objects could be used for it."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene (hallway, door, curtain, calendar, clock) and actions (person entering, reaching, holding items, inspecting) are plausible within this domain. The specific objects like 'yellow plastic bag' and 'box (media case)' are common enough to be used in charades. The 'plaid pants' attribute for the person is a bit specific and might lean more towards a general indoor scene than specifically charades, but it doesn't detract significantly from plausibility."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, incorporating details from the visual summary, objects, and actions. It provides good context for embedding-based retrieval. It could be slightly improved by explicitly mentioning the 'hallway' scene type.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The visual summary accurately reflects the objects and actions described. The searchable text integrates information from all visual modalities. The domain 'indoor_charades' is plausible given the described actions and objects, although the actions themselves are not explicitly charades-like, the setting and objects could be used for it.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene (hallway, door, curtain, calendar, clock) and actions (person entering, reaching, holding items, inspecting) are plausible within this domain. The specific objects like 'yellow plastic bag' and 'box (media case)' are common enough to be used in charades. The 'plaid pants' attribute for the person is a bit specific and might lean more towards a general indoor scene than specifically charades, but it doesn't detract significantly from plausibility.\"\n    }\n  ]\n}\n```"
+}

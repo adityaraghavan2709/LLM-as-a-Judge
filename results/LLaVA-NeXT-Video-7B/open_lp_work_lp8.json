@@ -1,0 +1,10 @@
+{
+    "video_filename": "open_lp_work_lp8.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise, indoor sounds\"],\n      \"summary\": \"A man in his bedroom, possibly working on a laptop.\"\n    },\n    \"visual\": {\n      \"summary\": \"A man in his bedroom, possibly working on a laptop.\",\n      \"scene_type\": \"Indoor\",\n      \"objects\": [\n        {\n          \"name\": \"man\",\n          \"attributes\": [\"sitting on bed, wearing pajamas\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"A man sitting on a bed, working on a laptop.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A man in his bedroom, possibly working on a laptop.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 360.91,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.09
+    }
+}

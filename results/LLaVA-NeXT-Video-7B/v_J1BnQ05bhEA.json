@@ -1,0 +1,10 @@
+{
+    "video_filename": "v_J1BnQ05bhEA.mkv",
+    "inference_output": "```json\n{\n  \"domain\": \"outdoor_dashcam\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"car horns\", \"engine revving\", \"tire squeal\"],\n      \"summary\": \"A car drives down a wet road with headlights on, passing another car.\"\n    },\n    \"visual\": {\n      \"summary\": \"A car drives down a wet road at night with headlights on, passing another car.\",\n      \"scene_type\": \"Highway at night\",\n      \"objects\": [\n        {\n          \"name\": \"car\",\n          \"attributes\": [\"wet road\", \"headlights\", \"passing another car\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"00:00:0\",\n          \"description\": \"Car drives down the road.\"\n        },\n        {\n          \"timestamp\": \"0:0:0\",\n          \"description\": \"Car passes another car.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A car drives down a wet highway at night with headlights on, passing another car.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 18.87,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

@@ -1,0 +1,107 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair7.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A woman sits at a desk reading a red book, then picks up a phone to look at it before getting up and leaving the frame.",
+                "scene_type": "home office",
+                "objects": [
+                    {
+                        "name": "woman",
+                        "attributes": [
+                            "sitting",
+                            "reading",
+                            "holding phone"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "red cover",
+                            "hardcover"
+                        ]
+                    },
+                    {
+                        "name": "computer monitor",
+                        "attributes": [
+                            "on",
+                            "displaying video"
+                        ]
+                    },
+                    {
+                        "name": "keyboard",
+                        "attributes": [
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "black",
+                            "smartphone"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white",
+                            "travel mug"
+                        ]
+                    },
+                    {
+                        "name": "desk",
+                        "attributes": [
+                            "wooden",
+                            "cluttered"
+                        ]
+                    },
+                    {
+                        "name": "papers",
+                        "attributes": [
+                            "stacked"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A woman is sitting at a desk holding a red book and reading it."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "The woman puts the book down on the desk."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "She picks up a phone and holds it up in the air."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "She puts the phone down on the desk."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "She touches her hair and face."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "She stands up and moves out of the frame to the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a woman sitting at a wooden desk in a room. She is initially holding and reading a book with a red cover. On the desk, there is a computer monitor displaying a video, a white keyboard, a stack of papers, a white travel mug, and other small items. After reading for a while, she places the book down, picks up a black smartphone, and holds it up high as if taking a photo or looking at the screen. She then puts the phone down, briefly touches her hair, and finally stands up and walks out of the camera's view to the right."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.15,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

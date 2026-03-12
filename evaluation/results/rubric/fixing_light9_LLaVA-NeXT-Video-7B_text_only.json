@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "fixing_light9",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'actions' array is missing the closing bracket ']'."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is a good summary of the visual and audio modalities, but it could be more descriptive. It lacks specific details about the man's actions or the nature of the clutter, which would improve its utility for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, and searchable text are identical, indicating good consistency. The objects listed (washing machine, dryer, pile of clothes) are consistent with the scene description. The action description, however, is a verbatim copy of the summary, which is not ideal for describing an action at a specific timestamp."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. While the scene described (a cluttered room with laundry appliances) is plausible for an indoor setting, it doesn't strongly suggest a 'charades' activity. The objects and scene are specific enough, but the connection to the domain is weak. The action description is too generic to be useful for charades."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'actions' array is missing the closing bracket ']'.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is a good summary of the visual and audio modalities, but it could be more descriptive. It lacks specific details about the man's actions or the nature of the clutter, which would improve its utility for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, and searchable text are identical, indicating good consistency. The objects listed (washing machine, dryer, pile of clothes) are consistent with the scene description. The action description, however, is a verbatim copy of the summary, which is not ideal for describing an action at a specific timestamp.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. While the scene described (a cluttered room with laundry appliances) is plausible for an indoor setting, it doesn't strongly suggest a 'charades' activity. The objects and scene are specific enough, but the connection to the domain is weak. The action description is too generic to be useful for charades.\"\n    }\n  ]\n}\n```"
+}

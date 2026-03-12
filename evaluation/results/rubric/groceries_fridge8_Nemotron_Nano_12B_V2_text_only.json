@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "groceries_fridge8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, incorporating details from both visual and audio modalities. It effectively summarizes the scene and actions, making it suitable for retrieval. It could be slightly improved by mentioning the woman's presence more explicitly in the initial sentence."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary aligns with the visual summary and actions. Objects described in the 'objects' list are implicitly or explicitly present in the actions and searchable text. The domain 'indoor_charades' is plausible given the described scene and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (refrigerator, woman, vase, shelves), and actions (opening/closing refrigerator, looking inside) are highly plausible for an 'indoor_charades' domain. The specific attributes of the refrigerator (LG brand, flower stickers, blue top panel) and the woman (blue patterned dress, gold bracelet) add to the specificity and plausibility."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, incorporating details from both visual and audio modalities. It effectively summarizes the scene and actions, making it suitable for retrieval. It could be slightly improved by mentioning the woman's presence more explicitly in the initial sentence.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary aligns with the visual summary and actions. Objects described in the 'objects' list are implicitly or explicitly present in the actions and searchable text. The domain 'indoor_charades' is plausible given the described scene and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (refrigerator, woman, vase, shelves), and actions (opening/closing refrigerator, looking inside) are highly plausible for an 'indoor_charades' domain. The specific attributes of the refrigerator (LG brand, flower stickers, blue top panel) and the woman (blue patterned dress, gold bracelet) add to the specificity and plausibility.\"\n    }\n  ]\n}\n```"
+}

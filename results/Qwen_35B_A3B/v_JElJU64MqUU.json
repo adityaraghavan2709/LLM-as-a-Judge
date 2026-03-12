@@ -1,0 +1,110 @@
+{
+    "video_filename": "v_JElJU64MqUU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A dashcam recording from a stationary vehicle in a sunny shopping center parking lot, capturing a gold sedan reversing and other vehicles maneuvering nearby.",
+                "scene_type": "Shopping center parking lot",
+                "objects": [
+                    {
+                        "name": "gold sedan",
+                        "attributes": [
+                            "reversing",
+                            "BMW"
+                        ]
+                    },
+                    {
+                        "name": "yellow jeep",
+                        "attributes": [
+                            "parked",
+                            "suv"
+                        ]
+                    },
+                    {
+                        "name": "grey suv",
+                        "attributes": [
+                            "driving away",
+                            "honda cr-v"
+                        ]
+                    },
+                    {
+                        "name": "red pickup truck",
+                        "attributes": [
+                            "parked"
+                        ]
+                    },
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "parked",
+                            "volkswagen"
+                        ]
+                    },
+                    {
+                        "name": "five guys",
+                        "attributes": [
+                            "restaurant",
+                            "sign"
+                        ]
+                    },
+                    {
+                        "name": "hotworx",
+                        "attributes": [
+                            "gym",
+                            "sign"
+                        ]
+                    },
+                    {
+                        "name": "noodles & company",
+                        "attributes": [
+                            "restaurant",
+                            "sign"
+                        ]
+                    },
+                    {
+                        "name": "chili's",
+                        "attributes": [
+                            "restaurant",
+                            "sign"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The video starts with a view of a parking lot with a gold sedan in the center lane."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The gold sedan reverses out of its parking spot."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The camera pans to the right, revealing a yellow jeep and a grey suv driving away."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The camera continues to pan right, showing a red pickup truck and a white sedan parked."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "The camera car remains stationary, observing the parking lot."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a stationary vehicle in a sunny outdoor shopping center parking lot. The video captures a gold BMW sedan reversing out of a parking spot in front of the camera. As the sedan pulls out, the camera pans to the right, revealing a yellow Jeep Wrangler parked nearby, a grey Honda CR-V driving away down the lane, and a red pickup truck parked next to a white Volkswagen sedan. Storefronts for Five Guys, HotWorx, Noodles & Company, and Chili's are visible in the background under a clear blue sky."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 15.5,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

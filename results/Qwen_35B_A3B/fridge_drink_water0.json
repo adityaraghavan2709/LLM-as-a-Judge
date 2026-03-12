@@ -1,0 +1,125 @@
+{
+    "video_filename": "fridge_drink_water0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "fridge door opening",
+                    "pouring liquid",
+                    "cup clinking",
+                    "footsteps"
+                ],
+                "summary": "Ambient kitchen sounds likely present, including appliance noises and movement."
+            },
+            "visual": {
+                "summary": "A person in a green sweater is in a kitchen, preparing a drink and sitting down to consume it.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "green sweater",
+                        "attributes": [
+                            "long sleeve",
+                            "knit"
+                        ]
+                    },
+                    {
+                        "name": "black leggings",
+                        "attributes": [
+                            "tight-fitting"
+                        ]
+                    },
+                    {
+                        "name": "pink sneakers",
+                        "attributes": [
+                            "athletic"
+                        ]
+                    },
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "appliance"
+                        ]
+                    },
+                    {
+                        "name": "cabinets",
+                        "attributes": [
+                            "wooden",
+                            "upper"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "wooden",
+                            "dining"
+                        ]
+                    },
+                    {
+                        "name": "chair",
+                        "attributes": [
+                            "wooden",
+                            "with cross-back"
+                        ]
+                    },
+                    {
+                        "name": "cup",
+                        "attributes": [
+                            "white",
+                            "mug"
+                        ]
+                    },
+                    {
+                        "name": "carton",
+                        "attributes": [
+                            "milk or juice"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Close-up shot of a green sweater sleeve."
+                    },
+                    {
+                        "timestamp": "00:02",
+                        "description": "Person standing in the kitchen, facing away from the camera."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person reaching into the upper kitchen cabinets."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person opening the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "Person pouring liquid from a carton into a cup."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "Person sitting down at the wooden table."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person drinking from the cup."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "Person walking towards the camera."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a green sweater and black leggings is in a kitchen. They start by reaching into the cabinets, then open the refrigerator to retrieve a carton. They pour a drink into a cup, sit down at a wooden table, and take a sip. Finally, they stand up and walk towards the camera."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 20.41,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fridge_drink_water2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text is descriptive and provides a good overview of the visual and audio elements. It's comprehensive enough for embedding-based retrieval, though it could be slightly more detailed by incorporating specific object attributes mentioned in the visual section (e.g., 'red cup', 'yellow sponge-like object')."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is somewhat loosely supported by the content. While the actions are plausible in a kitchen, they don't inherently suggest charades. The audio cues ('clinking of cup', 'microwave beep', 'possible speech') and visual summary align well with the detailed objects and actions. The searchable text accurately reflects the visual and audio information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades', but the described actions (drinking from a cup, using a sponge near the stove, bending down) are very generic kitchen activities and don't strongly suggest a charades game. While plausible in a kitchen, they lack the specificity or unusual nature that might be expected for a charades context. The 'yellow object' being 'sponge-like' is also a bit vague for a charades clue."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text is descriptive and provides a good overview of the visual and audio elements. It's comprehensive enough for embedding-based retrieval, though it could be slightly more detailed by incorporating specific object attributes mentioned in the visual section (e.g., 'red cup', 'yellow sponge-like object').\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is somewhat loosely supported by the content. While the actions are plausible in a kitchen, they don't inherently suggest charades. The audio cues ('clinking of cup', 'microwave beep', 'possible speech') and visual summary align well with the detailed objects and actions. The searchable text accurately reflects the visual and audio information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades', but the described actions (drinking from a cup, using a sponge near the stove, bending down) are very generic kitchen activities and don't strongly suggest a charades game. While plausible in a kitchen, they lack the specificity or unusual nature that might be expected for a charades context. The 'yellow object' being 'sponge-like' is also a bit vague for a charades clue.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_cQtnMzZDeIg",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'outdoor_dashcam' and the scene type 'suburban road transitioning to urban intersection' accurately reflects the visual content."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects and their attributes are generally accurate. However, the specific make and model of the SUV ('Honda CR-V') is not definitively identifiable from the provided frames. The description of 'traffic lights' being red and the car stopping at an intersection is accurate for the later frames, but the initial action descriptions don't fully capture the progression to that point. The mention of 'silver sedan and a white SUV' in the searchable text is not clearly visible or identifiable in the provided frames."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "Most major visual elements are captured. The audio cues are plausible for a dashcam recording. However, the description of actions could be more detailed to fully capture the progression of the drive and the approach to the intersection."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 3,
+      "reasoning": "Timestamps are provided for actions, which is good. However, the timestamps are very broad ('00:00', '00:10', etc.) and don't offer fine-grained temporal detail. The progression of events could be more precisely linked to specific moments in time."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good overview of the video content, describing the environment, the main vehicle, and the transition to an urban setting. It is descriptive and useful for retrieval. However, it includes some details ('silver sedan and a white SUV') that are not clearly discernible in the provided frames, which slightly reduces its accuracy."
+    }
+  ],
+  "average_score": 4.166666666666667,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'outdoor_dashcam' and the scene type 'suburban road transitioning to urban intersection' accurately reflects the visual content.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects and their attributes are generally accurate. However, the specific make and model of the SUV ('Honda CR-V') is not definitively identifiable from the provided frames. The description of 'traffic lights' being red and the car stopping at an intersection is accurate for the later frames, but the initial action descriptions don't fully capture the progression to that point. The mention of 'silver sedan and a white SUV' in the searchable text is not clearly visible or identifiable in the provided frames.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"Most major visual elements are captured. The audio cues are plausible for a dashcam recording. However, the description of actions could be more detailed to fully capture the progression of the drive and the approach to the intersection.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 3,\n      \"reasoning\": \"Timestamps are provided for actions, which is good. However, the timestamps are very broad ('00:00', '00:10', etc.) and don't offer fine-grained temporal detail. The progression of events could be more precisely linked to specific moments in time.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good overview of the video content, describing the environment, the main vehicle, and the transition to an urban setting. It is descriptive and useful for retrieval. However, it includes some details ('silver sedan and a white SUV') that are not clearly discernible in the provided frames, which slightly reduces its accuracy.\"\n    }\n  ]\n}\n```"
+}

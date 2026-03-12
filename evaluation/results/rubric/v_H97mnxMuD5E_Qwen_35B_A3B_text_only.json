@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_35B_A3B",
+  "video_name": "v_H97mnxMuD5E",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is comprehensive, accurately summarizing the visual and audio elements. It includes key objects, actions, and scene descriptions, making it highly effective for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene_type, objects, and actions described. The searchable_text accurately reflects the visual summary and the actions detailed in the 'actions' array. Audio cues and summary also fit the context of a dashcam recording."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scenario, objects (ego vehicle, white pickup truck, man exiting, other vehicles, road, guardrail, trees, traffic lights), and actions (navigating traffic, passing a stopped vehicle, driver exiting) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'floral shirt', 'Toyota Sienna', and 'Tesla Model Y' add to the specificity."
+    }
+  ],
+  "average_score": 5.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is comprehensive, accurately summarizing the visual and audio elements. It includes key objects, actions, and scene descriptions, making it highly effective for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The domain 'outdoor_dashcam' aligns perfectly with the scene_type, objects, and actions described. The searchable_text accurately reflects the visual summary and the actions detailed in the 'actions' array. Audio cues and summary also fit the context of a dashcam recording.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scenario, objects (ego vehicle, white pickup truck, man exiting, other vehicles, road, guardrail, trees, traffic lights), and actions (navigating traffic, passing a stopped vehicle, driver exiting) are highly plausible and specific for an 'outdoor_dashcam' domain. The details like 'floral shirt', 'Toyota Sienna', and 'Tesla Model Y' add to the specificity.\"\n    }\n  ]\n}\n```"
+}

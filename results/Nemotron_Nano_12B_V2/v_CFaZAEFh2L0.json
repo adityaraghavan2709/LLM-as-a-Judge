@@ -1,0 +1,85 @@
+{
+    "video_filename": "v_CFaZAEFh2L0.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues; ambient highway noise present."
+            },
+            "visual": {
+                "summary": "A vehicle travels along a multi-lane highway during daylight, passing through urban and suburban areas with visible traffic, road signs, and natural surroundings.",
+                "scene_type": "Highway during daylight",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white SUV",
+                            "blue sedan",
+                            "gray sedan",
+                            "black SUV"
+                        ]
+                    },
+                    {
+                        "name": "highway infrastructure",
+                        "attributes": [
+                            "concrete barriers",
+                            "metal fencing",
+                            "overhead signs",
+                            "exit ramps"
+                        ]
+                    },
+                    {
+                        "name": "vegetation",
+                        "attributes": [
+                            "tall trees",
+                            "ivy-covered walls",
+                            "dry grass"
+                        ]
+                    },
+                    {
+                        "name": "sky",
+                        "attributes": [
+                            "clear blue",
+                            "no clouds"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "01:57:21",
+                        "description": "White SUV merges into the right lane from the left lane."
+                    },
+                    {
+                        "timestamp": "01:57:25",
+                        "description": "Vehicle passes a green highway sign indicating 'Dominican University Next Exit'."
+                    },
+                    {
+                        "timestamp": "01:57:31",
+                        "description": "Blue sedan crosses a pedestrian crossing on the right side of the highway."
+                    },
+                    {
+                        "timestamp": "01:57:35",
+                        "description": "Gray sedan exits the highway via a ramp marked with a white arrow."
+                    },
+                    {
+                        "timestamp": "01:57:41",
+                        "description": "Vehicle approaches a large overhead sign indicating 'Central San Rafael' with directional arrows."
+                    },
+                    {
+                        "timestamp": "01:57:47",
+                        "description": "Traffic slows as the vehicle approaches a tunnel entrance."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "On June 8, 2025, at 01:57:19 AM, a vehicle travels at 56 MPH on a highway with coordinates N 37.980355 W 122.521436. The scene includes a white SUV merging lanes, a blue sedan crossing a pedestrian path, and a gray sedan exiting via a ramp. The highway features concrete barriers, metal fencing, and overhead signs directing to Dominican University and Central San Rafael. The environment includes tall trees, ivy-covered walls, and clear blue skies. The vehicle passes through urban and suburban areas, with traffic slowing near a tunnel entrance."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.27,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

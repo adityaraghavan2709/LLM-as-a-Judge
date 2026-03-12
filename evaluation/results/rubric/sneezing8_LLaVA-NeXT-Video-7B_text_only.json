@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sneezing8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their expected data types."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and accurately reflects the content described in the audio and visual summaries. It's good for retrieval, but could potentially be more detailed by incorporating object attributes or specific actions if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary, visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is plausible for the described scene. However, the 'food' is listed as an attribute of the 'man' object, which is slightly awkward; it would be better as a separate object or described in the action."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible for a person eating food on a bed. The described scene and actions are specific enough to be relevant to this domain. It's not overly generic."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their expected data types.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and accurately reflects the content described in the audio and visual summaries. It's good for retrieval, but could potentially be more detailed by incorporating object attributes or specific actions if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary, visual summary, objects, actions, and searchable text are largely consistent. The domain 'indoor_charades' is plausible for the described scene. However, the 'food' is listed as an attribute of the 'man' object, which is slightly awkward; it would be better as a separate object or described in the action.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for a person eating food on a bed. The described scene and actions are specific enough to be relevant to this domain. It's not overly generic.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,99 @@
+{
+    "video_filename": "sitting_couch_watch_tv4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio information available."
+            },
+            "visual": {
+                "summary": "A young person sits on a couch in a living room while another individual enters holding a cardboard box and approaches the coffee table.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "grey",
+                            "sectional"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "wooden",
+                            "rectangular"
+                        ]
+                    },
+                    {
+                        "name": "fireplace",
+                        "attributes": [
+                            "stone",
+                            "wooden mantel"
+                        ]
+                    },
+                    {
+                        "name": "television",
+                        "attributes": [
+                            "on",
+                            "blue screen"
+                        ]
+                    },
+                    {
+                        "name": "mugs",
+                        "attributes": [
+                            "yellow",
+                            "white"
+                        ]
+                    },
+                    {
+                        "name": "box",
+                        "attributes": [
+                            "cardboard"
+                        ]
+                    },
+                    {
+                        "name": "bunting",
+                        "attributes": [
+                            "colorful",
+                            "flags"
+                        ]
+                    },
+                    {
+                        "name": "blinds",
+                        "attributes": [
+                            "closed",
+                            "wooden"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A boy in a yellow shirt sits on a grey couch, looking towards the right."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "A person wearing a dark hoodie enters from the left holding a cardboard box."
+                    },
+                    {
+                        "timestamp": "00:12",
+                        "description": "The person bends over near the coffee table, appearing to place or retrieve something."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person stands upright, still holding the box near the table."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A video showing a living room scene where a boy in a yellow shirt sits on a couch. Later, a person enters holding a cardboard box, walks to the coffee table, bends down, and stands back up. The room features a stone fireplace with colorful bunting, a TV with a blue screen, and a coffee table with mugs on it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.47,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

@@ -1,0 +1,120 @@
+{
+    "video_filename": "v_k1Ah1wQxavs.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "traffic noise",
+                    "engine hum",
+                    "wind noise"
+                ],
+                "summary": "Ambient highway driving sounds, likely including engine noise and wind, typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle driving on a multi-lane highway in sunny weather, navigating through moderate to slow-moving traffic consisting of various cars and large trucks.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "blue Hyundai Tucson",
+                        "attributes": [
+                            "SUV",
+                            "in front",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "white semi-trailer",
+                        "attributes": [
+                            "J.B. Hunt",
+                            "360box",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "black Jeep Grand Cherokee",
+                        "attributes": [
+                            "SUV",
+                            "right lane",
+                            "license plate visible"
+                        ]
+                    },
+                    {
+                        "name": "blue shipping container truck",
+                        "attributes": [
+                            "Seaco",
+                            "left lane",
+                            "large"
+                        ]
+                    },
+                    {
+                        "name": "white Toyota Corolla",
+                        "attributes": [
+                            "sedan",
+                            "ahead"
+                        ]
+                    },
+                    {
+                        "name": "tanker truck",
+                        "attributes": [
+                            "silver",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "Toyota Camry",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "overhead highway signs",
+                        "attributes": [
+                            "green",
+                            "I-355 North/South"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle is driving behind a blue Hyundai Tucson on a highway."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Traffic appears to slow down or stop; a white semi-truck is visible in the right lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The ego vehicle is stationary or moving very slowly behind the blue Hyundai."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The ego vehicle is now behind a black Jeep Grand Cherokee in the right lane."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "A large tanker truck is visible in the left lane next to the black Jeep."
+                    },
+                    {
+                        "timestamp": "00:55",
+                        "description": "The ego vehicle is now behind a white sedan, with a large blue Seaco container truck in the left lane."
+                    },
+                    {
+                        "timestamp": "01:10",
+                        "description": "The vehicle approaches an overhead sign for I-355 North and South while following the white sedan."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle driving on a sunny highway. The video starts with the car following a blue Hyundai Tucson. Traffic is slow, with a white J.B. Hunt semi-truck in the right lane. The perspective shifts, and the car is later seen behind a black Jeep Grand Cherokee. A large blue Seaco shipping container truck is in the left lane. The car eventually follows a white Toyota Corolla towards an overhead sign for I-355 North and South."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 29.51,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

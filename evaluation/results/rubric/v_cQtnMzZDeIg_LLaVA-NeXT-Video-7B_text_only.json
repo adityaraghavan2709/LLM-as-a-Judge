@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_cQtnMzZDeIg",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output strictly adheres to the provided schema, including all required fields and their expected structure."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 2,
+      "reasoning": "The searchable_text is very generic ('A busy city street with cars and pedestrians.') and lacks the detail present in the visual summary or object descriptions. It would not be very effective for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "The audio summary and visual summary are identical, which is good. The audio cues ('car horns', 'engine revving', 'tire noise') align with the 'outdoor_dashcam' domain and the described scene. However, the actions are repetitive and lack specific detail, and the searchable_text is less descriptive than the visual summary."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is plausible. The audio cues are appropriate for this domain. The objects described (car, pedestrian, vehicle) and their attributes (specific car make/model, pedestrian details) are plausible for a dashcam recording. The scene type 'City street' is also fitting. The actions are a bit too generic to be highly plausible for a dashcam recording which often captures specific events."
+    }
+  ],
+  "average_score": 3.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output strictly adheres to the provided schema, including all required fields and their expected structure.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 2,\n      \"reasoning\": \"The searchable_text is very generic ('A busy city street with cars and pedestrians.') and lacks the detail present in the visual summary or object descriptions. It would not be very effective for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"The audio summary and visual summary are identical, which is good. The audio cues ('car horns', 'engine revving', 'tire noise') align with the 'outdoor_dashcam' domain and the described scene. However, the actions are repetitive and lack specific detail, and the searchable_text is less descriptive than the visual summary.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is plausible. The audio cues are appropriate for this domain. The objects described (car, pedestrian, vehicle) and their attributes (specific car make/model, pedestrian details) are plausible for a dashcam recording. The scene type 'City street' is also fitting. The actions are a bit too generic to be highly plausible for a dashcam recording which often captures specific events.\"\n    }\n  ]\n}\n```"
+}

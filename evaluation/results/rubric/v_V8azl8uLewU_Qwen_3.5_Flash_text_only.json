@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_V8azl8uLewU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the scene, including the road conditions, surrounding environment, specific objects, and the man's actions. It could be slightly improved by mentioning the construction zones more explicitly as they are a significant detail."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The fields are generally consistent. The visual summary aligns with the objects and actions described. The searchable text reflects the visual summary. The domain 'outdoor_dashcam' is consistent with the scene type and objects. However, the 'man' object has attributes 'standing' and 'walking', which is fine, but the actions only describe 'standing' and then 'walking', which is good. The 'silver sedan' is described as 'parked' and 'off-road', and the action confirms it's parked on the embankment. The 'Welcome Home sign' is mentioned in objects but not in the summary or searchable text, which is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. Driving on a multi-lane road with construction, commercial buildings (Ross, Five Below), other vehicles, and an unusual scene of a car parked off-road with a person nearby are all common occurrences captured by dashcams. The specific details like 'orange construction barrels', 'power lines', and the 'Ross sign' add to the realism."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, summarizing the key visual elements and actions. It effectively captures the scene, including the road conditions, surrounding environment, specific objects, and the man's actions. It could be slightly improved by mentioning the construction zones more explicitly as they are a significant detail.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The fields are generally consistent. The visual summary aligns with the objects and actions described. The searchable text reflects the visual summary. The domain 'outdoor_dashcam' is consistent with the scene type and objects. However, the 'man' object has attributes 'standing' and 'walking', which is fine, but the actions only describe 'standing' and then 'walking', which is good. The 'silver sedan' is described as 'parked' and 'off-road', and the action confirms it's parked on the embankment. The 'Welcome Home sign' is mentioned in objects but not in the summary or searchable text, which is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. Driving on a multi-lane road with construction, commercial buildings (Ross, Five Below), other vehicles, and an unusual scene of a car parked off-road with a person nearby are all common occurrences captured by dashcams. The specific details like 'orange construction barrels', 'power lines', and the 'Ross sign' add to the realism.\"\n    }\n  ]\n}\n```"
+}

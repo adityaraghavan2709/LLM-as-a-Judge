@@ -1,0 +1,97 @@
+{
+    "video_filename": "v_jF4l9OtrqgY.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "heavy rain",
+                    "road noise",
+                    "wind noise",
+                    "engine hum"
+                ],
+                "summary": "The audio consists of the ambient sounds of a vehicle driving on a highway during a heavy rainstorm, including the sound of rain hitting the vehicle and tires on wet pavement."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a drive along a wet highway during a heavy rainstorm, navigating through a construction zone marked by orange barrels and passing under green overhead signs.",
+                "scene_type": "Highway during a rainstorm",
+                "objects": [
+                    {
+                        "name": "orange construction barrels",
+                        "attributes": [
+                            "striped",
+                            "lining the road",
+                            "construction zone"
+                        ]
+                    },
+                    {
+                        "name": "white semi-trucks",
+                        "attributes": [
+                            "parked or moving slowly",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "grey SUV",
+                        "attributes": [
+                            "ahead",
+                            "brake lights on"
+                        ]
+                    },
+                    {
+                        "name": "green highway signs",
+                        "attributes": [
+                            "overhead",
+                            "Michigan City",
+                            "La Porte"
+                        ]
+                    },
+                    {
+                        "name": "raindrops",
+                        "attributes": [
+                            "on windshield",
+                            "obscuring view"
+                        ]
+                    },
+                    {
+                        "name": "concrete barriers",
+                        "attributes": [
+                            "median",
+                            "right side"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The vehicle drives past a long line of orange construction barrels on the right side of the road."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "The vehicle passes under a green overhead highway sign indicating directions for Michigan City and La Porte."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "A grey SUV is visible driving in the lane ahead of the camera vehicle."
+                    },
+                    {
+                        "timestamp": "00:33",
+                        "description": "The grey SUV ahead has its brake lights illuminated as traffic slows."
+                    },
+                    {
+                        "timestamp": "00:36",
+                        "description": "The camera vehicle is following closely behind the grey SUV."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video recorded on June 18, 2025, at 3:58 PM showing a vehicle driving on a multi-lane highway during heavy rain. The windshield is covered in raindrops, creating a blurred effect. The road surface is wet and reflective. The vehicle is driving through a construction zone, marked by a continuous line of orange and white striped barrels on the right side. Overhead green highway signs are visible, displaying directions for '20 West Michigan City' and '80 South La Porte'. Other traffic includes white semi-trucks on the left and a grey SUV driving ahead in the same lane. The sky is overcast and grey, indicating stormy weather conditions."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 26.7,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

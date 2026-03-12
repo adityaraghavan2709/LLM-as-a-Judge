@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "snuggling_blanket_bed5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by mentioning the specific clothing items and the act of folding, which are detailed in the visual summary and actions."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'indoor_charades' is plausible given the actions. The visual summary aligns well with the detailed actions and objects. The audio cues are generic but don't contradict the visual. The searchable text reflects the visual summary, though it could be more detailed. The 'wardrobe' is mentioned as an object but not explicitly interacted with in the actions, which is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The actions described (packing clothes, lying on the bed) are plausible for an 'indoor_charades' domain, especially if the charade involves packing or preparing to leave. The specific clothing items and the bedroom setting add to the plausibility. The 'top of cabinet' attribute for the wardrobe is a bit unusual but not impossible."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by mentioning the specific clothing items and the act of folding, which are detailed in the visual summary and actions.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the actions. The visual summary aligns well with the detailed actions and objects. The audio cues are generic but don't contradict the visual. The searchable text reflects the visual summary, though it could be more detailed. The 'wardrobe' is mentioned as an object but not explicitly interacted with in the actions, which is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The actions described (packing clothes, lying on the bed) are plausible for an 'indoor_charades' domain, especially if the charade involves packing or preparing to leave. The specific clothing items and the bedroom setting add to the plausibility. The 'top of cabinet' attribute for the wardrobe is a bit unusual but not impossible.\"\n    }\n  ]\n}\n```"
+}

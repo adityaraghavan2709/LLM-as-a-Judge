@@ -1,0 +1,117 @@
+{
+    "video_filename": "v_cQtnMzZDeIg.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire road noise",
+                    "wind noise"
+                ],
+                "summary": "Ambient sounds of driving, including engine noise and tires on pavement, typical of a dashcam recording."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving along a tree-lined road, following a black SUV, and eventually stopping at a red light at an urban intersection with high-rise buildings.",
+                "scene_type": "suburban road transitioning to urban intersection",
+                "objects": [
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving",
+                            "in front",
+                            "Honda CR-V"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "curved",
+                            "two-lane"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "lush",
+                            "lining the road"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "hanging",
+                            "intersection"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "high-rise",
+                            "residential",
+                            "concrete"
+                        ]
+                    },
+                    {
+                        "name": "guardrail",
+                        "attributes": [
+                            "metal",
+                            "side of road"
+                        ]
+                    },
+                    {
+                        "name": "bus stop",
+                        "attributes": [
+                            "shelter",
+                            "sidewalk"
+                        ]
+                    },
+                    {
+                        "name": "signs",
+                        "attributes": [
+                            "green highway sign",
+                            "yellow chevron"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The camera car follows a black SUV along a curving road lined with trees."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The vehicle continues driving, passing streetlights and a guardrail on the right."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "The car approaches a green highway sign indicating 'Eglinton Ave East Keep Right'."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "The road widens and the car approaches an intersection with traffic lights."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "The camera car comes to a stop at a red traffic light."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The car remains stopped at the intersection, waiting for the light to change."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a drive on a sunny day. The video starts on a two-lane road surrounded by dense green trees. The camera vehicle is following a black SUV. As the video progresses, the road curves to the right, passing a metal guardrail and streetlights. A green road sign becomes visible, directing traffic towards Eglinton Ave East. The environment transitions from a wooded area to a more urban setting with tall apartment buildings visible in the distance. The vehicle approaches a major intersection with traffic lights. The traffic lights are red, and the camera car slows down and comes to a complete stop. Other vehicles, including a silver sedan and a white SUV, are visible at the intersection. A bus stop shelter is visible on the right sidewalk."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 20.7,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

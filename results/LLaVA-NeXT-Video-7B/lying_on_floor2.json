@@ -1,0 +1,53 @@
+{
+    "video_filename": "lying_on_floor2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "footsteps",
+                    "door opening"
+                ],
+                "summary": "A person is opening a door and a woman is holding a cup."
+            },
+            "visual": {
+                "summary": "A person is opening a door and a woman is holding a cup.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "standing",
+                            "holding cup"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "opening"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "Person opens door"
+                    },
+                    {
+                        "timestamp": "0:0:0",
+                        "description": "Woman holds cup"
+                    }
+                ]
+            },
+            "searchable_text": "Person opens door, woman holds cup."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 398.32,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.11
+    }
+}

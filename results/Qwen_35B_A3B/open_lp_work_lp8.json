@@ -1,0 +1,94 @@
+{
+    "video_filename": "open_lp_work_lp8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio is available for analysis."
+            },
+            "visual": {
+                "summary": "A person in pajamas sits on a bed in a room with cinder block walls and opens a laptop to use it.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "person",
+                        "attributes": [
+                            "wearing dark t-shirt",
+                            "wearing blue patterned pajama pants"
+                        ]
+                    },
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "messy",
+                            "blue bedding"
+                        ]
+                    },
+                    {
+                        "name": "laptop",
+                        "attributes": [
+                            "black",
+                            "closed",
+                            "open"
+                        ]
+                    },
+                    {
+                        "name": "table",
+                        "attributes": [
+                            "small",
+                            "wooden"
+                        ]
+                    },
+                    {
+                        "name": "poster",
+                        "attributes": [
+                            "on wall"
+                        ]
+                    },
+                    {
+                        "name": "shelves",
+                        "attributes": [
+                            "white",
+                            "on left"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A person stands near a bed, facing away from the camera."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The person bends over the bed, appearing to adjust the bedding or pick something up."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The person sits down on the edge of the bed."
+                    },
+                    {
+                        "timestamp": "00:11",
+                        "description": "The person reaches for a laptop on a small table next to the bed."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "The person places the laptop on their lap and opens it."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The person looks at the laptop screen and appears to be typing or using the trackpad."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A person wearing a dark t-shirt and blue patterned pajama pants is in a room with white cinder block walls. They stand near a bed, bend over to adjust bedding, then sit down on the edge of the bed. They pick up a black laptop from a small wooden table, place it on their lap, open it, and begin using it."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.98,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

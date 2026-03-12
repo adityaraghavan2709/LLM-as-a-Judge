@@ -1,0 +1,84 @@
+{
+    "video_filename": "v_zQz4q3-W7Z4.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No significant audio cues detected."
+            },
+            "visual": {
+                "summary": "A red Jeep with a yellow license plate drives on a multi-lane highway surrounded by dense green trees under a clear blue sky. Other vehicles, including white and black cars, are visible in adjacent lanes, some merging or exiting. The road features yellow lane markings and a metal guardrail on the right side.",
+                "scene_type": "Highway during daylight",
+                "objects": [
+                    {
+                        "name": "Jeep",
+                        "attributes": [
+                            "red",
+                            "SUV",
+                            "yellow license plate (HTZ-2067)"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "dense",
+                            "line both sides of the highway"
+                        ]
+                    },
+                    {
+                        "name": "highway",
+                        "attributes": [
+                            "multi-lane",
+                            "yellow lane markings",
+                            "metal guardrail"
+                        ]
+                    },
+                    {
+                        "name": "other vehicles",
+                        "attributes": [
+                            "white cars",
+                            "black cars",
+                            "SUVs"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "13:54:46",
+                        "description": "Red Jeep enters the frame from the left, driving in the left lane."
+                    },
+                    {
+                        "timestamp": "13:54:50",
+                        "description": "A silver sedan overtakes the red Jeep in the right lane."
+                    },
+                    {
+                        "timestamp": "13:54:52",
+                        "description": "A white SUV exits the highway via the right-side exit ramp."
+                    },
+                    {
+                        "timestamp": "13:54:54",
+                        "description": "The red Jeep passes a road sign with a diamond-shaped back."
+                    },
+                    {
+                        "timestamp": "13:54:56",
+                        "description": "A black SUV merges into the left lane from the right."
+                    },
+                    {
+                        "timestamp": "13:54:58",
+                        "description": "The red Jeep continues driving steadily, maintaining its lane."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A red Jeep with a yellow license plate is driving on a busy highway surrounded by green trees under a clear blue sky. Other vehicles, including white and black cars, are seen in adjacent lanes, some merging or exiting. The road has yellow lane markings and a metal guardrail on the right side."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 15.98,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

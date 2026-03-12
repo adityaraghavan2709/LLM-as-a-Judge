@@ -1,0 +1,10 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair3.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"list of environmental sounds\"],\n      \"summary\": \"A woman is reading a book in a kitchen, with a stove and oven in the background.\"\n    },\n    \"visual\": {\n      \"summary\": \"A woman is sitting at a table in a kitchen, reading a book.\",\n      \"scene_type\": \"Kitchen\",\n      \"objects\": [\n        {\n          \"name\": \"woman\",\n          \"attributes\": [\"reading a book\"]\n        },\n        {\n          \"name\": \"book\",\n          \"attributes\": [\"opened\"]\n        },\n        {\n          \"name\": \"table\",\n          \"attributes\": [\"wooden\"]\n        },\n        {\n          \"name\": \"stove\",\n          \"attributes\": [\"black\"]\n        },\n        {\n          \"name\": \"oven\",\n          \"attributes\": [\"black\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"00:00:0\",\n          \"description\": \"The woman is sitting down and reading a book.\"\n        }\n    }\n  },\n  \"searchable_text\": \"A woman is reading a book in a kitchen, with a stove and oven in the background.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 480.84,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.14
+    }
+}

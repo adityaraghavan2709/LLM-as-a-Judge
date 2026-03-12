@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_hPcOJCDQedI",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It uses good keywords for retrieval. It could be slightly improved by incorporating more specific details from the actions, like the 'swerving to avoid collision'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The audio cues and summary are also consistent with a highway environment. The searchable text accurately reflects the visual summary and objects. A minor inconsistency is the scene type 'Highway at dawn' conflicting with the visual summary 'Sunny day highway scene' and the timestamp '07:40:17' which is typically morning but not necessarily dawn. Also, the action 'White sedan continuing straight in right lane' after exiting the highway via an off-ramp is slightly contradictory."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (cars with specific makes/models, trees, highway features, distant buildings) and actions (lane changes, swerving, exiting) are highly plausible for an 'outdoor_dashcam' domain. The audio cues also fit this domain perfectly."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It uses good keywords for retrieval. It could be slightly improved by incorporating more specific details from the actions, like the 'swerving to avoid collision'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the visual summary, scene type, objects, and actions. The audio cues and summary are also consistent with a highway environment. The searchable text accurately reflects the visual summary and objects. A minor inconsistency is the scene type 'Highway at dawn' conflicting with the visual summary 'Sunny day highway scene' and the timestamp '07:40:17' which is typically morning but not necessarily dawn. Also, the action 'White sedan continuing straight in right lane' after exiting the highway via an off-ramp is slightly contradictory.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (cars with specific makes/models, trees, highway features, distant buildings) and actions (lane changes, swerving, exiting) are highly plausible for an 'outdoor_dashcam' domain. The audio cues also fit this domain perfectly.\"\n    }\n  ]\n}\n```"
+}

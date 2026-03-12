@@ -1,0 +1,157 @@
+{
+    "video_filename": "v_wpLE1KP9H7Y.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "wind noise",
+                    "tire noise on pavement"
+                ],
+                "summary": "Ambient driving sounds including engine noise and wind, typical of a car moving at moderate speeds on a residential street."
+            },
+            "visual": {
+                "summary": "A dashcam view of a vehicle turning left at an intersection in a sunny suburban neighborhood and accelerating down a multi-lane road before slowing down.",
+                "scene_type": "Suburban residential street",
+                "objects": [
+                    {
+                        "name": "Ego vehicle",
+                        "attributes": [
+                            "moving",
+                            "accelerating",
+                            "decelerating"
+                        ]
+                    },
+                    {
+                        "name": "White box truck",
+                        "attributes": [
+                            "parked",
+                            "side street"
+                        ]
+                    },
+                    {
+                        "name": "White SUV",
+                        "attributes": [
+                            "parked",
+                            "side street"
+                        ]
+                    },
+                    {
+                        "name": "Silver pickup truck",
+                        "attributes": [
+                            "oncoming",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "White SUV",
+                        "attributes": [
+                            "oncoming",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "Dark SUV",
+                        "attributes": [
+                            "oncoming",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "Dark SUV",
+                        "attributes": [
+                            "turning left",
+                            "side street"
+                        ]
+                    },
+                    {
+                        "name": "White utility truck",
+                        "attributes": [
+                            "oncoming",
+                            "driving"
+                        ]
+                    },
+                    {
+                        "name": "Road markings",
+                        "attributes": [
+                            "yellow lines",
+                            "crosswalk",
+                            "stop sign markings"
+                        ]
+                    },
+                    {
+                        "name": "Houses",
+                        "attributes": [
+                            "residential",
+                            "two-story"
+                        ]
+                    },
+                    {
+                        "name": "Trees",
+                        "attributes": [
+                            "palm trees",
+                            "green foliage"
+                        ]
+                    },
+                    {
+                        "name": "Power lines",
+                        "attributes": [
+                            "overhead"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "12:02:26",
+                        "description": "Ego vehicle approaches an intersection with yellow crosswalk markings."
+                    },
+                    {
+                        "timestamp": "12:02:32",
+                        "description": "Ego vehicle turns left onto a main road."
+                    },
+                    {
+                        "timestamp": "12:02:33",
+                        "description": "Ego vehicle accelerates down the road."
+                    },
+                    {
+                        "timestamp": "12:02:37",
+                        "description": "A silver pickup truck drives past in the opposite lane."
+                    },
+                    {
+                        "timestamp": "12:02:39",
+                        "description": "A white SUV drives past in the opposite lane."
+                    },
+                    {
+                        "timestamp": "12:02:41",
+                        "description": "A dark SUV drives past in the opposite lane."
+                    },
+                    {
+                        "timestamp": "12:02:43",
+                        "description": "A dark SUV turns left from a side street on the left."
+                    },
+                    {
+                        "timestamp": "12:02:47",
+                        "description": "A white utility truck drives past in the opposite lane."
+                    },
+                    {
+                        "timestamp": "12:02:49",
+                        "description": "Ego vehicle begins to decelerate."
+                    },
+                    {
+                        "timestamp": "12:02:53",
+                        "description": "Ego vehicle slows to a near stop."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam video recording a drive through a sunny suburban neighborhood. The video begins at an intersection with yellow crosswalk markings. The ego vehicle turns left onto a wide, multi-lane residential street. The weather is clear with blue skies and scattered clouds. As the vehicle accelerates, it passes several oncoming vehicles, including a silver pickup truck, a white SUV, and a white utility truck. A dark SUV is seen turning left from a side street on the left. The ego vehicle accelerates to around 37 MPH and then slows down significantly towards the end of the clip, approaching 5 MPH. The road is lined with houses, manicured hedges, and palm trees."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 46.29,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

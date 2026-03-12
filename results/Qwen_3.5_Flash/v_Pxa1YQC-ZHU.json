@@ -1,0 +1,94 @@
+{
+    "video_filename": "v_Pxa1YQC-ZHU.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "engine hum",
+                    "tire noise on pavement"
+                ],
+                "summary": "Ambient sounds of highway driving, likely including engine noise and wind, fading as the vehicle comes to a stop."
+            },
+            "visual": {
+                "summary": "Nighttime dashcam footage from a tow truck towing a sedan on a highway, showing the vehicle slowing down and pulling over to the shoulder.",
+                "scene_type": "highway at night",
+                "objects": [
+                    {
+                        "name": "tow truck",
+                        "attributes": [
+                            "camera vehicle",
+                            "towing equipment visible"
+                        ]
+                    },
+                    {
+                        "name": "sedan",
+                        "attributes": [
+                            "dark colored",
+                            "being towed",
+                            "license plate BPI-P"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "bright",
+                            "glare"
+                        ]
+                    },
+                    {
+                        "name": "headlights",
+                        "attributes": [
+                            "oncoming traffic",
+                            "bright"
+                        ]
+                    },
+                    {
+                        "name": "concrete barrier",
+                        "attributes": [
+                            "median",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "overhead sign",
+                        "attributes": [
+                            "illuminated"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Tow truck driving on highway at 69.5 mph with a sedan attached."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle speed decreasing to 62.5 mph."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Vehicle speed decreasing significantly to 16.8 mph, moving towards the right lane."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Vehicle comes to a complete stop (0.0 mph) on the shoulder."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "Amber warning lights flash on the towed vehicle and tow truck."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Nighttime dashcam video from a tow truck driving on a highway towing a dark sedan. The video starts with the truck traveling at high speed (around 69 mph). Over the course of the clip, the truck slows down progressively, moving from the main lanes to the right shoulder. The speed drops to 41 mph, then 16 mph, and finally comes to a complete stop at 0 mph. Once stopped, amber emergency lights begin flashing on the towed vehicle. The scene is illuminated by streetlights and headlights from other traffic."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 17.4,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

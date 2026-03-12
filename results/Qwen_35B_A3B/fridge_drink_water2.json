@@ -1,0 +1,76 @@
+{
+    "video_filename": "fridge_drink_water2.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "clinking of cup",
+                    "fridge door opening",
+                    "ambient kitchen noise"
+                ],
+                "summary": "Ambient sounds of a kitchen environment with a person moving around."
+            },
+            "visual": {
+                "summary": "A man in a kitchen eats, drinks from a cup, and opens the refrigerator.",
+                "scene_type": "kitchen",
+                "objects": [
+                    "man",
+                    "cup",
+                    "refrigerator",
+                    "stove",
+                    "cabinets",
+                    "sandwich",
+                    "clock",
+                    "sink"
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "A man stands in a kitchen near the stove."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "The man puts something in his mouth, possibly eating."
+                    },
+                    {
+                        "timestamp": "00:04",
+                        "description": "The man lifts a cup to his mouth."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "The man drinks from the cup."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "The man holds a piece of bread or a sandwich."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "The man drinks from the cup again."
+                    },
+                    {
+                        "timestamp": "00:14",
+                        "description": "The man opens the refrigerator door."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "The man looks inside the refrigerator."
+                    },
+                    {
+                        "timestamp": "00:16",
+                        "description": "The man closes the refrigerator door."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man wearing a grey and black hoodie is standing in a kitchen with white cabinets and appliances. He is seen eating a small item, drinking from a cup, and holding a piece of bread. He then proceeds to open the white refrigerator, looks inside, and closes the door."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 14.91,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

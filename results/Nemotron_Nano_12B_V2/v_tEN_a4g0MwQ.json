@@ -1,0 +1,82 @@
+{
+    "video_filename": "v_tEN_a4g0MwQ.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine noise",
+                    "wind",
+                    "distant birds"
+                ],
+                "summary": "Ambient road sounds with occasional natural noises"
+            },
+            "visual": {
+                "summary": "A vehicle travels along a suburban road during daylight with partly cloudy skies, passing residential areas and other vehicles.",
+                "scene_type": "suburban road during daylight",
+                "objects": [
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "multiple lanes",
+                            "white lane markings"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green foliage",
+                            "tall",
+                            "lined along road"
+                        ]
+                    },
+                    {
+                        "name": "sky",
+                        "attributes": [
+                            "partly cloudy",
+                            "sunlight breaking through"
+                        ]
+                    },
+                    {
+                        "name": "power lines",
+                        "attributes": [
+                            "overhead",
+                            "multiple cables"
+                        ]
+                    },
+                    {
+                        "name": "other vehicles",
+                        "attributes": [
+                            "cars",
+                            "trucks",
+                            "varying distances"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle accelerates from 40 MPH to 45 MPH"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Passes a speed limit sign indicating 35 MPH"
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Slows to 30 MPH approaching residential area"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording shows a vehicle driving on a suburban road during the day. The scene includes green trees lining both sides of the road, a partly cloudy sky with sunlight visible, and multiple power lines overhead. The vehicle passes other cars and trucks while maintaining speeds between 28-46 MPH. Residential houses and street signs are visible along the roadside."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.13,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

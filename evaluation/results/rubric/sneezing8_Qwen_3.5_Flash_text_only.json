@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "sneezing8",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the timestamp '00:10' in the actions array is missing quotes, making it an invalid JSON number instead of a string. This is a minor syntax error."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 5,
+      "reasoning": "The searchable_text is highly comprehensive, descriptive, and includes details about the setting, the person's attire, actions, and surrounding objects. This makes it excellent for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are generally consistent. The domain 'indoor_charades' is plausible for the described scene. However, the object 'cross' with attributes 'religious' and 'on table' is mentioned in the objects list but not explicitly in the visual summary or actions, and its presence in a charades context might be less common than other objects. The searchable text mentions 'marble floor' which is not reflected in the visual summary or object list."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'indoor_charades'. The described scene of a person in a bedroom performing actions like eating and looking in a mirror is plausible for charades. The objects listed are common household items. The inclusion of a 'cross' might be slightly less typical for a general charades game unless it's a specific clue, but it doesn't render the scene implausible. The actions are clear and observable."
+    }
+  ],
+  "average_score": 4.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the timestamp '00:10' in the actions array is missing quotes, making it an invalid JSON number instead of a string. This is a minor syntax error.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 5,\n      \"reasoning\": \"The searchable_text is highly comprehensive, descriptive, and includes details about the setting, the person's attire, actions, and surrounding objects. This makes it excellent for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are generally consistent. The domain 'indoor_charades' is plausible for the described scene. However, the object 'cross' with attributes 'religious' and 'on table' is mentioned in the objects list but not explicitly in the visual summary or actions, and its presence in a charades context might be less common than other objects. The searchable text mentions 'marble floor' which is not reflected in the visual summary or object list.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'indoor_charades'. The described scene of a person in a bedroom performing actions like eating and looking in a mirror is plausible for charades. The objects listed are common household items. The inclusion of a 'cross' might be slightly less typical for a general charades game unless it's a specific clue, but it doesn't render the scene implausible. The actions are clear and observable.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,125 @@
+{
+    "video_filename": "v_tMvGV-O7Ao4.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "wind noise",
+                    "tire road noise"
+                ],
+                "summary": "Continuous ambient sounds of driving on a rural highway, including engine noise and wind."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a drive along a rural two-lane highway on a sunny day, passing through fields, small settlements, and construction zones.",
+                "scene_type": "rural highway",
+                "objects": [
+                    {
+                        "name": "car hood",
+                        "attributes": [
+                            "white",
+                            "foreground"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "two-lane",
+                            "yellow center lines"
+                        ]
+                    },
+                    {
+                        "name": "guardrail",
+                        "attributes": [
+                            "metal",
+                            "silver"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "pine",
+                            "deciduous"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "houses",
+                            "barns",
+                            "silos"
+                        ]
+                    },
+                    {
+                        "name": "traffic cones",
+                        "attributes": [
+                            "orange",
+                            "white",
+                            "construction"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "route markers",
+                            "speed limit"
+                        ]
+                    },
+                    {
+                        "name": "other vehicles",
+                        "attributes": [
+                            "white truck",
+                            "blue truck",
+                            "white SUV"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "14:50:22",
+                        "description": "Vehicle driving at 49 MPH on a straight road with sagebrush fields."
+                    },
+                    {
+                        "timestamp": "14:50:47",
+                        "description": "Vehicle accelerates to 62 MPH crossing a bridge with guardrails."
+                    },
+                    {
+                        "timestamp": "14:51:23",
+                        "description": "Vehicle passes orange construction cones on the right shoulder."
+                    },
+                    {
+                        "timestamp": "14:51:35",
+                        "description": "Vehicle passes a route marker sign for highways 64 and 84."
+                    },
+                    {
+                        "timestamp": "14:51:58",
+                        "description": "Vehicle passes orange construction barrels on the left side of the road."
+                    },
+                    {
+                        "timestamp": "14:52:11",
+                        "description": "Vehicle drives over a bridge lined with trees and guardrails."
+                    },
+                    {
+                        "timestamp": "14:52:35",
+                        "description": "Vehicle travels at 59 MPH through open green fields."
+                    },
+                    {
+                        "timestamp": "14:53:11",
+                        "description": "Vehicle slows to 43 MPH as a white SUV approaches in the opposite lane."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of a vehicle traveling along a rural two-lane highway in a sunny, open landscape. The journey begins in an area with sagebrush and distant mountains, passing through green fields, small settlements with houses and barns, and areas with road construction marked by orange cones and barrels. The vehicle crosses several bridges with metal guardrails and passes route markers for highways 64 and 84. The speed varies between 43 and 62 mph as the car navigates straight sections and gentle curves, with other vehicles occasionally visible in the distance."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 35.15,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

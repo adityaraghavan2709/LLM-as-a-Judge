@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "sitting_couch_watch_tv2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main elements of the scene. It could be slightly improved by incorporating more specific details from the audio summary or visual objects if available, but it's good for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, and actions are generally consistent. The audio summary also aligns well. The 'game controller' object is mentioned, but the actions only describe holding a 'cup' and 'remote control'. The domain 'indoor_charades' is plausible given the context of playing a game with others, but the specific actions are not very charades-like. The timestamps for all actions are identical, which is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 3,
+      "reasoning": "The domain is 'indoor_charades'. While a living room setting with a couch and people playing a game is plausible, the described actions ('Man sits on couch', 'Man holds cup', 'Man holds remote control') are very generic and do not strongly suggest charades. The presence of a 'game controller' further leans away from traditional charades. The domain could be more accurately reflected in the actions or objects described."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main elements of the scene. It could be slightly improved by incorporating more specific details from the audio summary or visual objects if available, but it's good for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, and actions are generally consistent. The audio summary also aligns well. The 'game controller' object is mentioned, but the actions only describe holding a 'cup' and 'remote control'. The domain 'indoor_charades' is plausible given the context of playing a game with others, but the specific actions are not very charades-like. The timestamps for all actions are identical, which is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 3,\n      \"reasoning\": \"The domain is 'indoor_charades'. While a living room setting with a couch and people playing a game is plausible, the described actions ('Man sits on couch', 'Man holds cup', 'Man holds remote control') are very generic and do not strongly suggest charades. The presence of a 'game controller' further leans away from traditional charades. The domain could be more accurately reflected in the actions or objects described.\"\n    }\n  ]\n}\n```"
+}

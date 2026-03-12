@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "lying_on_floor2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their expected structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and provides a good overview of the visual content. It mentions key objects and actions, making it suitable for retrieval. It could be slightly more detailed by incorporating attributes like 'white door with glass panels' or 'patterned rug'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are internally consistent. The visual summary accurately reflects the actions and objects described. The searchable text aligns with the visual summary and the actions. The domain 'indoor_charades' is plausible given the scene and actions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (door, stairs, rug, person, book), and actions (entering hallway, bending near stairs, lying on floor, reading a book) are highly plausible for the 'indoor_charades' domain. The details are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their expected structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and provides a good overview of the visual content. It mentions key objects and actions, making it suitable for retrieval. It could be slightly more detailed by incorporating attributes like 'white door with glass panels' or 'patterned rug'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are internally consistent. The visual summary accurately reflects the actions and objects described. The searchable text aligns with the visual summary and the actions. The domain 'indoor_charades' is plausible given the scene and actions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (door, stairs, rug, person, book), and actions (entering hallway, bending near stairs, lying on floor, reading a book) are highly plausible for the 'indoor_charades' domain. The details are specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

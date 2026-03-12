@@ -1,0 +1,44 @@
+{
+    "video_filename": "sneezing8.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "string",
+                "audio_cues": [
+                    "background noise",
+                    "conversation",
+                    "laughter"
+                ],
+                "summary": "A man is eating food while sitting on a bed, with some background noise and laughter."
+            },
+            "visual": {
+                "summary": "A man is sitting on a bed, eating food.",
+                "scene_type": "Indoor",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "eating",
+                            "food"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "0:00:0",
+                        "description": "The man starts eating food."
+                    }
+                ]
+            },
+            "searchable_text": "A man is eating food while sitting on a bed, with some background noise and laughter."
+        }
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 16.35,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.77
+    }
+}

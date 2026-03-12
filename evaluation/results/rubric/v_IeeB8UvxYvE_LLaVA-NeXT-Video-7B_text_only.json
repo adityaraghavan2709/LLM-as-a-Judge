@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_IeeB8UvxYvE",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The JSON output adheres strictly to the provided schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is a decent summary but could be more descriptive. It mentions 'a car' and 'another vehicle' without specifying the white car from the visual summary or audio summary. It also lacks details about the environment beyond 'busy street at night'."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 3,
+      "reasoning": "There are inconsistencies. The `scene_type` is 'Highway at night', but the `audio.summary` and `visual.summary` describe a 'busy street'. The `audio.summary` mentions a 'white car' involved in a collision, which is consistent with the visual summary and objects, but the `searchable_text` is more generic. The timestamps for all actions are identical ('000:00:00'), which is highly improbable for a sequence of events."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain is 'outdoor_dashcam', and the described events (collision, busy street, vehicles, pedestrians) are plausible for this domain. However, the `scene_type` 'Highway at night' conflicts with the 'busy street' description in the summaries, making it slightly less plausible as a unified scene."
+    }
+  ],
+  "average_score": 3.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The JSON output adheres strictly to the provided schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is a decent summary but could be more descriptive. It mentions 'a car' and 'another vehicle' without specifying the white car from the visual summary or audio summary. It also lacks details about the environment beyond 'busy street at night'.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 3,\n      \"reasoning\": \"There are inconsistencies. The `scene_type` is 'Highway at night', but the `audio.summary` and `visual.summary` describe a 'busy street'. The `audio.summary` mentions a 'white car' involved in a collision, which is consistent with the visual summary and objects, but the `searchable_text` is more generic. The timestamps for all actions are identical ('000:00:00'), which is highly improbable for a sequence of events.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain is 'outdoor_dashcam', and the described events (collision, busy street, vehicles, pedestrians) are plausible for this domain. However, the `scene_type` 'Highway at night' conflicts with the 'busy street' description in the summaries, making it slightly less plausible as a unified scene.\"\n    }\n  ]\n}\n```"
+}

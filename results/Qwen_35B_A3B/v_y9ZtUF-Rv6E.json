@@ -1,0 +1,113 @@
+{
+    "video_filename": "v_y9ZtUF-Rv6E.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "None"
+                ],
+                "summary": "None"
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving on a multi-lane highway on a cloudy day, passing various vehicles including a black SUV, a white van, and a pickup truck towing a trailer before driving under an overpass.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "driving ahead",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "driving ahead",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "overtaking",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "black pickup truck",
+                        "attributes": [
+                            "towing trailer",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "semi-truck",
+                        "attributes": [
+                            "white trailer",
+                            "right side"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "highway signs",
+                        "attributes": [
+                            "green",
+                            "directional"
+                        ]
+                    },
+                    {
+                        "name": "street lights",
+                        "attributes": [
+                            "tall",
+                            "metal poles"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "The ego vehicle is driving on a highway behind a black SUV in the left lane and a red car in the right lane."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "A white van overtakes the ego vehicle on the left side."
+                    },
+                    {
+                        "timestamp": "00:50",
+                        "description": "A black pickup truck towing a flatbed trailer is visible on the left side of the road."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "The vehicle approaches a large concrete overpass."
+                    },
+                    {
+                        "timestamp": "01:05",
+                        "description": "The vehicle drives under the overpass."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a multi-lane highway under a cloudy sky. The vehicle follows a black SUV and passes a red car. A white van overtakes on the left. Later, a black pickup truck towing a trailer is seen on the left. The vehicle approaches and drives under a large concrete overpass. Green highway signs are visible overhead."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 24.0,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

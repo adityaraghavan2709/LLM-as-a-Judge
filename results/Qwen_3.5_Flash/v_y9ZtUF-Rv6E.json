@@ -1,0 +1,115 @@
+{
+    "video_filename": "v_y9ZtUF-Rv6E.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "highway traffic noise",
+                    "wind noise",
+                    "engine hum"
+                ],
+                "summary": "Ambient sounds of highway driving, including engine noise and wind, with no distinct speech or music."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle traveling on a multi-lane highway under a cloudy sky, passing various cars, a white van, and a truck with a trailer before driving under an overpass.",
+                "scene_type": "highway during the day",
+                "objects": [
+                    {
+                        "name": "black SUV",
+                        "attributes": [
+                            "driving ahead",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "red car",
+                        "attributes": [
+                            "driving ahead",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "grey sedan",
+                        "attributes": [
+                            "driving ahead",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "Mercedes",
+                            "passing on left"
+                        ]
+                    },
+                    {
+                        "name": "black pickup truck",
+                        "attributes": [
+                            "towing trailer",
+                            "passing on left"
+                        ]
+                    },
+                    {
+                        "name": "white semi-truck",
+                        "attributes": [
+                            "parked or slow on shoulder"
+                        ]
+                    },
+                    {
+                        "name": "overpass",
+                        "attributes": [
+                            "concrete",
+                            "bridge"
+                        ]
+                    },
+                    {
+                        "name": "highway signs",
+                        "attributes": [
+                            "green",
+                            "directional"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving on a multi-lane highway with a black SUV in the left lane and a red car ahead."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Continuing down the highway, passing a grey sedan on the right."
+                    },
+                    {
+                        "timestamp": "00:35",
+                        "description": "A white van appears in the left lane, moving alongside the ego vehicle."
+                    },
+                    {
+                        "timestamp": "00:40",
+                        "description": "The ego vehicle has moved to the left lane, with the white van now visible in the right lane."
+                    },
+                    {
+                        "timestamp": "00:52",
+                        "description": "A black pickup truck towing a trailer is seen in the left lane."
+                    },
+                    {
+                        "timestamp": "00:57",
+                        "description": "Approaching a large green overhead sign indicating directions for P.E. Trudeau, Laval, and Montreal."
+                    },
+                    {
+                        "timestamp": "01:02",
+                        "description": "Driving under a concrete overpass."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a highway under cloudy skies. The video shows traffic including a black SUV, a red car, a grey sedan, a white Mercedes van, and a black pickup truck towing a trailer. The vehicle passes under an overpass with signs for P.E. Trudeau airport, Laval, and Montreal. The weather is overcast with patches of blue sky."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 27.4,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

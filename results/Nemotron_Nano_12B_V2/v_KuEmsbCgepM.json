@@ -1,0 +1,98 @@
+{
+    "video_filename": "v_KuEmsbCgepM.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine revving",
+                    "traffic honking",
+                    "wind noise"
+                ],
+                "summary": "Ambient traffic sounds with occasional honking and engine noises."
+            },
+            "visual": {
+                "summary": "A vehicle navigates a busy urban intersection with traffic lights, cars, and greenery under clear skies.",
+                "scene_type": "urban intersection during daytime",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "blue sedan",
+                            "silver sedan",
+                            "white van",
+                            "black SUV"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall",
+                            "green"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "residential",
+                            "multi-story"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "04:08:21",
+                        "description": "Vehicle begins moving forward after stopping at a red light."
+                    },
+                    {
+                        "timestamp": "04:08:27",
+                        "description": "Car accelerates through the intersection as traffic lights turn green."
+                    },
+                    {
+                        "timestamp": "04:08:30",
+                        "description": "Other vehicles proceed through the intersection in different lanes."
+                    },
+                    {
+                        "timestamp": "04:08:36",
+                        "description": "A white van turns left at the intersection."
+                    },
+                    {
+                        "timestamp": "04:08:40",
+                        "description": "Traffic lights switch to red, causing vehicles to halt."
+                    },
+                    {
+                        "timestamp": "04:08:43",
+                        "description": "A black SUV waits at the red light."
+                    },
+                    {
+                        "timestamp": "04:08:46",
+                        "description": "The vehicle resumes movement after the light turns green."
+                    },
+                    {
+                        "timestamp": "04:08:52",
+                        "description": "A silver sedan passes through the intersection."
+                    },
+                    {
+                        "timestamp": "04:08:55",
+                        "description": "Traffic flows smoothly as vehicles obey traffic signals."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a vehicle driving through a busy urban intersection on a clear day. The scene includes multiple cars, traffic lights, and tall green trees lining the road. The vehicle accelerates after a red light, navigates around other cars, and stops again at a subsequent red light. The environment features residential buildings and a mix of moving and stationary traffic."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 12.85,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

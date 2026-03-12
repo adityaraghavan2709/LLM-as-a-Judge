@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "v_m5fT1ISfO3I",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like road sign information and vehicle types, making it highly useful for retrieval. It could be slightly improved by incorporating more of the specific actions described in the 'actions' field."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is consistent with the visual and audio descriptions. The objects and actions described are plausible within a highway driving scenario. The searchable text generally reflects the visual summary and object details. Minor inconsistencies exist, such as the searchable text mentioning 'power lines' which are not explicitly listed in the objects, and the actions describe overtaking by the ego vehicle which is contradicted by the object attributes and searchable text stating the ego vehicle is 'following'."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described scene, objects (various vehicles, road signs, trees), and actions (driving, overtaking, following) are highly plausible and specific for an 'outdoor_dashcam' domain, particularly on a highway. The mention of specific road sign destinations adds to the realism."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual and audio elements. It includes specific details like road sign information and vehicle types, making it highly useful for retrieval. It could be slightly improved by incorporating more of the specific actions described in the 'actions' field.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is consistent with the visual and audio descriptions. The objects and actions described are plausible within a highway driving scenario. The searchable text generally reflects the visual summary and object details. Minor inconsistencies exist, such as the searchable text mentioning 'power lines' which are not explicitly listed in the objects, and the actions describe overtaking by the ego vehicle which is contradicted by the object attributes and searchable text stating the ego vehicle is 'following'.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described scene, objects (various vehicles, road signs, trees), and actions (driving, overtaking, following) are highly plausible and specific for an 'outdoor_dashcam' domain, particularly on a highway. The mention of specific road sign destinations adds to the realism.\"\n    }\n  ]\n}\n```"
+}

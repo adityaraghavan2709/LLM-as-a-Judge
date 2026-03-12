@@ -1,0 +1,82 @@
+{
+    "video_filename": "sitting_couch_watch_tv4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "TV static",
+                    "ambient room noise"
+                ],
+                "summary": "No clear dialogue, ambient sounds present"
+            },
+            "visual": {
+                "summary": "A living room scene with two individuals interacting near a coffee table. One person sits on a couch while another bends to move items on the table.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "couch",
+                        "attributes": [
+                            "dark gray",
+                            "L-shaped"
+                        ]
+                    },
+                    {
+                        "name": "fireplace",
+                        "attributes": [
+                            "stone surround",
+                            "wood mantel"
+                        ]
+                    },
+                    {
+                        "name": "TV",
+                        "attributes": [
+                            "flat-screen",
+                            "blue screen"
+                        ]
+                    },
+                    {
+                        "name": "coffee table",
+                        "attributes": [
+                            "wooden",
+                            "cluttered with cups and plate"
+                        ]
+                    },
+                    {
+                        "name": "person 1",
+                        "attributes": [
+                            "yellow shirt",
+                            "shorts",
+                            "sitting"
+                        ]
+                    },
+                    {
+                        "name": "person 2",
+                        "attributes": [
+                            "dark clothing",
+                            "bending over table"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person 2 enters the room and bends to interact with items on the coffee table"
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person 2 adjusts or moves objects on the table"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a cozy living room with a stone fireplace and wooden mantel, a person in a yellow shirt sits on a dark gray L-shaped couch while another individual in dark clothing enters the room, bends over, and interacts with items on a cluttered wooden coffee table. The scene includes a flat-screen TV displaying a blue screen and ambient room lighting."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 8.51,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

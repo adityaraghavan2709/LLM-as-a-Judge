@@ -1,0 +1,114 @@
+{
+    "video_filename": "v_IeeB8UvxYvE.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio track provided for analysis."
+            },
+            "visual": {
+                "summary": "Dashcam footage captures a drive along a rural road with green embankments, followed by still images showing the aftermath of a collision involving a white sedan with significant front-end damage.",
+                "scene_type": "Rural two-lane road",
+                "objects": [
+                    {
+                        "name": "white sedan",
+                        "attributes": [
+                            "damaged",
+                            "parked",
+                            "sedan"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "asphalt",
+                            "two-lane",
+                            "curved"
+                        ]
+                    },
+                    {
+                        "name": "vegetation",
+                        "attributes": [
+                            "green",
+                            "dense",
+                            "trees",
+                            "bushes"
+                        ]
+                    },
+                    {
+                        "name": "utility poles",
+                        "attributes": [
+                            "wooden",
+                            "power lines"
+                        ]
+                    },
+                    {
+                        "name": "convex mirror",
+                        "attributes": [
+                            "traffic",
+                            "safety",
+                            "circular"
+                        ]
+                    },
+                    {
+                        "name": "police officer",
+                        "attributes": [
+                            "uniform",
+                            "standing"
+                        ]
+                    },
+                    {
+                        "name": "police car",
+                        "attributes": [
+                            "white",
+                            "blue",
+                            "emergency vehicle"
+                        ]
+                    },
+                    {
+                        "name": "motorcycle",
+                        "attributes": [
+                            "scooter",
+                            "driving"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving along a rural road with green hills on the left."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Vehicle continues driving past utility poles and dense vegetation."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Vehicle approaches a curve marked by a convex traffic mirror."
+                    },
+                    {
+                        "timestamp": "00:13",
+                        "description": "Still image shows a white sedan with severe front-end damage on the road."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Side view of the damaged white sedan with the driver's door open."
+                    },
+                    {
+                        "timestamp": "00:17",
+                        "description": "Side profile of the white sedan showing damage to the front wheel area and bumper debris on the ground."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam video footage of a drive along a rural road on a cloudy day. The road is a two-lane asphalt surface with double yellow lines, flanked by grassy embankments and trees. Utility poles line the right side of the road. The camera vehicle approaches a curve where a convex traffic mirror is mounted. The video then transitions to still images of a traffic accident scene. A white sedan is shown with significant front-end collision damage, including a crumpled hood and detached bumper. A police officer is visible inspecting the scene, and a police vehicle is parked in the background. Debris from the car is scattered on the road. Text overlays indicate a date in 2025 and state that everyone is fine."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 23.39,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

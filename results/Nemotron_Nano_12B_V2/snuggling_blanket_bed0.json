@@ -1,0 +1,87 @@
+{
+    "video_filename": "snuggling_blanket_bed0.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "cup clinking",
+                    "typing sounds",
+                    "ambient room noise"
+                ],
+                "summary": "A person drinks from a cup while another works on a laptop, with occasional background sounds."
+            },
+            "visual": {
+                "summary": "Two individuals in a bedroom: one seated on a bed using a laptop, another standing and holding a cup. The room has a zebra-patterned bedspread, a framed picture, and a partially open door.",
+                "scene_type": "bedroom",
+                "objects": [
+                    {
+                        "name": "bed",
+                        "attributes": [
+                            "zebra-patterned cover",
+                            "laptop on it"
+                        ]
+                    },
+                    {
+                        "name": "person standing",
+                        "attributes": [
+                            "holding a cup",
+                            "wearing a dark robe"
+                        ]
+                    },
+                    {
+                        "name": "person seated",
+                        "attributes": [
+                            "on bed",
+                            "using laptop"
+                        ]
+                    },
+                    {
+                        "name": "door",
+                        "attributes": [
+                            "yellow",
+                            "partially open"
+                        ]
+                    },
+                    {
+                        "name": "framed picture",
+                        "attributes": [
+                            "on wall",
+                            "decorative"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person standing enters the room holding a cup."
+                    },
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person standing takes a sip from the cup."
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person seated on bed types on the laptop."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person standing moves closer to the seated individual."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person standing gestures while continuing to hold the cup."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a bedroom with a zebra-patterned bedspread, two individuals interact: one seated on the bed focused on a laptop, while another stands holding a cup, occasionally drinking and gesturing. The room features a partially open yellow door and a framed picture on the wall, with ambient sounds of typing and cup clinking."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.27,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

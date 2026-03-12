@@ -1,0 +1,81 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair5.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No discernible audio cues present."
+            },
+            "visual": {
+                "summary": "A man sits in a living room, folding a cloth and organizing papers on his lap. The room includes a sofa, armchair, and a glass cabinet with decorative items.",
+                "scene_type": "living room",
+                "objects": [
+                    {
+                        "name": "sofa",
+                        "attributes": [
+                            "brown",
+                            "patterned",
+                            "cluttered with papers"
+                        ]
+                    },
+                    {
+                        "name": "armchair",
+                        "attributes": [
+                            "brown",
+                            "plush"
+                        ]
+                    },
+                    {
+                        "name": "papers",
+                        "attributes": [
+                            "white",
+                            "stacked"
+                        ]
+                    },
+                    {
+                        "name": "cloth",
+                        "attributes": [
+                            "beige",
+                            "folded"
+                        ]
+                    },
+                    {
+                        "name": "cabinet",
+                        "attributes": [
+                            "wooden",
+                            "glass-fronted",
+                            "decorative items"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Man sits in armchair, holding a cloth."
+                    },
+                    {
+                        "timestamp": "00:03",
+                        "description": "Man folds the cloth and places it on his lap."
+                    },
+                    {
+                        "timestamp": "00:06",
+                        "description": "Man picks up papers from the sofa and places them on his lap."
+                    },
+                    {
+                        "timestamp": "00:09",
+                        "description": "Man adjusts the cloth and papers while seated."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A man in a living room folds a beige cloth and organizes white papers on his lap while seated in a brown armchair. The room features a patterned brown sofa with scattered papers, a wooden glass cabinet with decorative items, and a red toy car on the sofa. The man interacts with the cloth and papers in a sequence of folding and arranging actions."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 7.4,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

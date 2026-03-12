@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "fridge_drink_water1",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by incorporating more specific details from the audio cues or object attributes for richer retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The audio summary and visual summary describe the same core event. The actions are logically sequenced and involve the identified objects. The searchable text accurately reflects the visual and audio information."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The described actions (interacting with a fridge, drinking from a glass) and objects (kitchen appliances, sink, cabinets) are highly plausible for a charades game played indoors, specifically in a kitchen setting. The details are specific enough to be useful."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields and nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and captures the main actions and objects. It could be slightly improved by incorporating more specific details from the audio cues or object attributes for richer retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The audio summary and visual summary describe the same core event. The actions are logically sequenced and involve the identified objects. The searchable text accurately reflects the visual and audio information.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The described actions (interacting with a fridge, drinking from a glass) and objects (kitchen appliances, sink, cabinets) are highly plausible for a charades game played indoors, specifically in a kitchen setting. The details are specific enough to be useful.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,10 @@
+{
+    "video_filename": "fixing_light7.mp4",
+    "inference_output": "```json\n{\n  \"domain\": \"indoor_charades\",\n  \"modalities\": {\n    \"audio\": {\n      \"transcript\": \"None\",\n      \"audio_cues\": [\"background noise, indoor sounds\"],\n      \"summary\": \"A man in a room with a checkered curtain, possibly in a kitchen, is holding a bag and looking up.\"\n    },\n    \"visual\": {\n      \"summary\": \"A man in a room with a checkered curtain, possibly in a kitchen, is holding a bag and looking up.\",\n      \"scene_type\": \"Indoor\",\n      \"objects\": [\n        {\n          \"name\": \"man\",\n          \"attributes\": [\"standing\", \"holding bag\"]\n        }\n      ],\n      \"actions\": [\n        {\n          \"timestamp\": \"0:00:0\",\n          \"description\": \"Man standing in a room with a checkered curtain, possibly in a kitchen, holding a bag and looking up.\"\n        }\n      ]\n    },\n    \"searchable_text\": \"A man in a room with a checkered curtain, possibly in a kitchen, is holding a bag and looking up.\"\n}\n```",
+    "json_valid": false,
+    "metrics": {
+        "duration_seconds": 501.42,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 8.98
+    }
+}

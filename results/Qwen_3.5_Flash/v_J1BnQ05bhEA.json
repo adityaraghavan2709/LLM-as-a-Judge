@@ -1,0 +1,91 @@
+{
+    "video_filename": "v_J1BnQ05bhEA.mkv",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "rain",
+                    "engine noise",
+                    "tires on wet pavement"
+                ],
+                "summary": "Ambient sounds of a vehicle driving at night in rainy conditions, likely including rain hitting the windshield and tires on wet asphalt."
+            },
+            "visual": {
+                "summary": "A dashcam recording shows a vehicle driving down a wet, two-lane road at night, following a red pickup truck before turning left into a parking lot next to a white building.",
+                "scene_type": "wet road at night",
+                "objects": [
+                    {
+                        "name": "red pickup truck",
+                        "attributes": [
+                            "moving",
+                            "taillights visible",
+                            "ahead in lane"
+                        ]
+                    },
+                    {
+                        "name": "white van",
+                        "attributes": [
+                            "parked",
+                            "side of road",
+                            "stationary"
+                        ]
+                    },
+                    {
+                        "name": "white building",
+                        "attributes": [
+                            "lit",
+                            "left side",
+                            "commercial or residential"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "wet",
+                            "reflective",
+                            "double yellow lines"
+                        ]
+                    },
+                    {
+                        "name": "streetlights",
+                        "attributes": [
+                            "illuminating road",
+                            "glare"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "09:45:32",
+                        "description": "Vehicle driving behind a red pickup truck on a wet road at night."
+                    },
+                    {
+                        "timestamp": "09:45:40",
+                        "description": "The red pickup truck is still visible ahead as the ego vehicle approaches a white building on the left."
+                    },
+                    {
+                        "timestamp": "09:45:46",
+                        "description": "The red pickup truck is no longer in view; the ego vehicle continues straight."
+                    },
+                    {
+                        "timestamp": "09:45:50",
+                        "description": "The ego vehicle turns left into the parking area of the white building."
+                    },
+                    {
+                        "timestamp": "09:45:53",
+                        "description": "The vehicle comes to a stop or slows down facing the white building, with the white van to the right."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage from a vehicle driving on a wet road at night. The road is illuminated by streetlights reflecting off the wet surface. The vehicle follows a red pickup truck for a short distance. On the left side of the road, there is a white building with bright lights. A white van is parked near the building. The ego vehicle continues driving, passes the truck, and then turns left into the parking lot of the white building, stopping near the white van."
+    },
+    "json_valid": true,
+    "schema_valid": false,
+    "metrics": {
+        "duration_seconds": 26.31,
+        "api_model": "qwen/qwen3.5-flash-02-23"
+    }
+}

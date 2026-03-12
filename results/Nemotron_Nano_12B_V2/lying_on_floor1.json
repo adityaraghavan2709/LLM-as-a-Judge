@@ -1,0 +1,74 @@
+{
+    "video_filename": "lying_on_floor1.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "phone ringing",
+                    "footsteps",
+                    "casual conversation"
+                ],
+                "summary": "Two individuals interacting in a room with one person on a phone call."
+            },
+            "visual": {
+                "summary": "Two people in a cluttered indoor space with a wardrobe, shelves, and a fan. One person is on a phone call and later lies down on the floor.",
+                "scene_type": "bedroom or storage area",
+                "objects": [
+                    {
+                        "name": "wardrobe",
+                        "attributes": [
+                            "dark-colored",
+                            "cluttered with clothes"
+                        ]
+                    },
+                    {
+                        "name": "shelves",
+                        "attributes": [
+                            "wooden",
+                            "filled with folded clothes"
+                        ]
+                    },
+                    {
+                        "name": "fan",
+                        "attributes": [
+                            "white",
+                            "standing in corner"
+                        ]
+                    },
+                    {
+                        "name": "phone",
+                        "attributes": [
+                            "held by one individual"
+                        ]
+                    },
+                    {
+                        "name": "bag",
+                        "attributes": [
+                            "yellow",
+                            "held by one individual"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Person in white shirt begins talking on the phone."
+                    },
+                    {
+                        "timestamp": "00:08",
+                        "description": "Person in white shirt bends down and lies on the floor while continuing the call."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Two individuals in a cluttered indoor room. One person is engaged in a phone call, standing and later lying on the floor, while the other observes. The room contains a wardrobe, shelves, and a fan."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 6.71,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

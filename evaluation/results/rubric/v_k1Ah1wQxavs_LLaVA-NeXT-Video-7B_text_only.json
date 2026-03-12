@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_k1Ah1wQxavs",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 2,
+      "reasoning": "The JSON is incomplete. The 'objects' array is cut off mid-entry, and the 'actions' and 'searchable_text' fields are missing entirely. The 'audio_cues' and 'audio.summary' fields are also placeholders and not actual data."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 1,
+      "reasoning": "The 'searchable_text' field is completely missing from the provided JSON output. Therefore, its quality cannot be assessed."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 2,
+      "reasoning": "The visual summary mentions 'multiple vehicles' and 'cars and trucks', which is somewhat reflected in the 'objects' list. However, the 'objects' list is heavily repetitive with the same car model and attributes listed numerous times, suggesting a lack of proper object tracking or differentiation. The audio cues and summary are placeholders, making it impossible to check consistency with the visual elements. The missing 'searchable_text' also prevents a full consistency check."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' is plausible for a highway scene with cars and trucks. The scene type 'Highway' and the general description of a busy highway are appropriate. The specific car and truck details (make, model, color) are also plausible for a dashcam recording. However, the extreme repetition of the same black Honda CR-V suggests an issue with object detection or annotation rather than the inherent plausibility of the domain itself."
+    }
+  ],
+  "average_score": 2.25,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 2,\n      \"reasoning\": \"The JSON is incomplete. The 'objects' array is cut off mid-entry, and the 'actions' and 'searchable_text' fields are missing entirely. The 'audio_cues' and 'audio.summary' fields are also placeholders and not actual data.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 1,\n      \"reasoning\": \"The 'searchable_text' field is completely missing from the provided JSON output. Therefore, its quality cannot be assessed.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 2,\n      \"reasoning\": \"The visual summary mentions 'multiple vehicles' and 'cars and trucks', which is somewhat reflected in the 'objects' list. However, the 'objects' list is heavily repetitive with the same car model and attributes listed numerous times, suggesting a lack of proper object tracking or differentiation. The audio cues and summary are placeholders, making it impossible to check consistency with the visual elements. The missing 'searchable_text' also prevents a full consistency check.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' is plausible for a highway scene with cars and trucks. The scene type 'Highway' and the general description of a busy highway are appropriate. The specific car and truck details (make, model, color) are also plausible for a dashcam recording. However, the extreme repetition of the same black Honda CR-V suggests an issue with object detection or annotation rather than the inherent plausibility of the domain itself.\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,73 @@
+{
+    "video_filename": "v_esmKWLuwdmQ.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "car engines",
+                    "wind noise",
+                    "motorcycle engine"
+                ],
+                "summary": "Ambient road sounds with occasional motorcycle noise."
+            },
+            "visual": {
+                "summary": "A suburban street with moving vehicles, palm trees, and residential buildings under clear daylight conditions.",
+                "scene_type": "suburban street during daylight",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "white SUV",
+                            "blue sedan",
+                            "red sedan",
+                            "black SUV"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "tall palm trees",
+                            "leafy green trees"
+                        ]
+                    },
+                    {
+                        "name": "buildings",
+                        "attributes": [
+                            "white residential houses",
+                            "beige commercial building"
+                        ]
+                    },
+                    {
+                        "name": "traffic lights",
+                        "attributes": [
+                            "red, yellow, green signals"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:15",
+                        "description": "A motorcycle passes through the intersection from the left lane."
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "A white SUV accelerates and merges into the right lane."
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "A traffic light changes from yellow to red, causing vehicles to slow."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam captures a sunny suburban street with palm trees lining the road. Vehicles including a white SUV, blue sedan, and red sedan navigate the intersection, while a motorcycle briefly passes through. Traffic lights regulate flow, and residential buildings flank the road under clear skies."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 17.36,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

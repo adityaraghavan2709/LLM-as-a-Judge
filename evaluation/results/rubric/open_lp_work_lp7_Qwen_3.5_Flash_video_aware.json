@@ -1,0 +1,39 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person interacting with objects, which aligns with the typical context of charades. The scene_type 'indoor room with brick walls' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The described objects and actions are generally accurate. The woman, laptop, and white plastic object are present. The actions of handling the objects and opening the laptop are depicted. However, the initial 'silver object' is not clearly identifiable and the 'window with bars' in the background is a ladder, not a window."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 4,
+      "reasoning": "Most of the significant actions are captured, including the interaction with the white plastic object and the laptop. The audio is correctly identified as 'None' since there is no discernible speech. The visual summary is good. However, the initial object is not well-described, and the background element is misidentified."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 4,
+      "reasoning": "The actions are described with timestamps, and the temporal ordering is plausible. The progression from handling objects to opening the laptop is logical. The timestamps are consistent with the visual progression of the video."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output strictly adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities, objects, and actions."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable text provides a good descriptive summary of the video content, including the setting, the person's appearance, and the main actions. It is useful for embedding-based retrieval. However, it could be slightly improved by more accurately describing the background element (ladder instead of window with bars) and being more specific about the initial object if possible."
+    }
+  ],
+  "average_score": 4.333333333333333,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain is correctly classified as 'indoor_charades' as the video depicts an indoor scene with a person interacting with objects, which aligns with the typical context of charades. The scene_type 'indoor room with brick walls' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The described objects and actions are generally accurate. The woman, laptop, and white plastic object are present. The actions of handling the objects and opening the laptop are depicted. However, the initial 'silver object' is not clearly identifiable and the 'window with bars' in the background is a ladder, not a window.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 4,\n      \"reasoning\": \"Most of the significant actions are captured, including the interaction with the white plastic object and the laptop. The audio is correctly identified as 'None' since there is no discernible speech. The visual summary is good. However, the initial object is not well-described, and the background element is misidentified.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 4,\n      \"reasoning\": \"The actions are described with timestamps, and the temporal ordering is plausible. The progression from handling objects to opening the laptop is logical. The timestamps are consistent with the visual progression of the video.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output strictly adheres to the provided JSON schema, including the top-level keys and the nested structure for modalities, objects, and actions.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable text provides a good descriptive summary of the video content, including the setting, the person's appearance, and the main actions. It is useful for embedding-based retrieval. However, it could be slightly improved by more accurately describing the background element (ladder instead of window with bars) and being more specific about the initial object if possible.\"\n    }\n  ]\n}\n```"
+}

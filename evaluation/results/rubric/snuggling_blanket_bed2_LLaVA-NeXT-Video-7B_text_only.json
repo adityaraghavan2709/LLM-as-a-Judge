@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "snuggling_blanket_bed2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within the 'modalities.visual' object. It should only appear once at the top level."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is decent but could be more descriptive. It mentions 'playing charades' but doesn't specify what is being acted out or any of the visual cues that might be present in a charades game. It's a bit generic."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The audio summary and visual summary are consistent, describing a charades game with two people. The objects (person_on_bed, person_standing) are described with attributes that align with the summaries. The actions are also consistent with the game. The duplication of 'searchable_text' is a minor inconsistency."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is well-represented. The scene description (indoor, room, window, lamp) and the actions (playing charades) are highly plausible for this domain. The objects and their attributes are also fitting."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'searchable_text' field is duplicated at the top level and within the 'modalities.visual' object. It should only appear once at the top level.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is decent but could be more descriptive. It mentions 'playing charades' but doesn't specify what is being acted out or any of the visual cues that might be present in a charades game. It's a bit generic.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The audio summary and visual summary are consistent, describing a charades game with two people. The objects (person_on_bed, person_standing) are described with attributes that align with the summaries. The actions are also consistent with the game. The duplication of 'searchable_text' is a minor inconsistency.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is well-represented. The scene description (indoor, room, window, lamp) and the actions (playing charades) are highly plausible for this domain. The objects and their attributes are also fitting.\"\n    }\n  ]\n}\n```"
+}

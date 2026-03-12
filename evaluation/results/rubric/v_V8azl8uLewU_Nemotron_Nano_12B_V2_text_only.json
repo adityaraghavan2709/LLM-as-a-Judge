@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "v_V8azl8uLewU",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the highway, parked car, people's activities, and environmental elements like the 'Welcome Home' sign and power lines. It's well-suited for embedding-based retrieval."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during the day' scene type and the described objects and actions. The searchable_text accurately reflects the visual summary, objects, and actions. The audio summary correctly states no discernible audio."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described elements are highly plausible for an 'outdoor_dashcam' domain. A highway scene with various vehicles, roadside features like grassy areas and power lines, and people interacting near a parked car are all common occurrences captured by dashcams. The specific mention of a 'Welcome Home' sign adds a touch of realistic detail."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and descriptive, effectively summarizing the visual content. It includes details about the highway, parked car, people's activities, and environmental elements like the 'Welcome Home' sign and power lines. It's well-suited for embedding-based retrieval.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"All fields are highly consistent. The domain 'outdoor_dashcam' aligns perfectly with the 'highway during the day' scene type and the described objects and actions. The searchable_text accurately reflects the visual summary, objects, and actions. The audio summary correctly states no discernible audio.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described elements are highly plausible for an 'outdoor_dashcam' domain. A highway scene with various vehicles, roadside features like grassy areas and power lines, and people interacting near a parked car are all common occurrences captured by dashcams. The specific mention of a 'Welcome Home' sign adds a touch of realistic detail.\"\n    }\n  ]\n}\n```"
+}

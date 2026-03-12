@@ -1,0 +1,69 @@
+{
+    "video_filename": "v_ngSjJvbhTac.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [],
+                "summary": "No audio available"
+            },
+            "visual": {
+                "summary": "A two-lane highway with overcast skies, green trees, and vehicles traveling in both directions. The road has visible cracks and yellow lane markings.",
+                "scene_type": "highway during overcast weather",
+                "objects": [
+                    {
+                        "name": "cars",
+                        "attributes": [
+                            "various models",
+                            "colors like silver and black"
+                        ]
+                    },
+                    {
+                        "name": "trees",
+                        "attributes": [
+                            "green",
+                            "dense foliage"
+                        ]
+                    },
+                    {
+                        "name": "road signs",
+                        "attributes": [
+                            "green directional signs",
+                            "white speed limit signs"
+                        ]
+                    },
+                    {
+                        "name": "road",
+                        "attributes": [
+                            "wet asphalt",
+                            "cracks",
+                            "yellow lane markings"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "16:03",
+                        "description": "A silver SUV enters the frame from the right lane"
+                    },
+                    {
+                        "timestamp": "16:08",
+                        "description": "A black sedan changes lanes to the left"
+                    },
+                    {
+                        "timestamp": "16:27",
+                        "description": "A large truck enters the highway from the right"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "A dashcam recording captures a two-lane highway with overcast skies and green trees lining both sides. Vehicles including a silver SUV, black sedan, and large truck are seen traveling in both directions. The road surface shows cracks and yellow lane markings. The footage spans from 07:16:03 AM to 07:16:59 AM on May 27, 2025."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 13.09,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}

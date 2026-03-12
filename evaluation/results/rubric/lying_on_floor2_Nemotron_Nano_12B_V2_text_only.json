@@ -1,0 +1,29 @@
+{
+  "model_name": "Nemotron_Nano_12B_V2",
+  "video_name": "lying_on_floor2",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is descriptive and summarizes the main actions and key visual elements. It effectively captures the essence of the video for retrieval. It could be slightly improved by including more specific details about the actions or objects if available."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 5,
+      "reasoning": "The fields are highly consistent. The visual summary accurately reflects the actions described. The objects mentioned in the visual section (door, staircase, rug, phone) are consistent with the scene type and the actions performed. The searchable text incorporates elements from both the summary and object descriptions."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is plausible for the described actions (entering a hallway, picking up a phone, sitting, lying down). The objects and scene details (hallway, door, staircase, rug, phone) are common indoor elements and fit well within the context of a charades game where someone might be acting out a scenario."
+    }
+  ],
+  "average_score": 4.75,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required top-level fields (domain, modalities.audio, modalities.visual, searchable_text) and nested fields within modalities.audio and modalities.visual.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is descriptive and summarizes the main actions and key visual elements. It effectively captures the essence of the video for retrieval. It could be slightly improved by including more specific details about the actions or objects if available.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 5,\n      \"reasoning\": \"The fields are highly consistent. The visual summary accurately reflects the actions described. The objects mentioned in the visual section (door, staircase, rug, phone) are consistent with the scene type and the actions performed. The searchable text incorporates elements from both the summary and object descriptions.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible for the described actions (entering a hallway, picking up a phone, sitting, lying down). The objects and scene details (hallway, door, staircase, rug, phone) are common indoor elements and fit well within the context of a charades game where someone might be acting out a scenario.\"\n    }\n  ]\n}\n```"
+}

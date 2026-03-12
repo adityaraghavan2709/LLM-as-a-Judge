@@ -1,0 +1,135 @@
+{
+    "video_filename": "v_i6eW037Ksxc.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "engine hum",
+                    "tire noise",
+                    "distant traffic sounds"
+                ],
+                "summary": "Ambient highway driving sounds, likely including engine noise and tire rumble, with no distinct speech or music."
+            },
+            "visual": {
+                "summary": "A dashcam recording of a vehicle traveling on a multi-lane highway under overcast skies, transitioning from moderate flow to heavy congestion.",
+                "scene_type": "Highway / Motorway",
+                "objects": [
+                    {
+                        "name": "Blue Mazda Hatchback",
+                        "attributes": [
+                            "blue",
+                            "hatchback",
+                            "driving ahead"
+                        ]
+                    },
+                    {
+                        "name": "White Van",
+                        "attributes": [
+                            "white",
+                            "commercial van",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "Black Pickup Truck",
+                        "attributes": [
+                            "black",
+                            "pickup",
+                            "right lane"
+                        ]
+                    },
+                    {
+                        "name": "Coca-Cola Truck",
+                        "attributes": [
+                            "red",
+                            "semi-truck",
+                            "left side"
+                        ]
+                    },
+                    {
+                        "name": "Grey Sedan",
+                        "attributes": [
+                            "grey",
+                            "sedan",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "Red Sedan",
+                        "attributes": [
+                            "red",
+                            "sedan",
+                            "center lane"
+                        ]
+                    },
+                    {
+                        "name": "Silver SUV",
+                        "attributes": [
+                            "silver",
+                            "SUV",
+                            "left lane"
+                        ]
+                    },
+                    {
+                        "name": "Highway Overpass",
+                        "attributes": [
+                            "metal structure",
+                            "signage"
+                        ]
+                    },
+                    {
+                        "name": "Tall Buildings",
+                        "attributes": [
+                            "skyscrapers",
+                            "residential",
+                            "background"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00",
+                        "description": "Vehicle driving on highway, passing under an overpass with a white van in the right lane."
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Passing under a green highway sign indicating 'Don Valley Pkwy'."
+                    },
+                    {
+                        "timestamp": "00:30",
+                        "description": "Driving past tall residential buildings on the right, passing under a sign for 'Leslie St'."
+                    },
+                    {
+                        "timestamp": "00:45",
+                        "description": "A large red Coca-Cola semi-truck is visible on the left side of the highway."
+                    },
+                    {
+                        "timestamp": "01:00",
+                        "description": "Traffic density increases, vehicles are closer together."
+                    },
+                    {
+                        "timestamp": "01:15",
+                        "description": "Traffic begins to slow down significantly, brake lights are visible on surrounding cars."
+                    },
+                    {
+                        "timestamp": "01:25",
+                        "description": "Vehicle is in heavy congestion, speed drops to near stop (3 km/h)."
+                    },
+                    {
+                        "timestamp": "01:35",
+                        "description": "Traffic is moving very slowly in a queue."
+                    }
+                ]
+            }
+        },
+        "searchable_text": "Dashcam footage of driving on a multi-lane highway on an overcast day. The video starts with moderate traffic flow, passing under several overhead signs for Don Valley Parkway and Leslie Street. A blue Mazda hatchback is consistently visible in the lane ahead. As the video progresses, the vehicle passes tall skyscrapers on the right and a Coca-Cola truck on the left. Traffic density increases significantly towards the end of the clip, causing the vehicle's speed to drop from around 80 km/h to a near standstill in heavy congestion."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 27.11,
+        "api_model": "qwen/qwen3.5-35b-a3b"
+    }
+}

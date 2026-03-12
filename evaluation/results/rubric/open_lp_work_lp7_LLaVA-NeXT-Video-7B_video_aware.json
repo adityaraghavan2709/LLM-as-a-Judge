@@ -1,0 +1,39 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "open_lp_work_lp7",
+  "judge_mode": "video-aware",
+  "scores": [
+    {
+      "dimension": "Domain Accuracy",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is appropriate as the video shows a person indoors interacting with objects in a way that could be part of a charades game. The scene type 'Indoor' is also accurate."
+    },
+    {
+      "dimension": "Visual Accuracy",
+      "score": 4,
+      "reasoning": "The visual description is mostly accurate. The woman is indeed sitting on the floor and interacting with a laptop. However, the object identified as a 'remote control' appears to be a tool or a part of a device, not a typical remote control. The summary mentions 'holding a laptop and a remote control', which is partially correct but could be more precise about the second object."
+    },
+    {
+      "dimension": "Completeness",
+      "score": 3,
+      "reasoning": "The summary captures the main action of the woman with the laptop. However, it misses the initial actions of the woman assembling or manipulating the metallic object before interacting with the laptop. The audio cues are minimal and generic ('background noise, indoor sounds'), which is understandable given the visual focus, but doesn't add much value."
+    },
+    {
+      "dimension": "Temporal Granularity",
+      "score": 2,
+      "reasoning": "The action is described with a single timestamp '0:00:0', which is not granular enough to capture the sequence of events. The video shows the woman manipulating an object before opening and using the laptop, but this temporal progression is not detailed."
+    },
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including the nested structure for modalities and the specific fields within each."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable text is descriptive but could be more specific. It mentions 'holding a laptop and a remote control', but the 'remote control' is likely misidentified. Adding details about the initial manipulation of the metallic object would improve its comprehensiveness and usefulness for retrieval."
+    }
+  ],
+  "average_score": 3.6666666666666665,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Domain Accuracy\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is appropriate as the video shows a person indoors interacting with objects in a way that could be part of a charades game. The scene type 'Indoor' is also accurate.\"\n    },\n    {\n      \"dimension\": \"Visual Accuracy\",\n      \"score\": 4,\n      \"reasoning\": \"The visual description is mostly accurate. The woman is indeed sitting on the floor and interacting with a laptop. However, the object identified as a 'remote control' appears to be a tool or a part of a device, not a typical remote control. The summary mentions 'holding a laptop and a remote control', which is partially correct but could be more precise about the second object.\"\n    },\n    {\n      \"dimension\": \"Completeness\",\n      \"score\": 3,\n      \"reasoning\": \"The summary captures the main action of the woman with the laptop. However, it misses the initial actions of the woman assembling or manipulating the metallic object before interacting with the laptop. The audio cues are minimal and generic ('background noise, indoor sounds'), which is understandable given the visual focus, but doesn't add much value.\"\n    },\n    {\n      \"dimension\": \"Temporal Granularity\",\n      \"score\": 2,\n      \"reasoning\": \"The action is described with a single timestamp '0:00:0', which is not granular enough to capture the sequence of events. The video shows the woman manipulating an object before opening and using the laptop, but this temporal progression is not detailed.\"\n    },\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including the nested structure for modalities and the specific fields within each.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable text is descriptive but could be more specific. It mentions 'holding a laptop and a remote control', but the 'remote control' is likely misidentified. Adding details about the initial manipulation of the metallic object would improve its comprehensiveness and usefulness for retrieval.\"\n    }\n  ]\n}\n```"
+}

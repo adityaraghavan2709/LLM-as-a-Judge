@@ -1,0 +1,29 @@
+{
+  "model_name": "Qwen_3.5_Flash",
+  "video_name": "snuggling_blanket_bed5",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 5,
+      "reasoning": "The output adheres strictly to the provided JSON schema, including all required fields and their nested structures."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 4,
+      "reasoning": "The searchable_text is comprehensive and accurately summarizes the visual content. It's descriptive enough for embedding-based retrieval, though it could be slightly more detailed by incorporating specific object names mentioned in the visual summary."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The visual summary, objects, actions, and searchable text are largely consistent. However, there's a minor inconsistency: the 'person' object has attributes 'wearing green skirt' and 'wearing black leggings', but the initial action description only mentions 'wearing a white top and green skirt'. The visual summary also mentions changing from a white top into a leopard print top, which is reflected in the actions, but the 'person' object itself doesn't have attributes for the clothing they are wearing at the end of the video. The 'white top' and 'leopard print top' are listed as separate objects, which is fine, but their relationship to the 'person' object could be clearer."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The domain 'indoor_charades' is plausible given the actions described (changing clothes, interacting with bedroom furniture). The objects and actions are specific and relevant to a bedroom setting and the act of changing attire, fitting well within the context of charades where such actions might be mimed."
+    }
+  ],
+  "average_score": 4.5,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 5,\n      \"reasoning\": \"The output adheres strictly to the provided JSON schema, including all required fields and their nested structures.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 4,\n      \"reasoning\": \"The searchable_text is comprehensive and accurately summarizes the visual content. It's descriptive enough for embedding-based retrieval, though it could be slightly more detailed by incorporating specific object names mentioned in the visual summary.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The visual summary, objects, actions, and searchable text are largely consistent. However, there's a minor inconsistency: the 'person' object has attributes 'wearing green skirt' and 'wearing black leggings', but the initial action description only mentions 'wearing a white top and green skirt'. The visual summary also mentions changing from a white top into a leopard print top, which is reflected in the actions, but the 'person' object itself doesn't have attributes for the clothing they are wearing at the end of the video. The 'white top' and 'leopard print top' are listed as separate objects, which is fine, but their relationship to the 'person' object could be clearer.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The domain 'indoor_charades' is plausible given the actions described (changing clothes, interacting with bedroom furniture). The objects and actions are specific and relevant to a bedroom setting and the act of changing attire, fitting well within the context of charades where such actions might be mimed.\"\n    }\n  ]\n}\n```"
+}

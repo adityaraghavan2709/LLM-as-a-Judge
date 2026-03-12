@@ -1,0 +1,69 @@
+{
+    "video_filename": "holding_a_book_sitting_in_chair6.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "background noise",
+                    "kitchen appliances",
+                    "conversation"
+                ],
+                "summary": "A man reads a book in a kitchen, with occasional background noise and conversation."
+            },
+            "visual": {
+                "summary": "A man is seated in a kitchen, reading a book.",
+                "scene_type": "Kitchen",
+                "objects": [
+                    {
+                        "name": "man",
+                        "attributes": [
+                            "sitting",
+                            "reading",
+                            "book"
+                        ]
+                    },
+                    {
+                        "name": "book",
+                        "attributes": [
+                            "open",
+                            "paperback",
+                            "black cover"
+                        ]
+                    },
+                    {
+                        "name": "kitchen",
+                        "attributes": [
+                            "appliances",
+                            "cabinets",
+                            "lighting"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:00:0",
+                        "description": "The man begins reading the book."
+                    },
+                    {
+                        "timestamp": "0:0:10",
+                        "description": "The man continues reading the book."
+                    },
+                    {
+                        "timestamp": "0:10:0",
+                        "description": "The man finishes reading the book."
+                    }
+                ]
+            },
+            "searchable_text": "A man reads a book in a kitchen, with occasional background noise and conversation."
+        },
+        "index": 0
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 518.7,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 10.16
+    }
+}

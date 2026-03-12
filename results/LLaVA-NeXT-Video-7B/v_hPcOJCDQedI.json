@@ -1,0 +1,57 @@
+{
+    "video_filename": "v_hPcOJCDQedI.webm",
+    "inference_output": {
+        "domain": "outdoor_dashcam",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "list of environmental sounds"
+                ],
+                "summary": "The video captures a busy highway with multiple cars and trucks driving in both directions, with the sound of engines and tires on the asphalt."
+            },
+            "visual": {
+                "summary": "The video shows a highway with multiple cars and trucks driving in both directions, with the sun shining brightly and casting shadows on the road. The vehicles are in motion, and the weather appears to be clear.",
+                "scene_type": "Highway at daytime",
+                "objects": [
+                    {
+                        "name": "car",
+                        "attributes": [
+                            "color: white",
+                            "make: Honda",
+                            "model: Civic",
+                            "license_plate: None"
+                        ]
+                    },
+                    {
+                        "name": "truck",
+                        "attributes": [
+                            "color: white",
+                            "make: Ford",
+                            "model: F-150",
+                            "license_plate: None"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "000:00:00",
+                        "description": "A white car is driving on the right lane, passing a white truck in the left lane."
+                    },
+                    {
+                        "timestamp": "000:0:0:0",
+                        "description": "A white car is driving on the left lane, passing a white truck in the right lane."
+                    }
+                ]
+            },
+            "searchable_text": "A busy highway with multiple vehicles in motion during daytime."
+        },
+        "searchable_text": "A busy highway with multiple vehicles in motion during daytime."
+    },
+    "json_valid": true,
+    "metrics": {
+        "duration_seconds": 62.34,
+        "gpu_model": "Quadro RTX 6000",
+        "max_vram_gb": 14.69
+    }
+}

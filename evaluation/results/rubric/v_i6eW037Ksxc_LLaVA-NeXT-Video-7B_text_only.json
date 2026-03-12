@@ -1,0 +1,29 @@
+{
+  "model_name": "LLaVA-NeXT-Video-7B",
+  "video_name": "v_i6eW037Ksxc",
+  "judge_mode": "text-only",
+  "scores": [
+    {
+      "dimension": "Schema Compliance",
+      "score": 4,
+      "reasoning": "The JSON structure is mostly compliant. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. Also, the 'actions' array is missing a closing bracket."
+    },
+    {
+      "dimension": "Searchable Text Quality",
+      "score": 3,
+      "reasoning": "The searchable_text is descriptive but lacks specific details that would be useful for embedding-based retrieval. It's a high-level summary rather than a rich textual representation of the scene."
+    },
+    {
+      "dimension": "Internal Consistency",
+      "score": 4,
+      "reasoning": "The domain 'outdoor_dashcam' aligns well with the visual summary and scene type 'Highway at night'. The objects and actions described are plausible for this domain. However, the audio transcript is 'None', which is inconsistent with the summary mentioning 'Traffic sounds and weather conditions'."
+    },
+    {
+      "dimension": "Domain Plausibility",
+      "score": 5,
+      "reasoning": "The described objects (car, truck, traffic light) and actions (cars changing lanes) are highly plausible for an 'outdoor_dashcam' domain set on a 'Highway at night'. The attributes listed for objects are also appropriate."
+    }
+  ],
+  "average_score": 4.0,
+  "raw_judge_response": "```json\n{\n  \"scores\": [\n    {\n      \"dimension\": \"Schema Compliance\",\n      \"score\": 4,\n      \"reasoning\": \"The JSON structure is mostly compliant. However, the 'audio_cues' field contains a placeholder string 'list of environmental sounds' instead of an actual list of strings. Also, the 'actions' array is missing a closing bracket.\"\n    },\n    {\n      \"dimension\": \"Searchable Text Quality\",\n      \"score\": 3,\n      \"reasoning\": \"The searchable_text is descriptive but lacks specific details that would be useful for embedding-based retrieval. It's a high-level summary rather than a rich textual representation of the scene.\"\n    },\n    {\n      \"dimension\": \"Internal Consistency\",\n      \"score\": 4,\n      \"reasoning\": \"The domain 'outdoor_dashcam' aligns well with the visual summary and scene type 'Highway at night'. The objects and actions described are plausible for this domain. However, the audio transcript is 'None', which is inconsistent with the summary mentioning 'Traffic sounds and weather conditions'.\"\n    },\n    {\n      \"dimension\": \"Domain Plausibility\",\n      \"score\": 5,\n      \"reasoning\": \"The described objects (car, truck, traffic light) and actions (cars changing lanes) are highly plausible for an 'outdoor_dashcam' domain set on a 'Highway at night'. The attributes listed for objects are also appropriate.\"\n    }\n  ]\n}\n```"
+}

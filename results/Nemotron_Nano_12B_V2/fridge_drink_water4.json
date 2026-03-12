@@ -1,0 +1,82 @@
+{
+    "video_filename": "fridge_drink_water4.mp4",
+    "inference_output": {
+        "domain": "indoor_charades",
+        "modalities": {
+            "audio": {
+                "transcript": "None",
+                "audio_cues": [
+                    "refrigerator door opening",
+                    "water pouring",
+                    "glass clinking"
+                ],
+                "summary": "Kitchen environment with ambient sounds of object interactions"
+            },
+            "visual": {
+                "summary": "A person retrieves a pitcher from a refrigerator, pours water into a glass, and drinks it in a domestic kitchen setting.",
+                "scene_type": "kitchen",
+                "objects": [
+                    {
+                        "name": "refrigerator",
+                        "attributes": [
+                            "white",
+                            "double-door",
+                            "decorated with magnets"
+                        ]
+                    },
+                    {
+                        "name": "pitcher",
+                        "attributes": [
+                            "white",
+                            "blue lid",
+                            "filled with water"
+                        ]
+                    },
+                    {
+                        "name": "glass",
+                        "attributes": [
+                            "orange",
+                            "transparent"
+                        ]
+                    },
+                    {
+                        "name": "dishwasher",
+                        "attributes": [
+                            "white",
+                            "built-in cabinetry"
+                        ]
+                    }
+                ],
+                "actions": [
+                    {
+                        "timestamp": "00:05",
+                        "description": "Person opens refrigerator door"
+                    },
+                    {
+                        "timestamp": "00:10",
+                        "description": "Person removes pitcher from refrigerator shelf"
+                    },
+                    {
+                        "timestamp": "00:15",
+                        "description": "Person pours water from pitcher into glass"
+                    },
+                    {
+                        "timestamp": "00:20",
+                        "description": "Person drinks from glass"
+                    },
+                    {
+                        "timestamp": "00:25",
+                        "description": "Person closes refrigerator door"
+                    }
+                ]
+            }
+        },
+        "searchable_text": "In a domestic kitchen, a person opens a refrigerator, retrieves a white pitcher with a blue lid containing water, pours the water into an orange glass, drinks from it, and returns the pitcher to the refrigerator. The scene includes wooden cabinets, a dishwasher, and refrigerator magnets."
+    },
+    "json_valid": true,
+    "schema_valid": true,
+    "metrics": {
+        "duration_seconds": 11.28,
+        "api_model": "nvidia/nemotron-nano-12b-v2-vl"
+    }
+}
